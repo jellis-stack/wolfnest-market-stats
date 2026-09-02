@@ -1,6 +1,6 @@
 {
- "data_month": "2026-07",
- "generated_at": "2026-08-25T13:40:16",
+ "data_month": "2026-08",
+ "generated_at": "2026-09-02T11:09:08",
  "geographies": {
   "davis-county": {
    "derived": {
@@ -14,8 +14,8 @@
     "segments": {
      "all_residential": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 1067
+       "as_of": "2026-09-02",
+       "count": 1058
       },
       "history": {
        "2025-07": {
@@ -95,34 +95,40 @@
         "median_sold_price": 530000,
         "median_sold_price_per_sqft": 229.02,
         "sold_count": 343
+       },
+       "2026-08": {
+        "median_days_on_market": 40.0,
+        "median_sold_price": 524990,
+        "median_sold_price_per_sqft": 232.86,
+        "sold_count": 299
        }
       },
       "label": "All Residential",
       "median_days_on_market": {
-       "mom_pct": 5.71,
-       "value": 37.0,
-       "yoy_pct": 15.62
+       "mom_pct": 8.11,
+       "value": 40.0,
+       "yoy_pct": 15.94
       },
       "median_sold_price": {
-       "mom_pct": -1.85,
-       "value": 530000,
-       "yoy_pct": -1.12
+       "mom_pct": -0.95,
+       "value": 524990,
+       "yoy_pct": -3.67
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": 0.49,
-       "value": 229.02,
-       "yoy_pct": 1.18
+       "mom_pct": 1.68,
+       "value": 232.86,
+       "yoy_pct": 6.8
       },
       "sold_count": {
-       "mom_pct": -2.0,
-       "value": 343,
-       "yoy_pct": -0.29
+       "mom_pct": -12.83,
+       "value": 299,
+       "yoy_pct": -15.54
       }
      },
      "condo": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 65
+       "as_of": "2026-09-02",
+       "count": 52
       },
       "history": {
        "2025-07": {
@@ -202,34 +208,40 @@
         "median_sold_price": 306500,
         "median_sold_price_per_sqft": 263.11,
         "sold_count": 8
+       },
+       "2026-08": {
+        "median_days_on_market": 89.0,
+        "median_sold_price": 288500,
+        "median_sold_price_per_sqft": 223.78,
+        "sold_count": 10
        }
       },
       "label": "Condo",
       "median_days_on_market": {
-       "mom_pct": -28.7,
-       "value": 38.5,
-       "yoy_pct": 32.76
+       "mom_pct": 131.17,
+       "value": 89.0,
+       "yoy_pct": 263.27
       },
       "median_sold_price": {
-       "mom_pct": 6.57,
-       "value": 306500,
-       "yoy_pct": -8.3
+       "mom_pct": -5.87,
+       "value": 288500,
+       "yoy_pct": -19.86
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": 3.41,
-       "value": 263.11,
-       "yoy_pct": 3.43
+       "mom_pct": -14.95,
+       "value": 223.78,
+       "yoy_pct": 0.17
       },
       "sold_count": {
-       "mom_pct": -27.27,
-       "value": 8,
-       "yoy_pct": -42.86
+       "mom_pct": 25.0,
+       "value": 10,
+       "yoy_pct": -28.57
       }
      },
      "multi_family": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 25
+       "as_of": "2026-09-02",
+       "count": 23
       },
       "history": {
        "2025-07": {
@@ -309,34 +321,40 @@
         "median_sold_price": 740000,
         "median_sold_price_per_sqft": 219.09,
         "sold_count": 3
+       },
+       "2026-08": {
+        "median_days_on_market": 97.5,
+        "median_sold_price": 1325250,
+        "median_sold_price_per_sqft": 212.41,
+        "sold_count": 2
        }
       },
       "label": "Multi-Family (2+ units)",
       "median_days_on_market": {
-       "mom_pct": -9.18,
-       "value": 89.0,
-       "yoy_pct": 117.07
+       "mom_pct": 9.55,
+       "value": 97.5,
+       "yoy_pct": 204.69
       },
       "median_sold_price": {
-       "mom_pct": 38.84,
-       "value": 740000,
-       "yoy_pct": 18.4
+       "mom_pct": 79.09,
+       "value": 1325250,
+       "yoy_pct": 289.78
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": -19.83,
-       "value": 219.09,
-       "yoy_pct": 19.89
+       "mom_pct": -3.05,
+       "value": 212.41,
+       "yoy_pct": 48.43
       },
       "sold_count": {
-       "mom_pct": 50.0,
-       "value": 3,
-       "yoy_pct": 200.0
+       "mom_pct": -33.33,
+       "value": 2,
+       "yoy_pct": 100.0
       }
      },
      "single_family": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 751
+       "as_of": "2026-09-02",
+       "count": 767
       },
       "history": {
        "2025-07": {
@@ -416,34 +434,40 @@
         "median_sold_price": 575000,
         "median_sold_price_per_sqft": 225.12,
         "sold_count": 279
+       },
+       "2026-08": {
+        "median_days_on_market": 39.0,
+        "median_sold_price": 560000,
+        "median_sold_price_per_sqft": 233.48,
+        "sold_count": 243
        }
       },
       "label": "Single Family",
       "median_days_on_market": {
-       "mom_pct": 6.06,
-       "value": 35.0,
-       "yoy_pct": 11.11
+       "mom_pct": 11.43,
+       "value": 39.0,
+       "yoy_pct": 21.88
       },
       "median_sold_price": {
-       "mom_pct": 0.17,
-       "value": 575000,
-       "yoy_pct": -0.86
+       "mom_pct": -2.61,
+       "value": 560000,
+       "yoy_pct": -2.61
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": -1.26,
-       "value": 225.12,
-       "yoy_pct": 1.26
+       "mom_pct": 3.71,
+       "value": 233.48,
+       "yoy_pct": 7.3
       },
       "sold_count": {
-       "mom_pct": 0.72,
-       "value": 279,
-       "yoy_pct": 1.82
+       "mom_pct": -12.9,
+       "value": 243,
+       "yoy_pct": -16.49
       }
      },
      "townhouse": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 162
+       "as_of": "2026-09-02",
+       "count": 156
       },
       "history": {
        "2025-07": {
@@ -523,28 +547,34 @@
         "median_sold_price": 416500,
         "median_sold_price_per_sqft": 249.91,
         "sold_count": 42
+       },
+       "2026-08": {
+        "median_days_on_market": 49.0,
+        "median_sold_price": 418000,
+        "median_sold_price_per_sqft": 239.57,
+        "sold_count": 35
        }
       },
       "label": "Townhouse",
       "median_days_on_market": {
-       "mom_pct": 2.7,
-       "value": 38.0,
-       "yoy_pct": 2.7
+       "mom_pct": 28.95,
+       "value": 49.0,
+       "yoy_pct": -2.0
       },
       "median_sold_price": {
-       "mom_pct": -2.6,
-       "value": 416500,
-       "yoy_pct": -3.08
+       "mom_pct": 0.36,
+       "value": 418000,
+       "yoy_pct": -9.13
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": 10.21,
-       "value": 249.91,
-       "yoy_pct": -2.3
+       "mom_pct": -4.14,
+       "value": 239.57,
+       "yoy_pct": 2.37
       },
       "sold_count": {
-       "mom_pct": -17.65,
-       "value": 42,
-       "yoy_pct": -8.7
+       "mom_pct": -16.67,
+       "value": 35,
+       "yoy_pct": -12.5
       }
      }
     },
@@ -555,7 +585,7 @@
   "layton": {
    "derived": {
     "price_to_rent_note": "Median single-family sold price (WFRMLS) divided by 12x median asking rent (RentCast).",
-    "price_to_rent_ratio": 24.8
+    "price_to_rent_ratio": 23.5
    },
    "label": "Layton",
    "listing_prices": {
@@ -632,51 +662,55 @@
      },
      "2026-08": {
       "median_days_on_market": 45,
-      "median_listing_price": 432000,
-      "total_listings": 393
+      "median_listing_price": 435000,
+      "total_listings": 396
      }
     },
     "median_listing_price": {
-     "mom_pct": 1.27,
-     "value": 438000,
-     "yoy_pct": -2.65
+     "mom_pct": -0.68,
+     "value": 435000,
+     "yoy_pct": -3.33
     },
     "source": "RentCast (active listing ASKING prices -- not sold prices)"
    },
    "rentals": {
     "active_rentals": {
-     "mom_pct": 20.51,
-     "value": 188,
-     "yoy_pct": 33.33
+     "mom_pct": -1.06,
+     "value": 186,
+     "yoy_pct": 25.68
     },
     "by_bedrooms": {
      "0": {
-      "listings": 4,
+      "listings": 3,
       "median_rent": 1050
      },
      "1": {
-      "listings": 30,
-      "median_rent": 1340
+      "listings": 26,
+      "median_rent": 1299
      },
      "2": {
-      "listings": 47,
-      "median_rent": 1400
+      "listings": 38,
+      "median_rent": 1350
      },
      "3": {
       "listings": 55,
-      "median_rent": 2075
+      "median_rent": 2050
      },
      "4": {
-      "listings": 33,
-      "median_rent": 2520
+      "listings": 37,
+      "median_rent": 2500
      },
      "5": {
-      "listings": 16,
-      "median_rent": 2780
+      "listings": 22,
+      "median_rent": 2802
      },
      "6": {
-      "listings": 3,
-      "median_rent": 625
+      "listings": 4,
+      "median_rent": 738
+     },
+     "7": {
+      "listings": 1,
+      "median_rent": 3050
      }
     },
     "history": {
@@ -752,22 +786,22 @@
      },
      "2026-08": {
       "median_days_on_market": 14,
-      "median_rent": 1875,
-      "total_listings": 184
+      "median_rent": 1950,
+      "total_listings": 186
      }
     },
     "median_days_on_market": {
-     "mom_pct": 100.0,
-     "value": 2,
-     "yoy_pct": 100.0
+     "mom_pct": 600.0,
+     "value": 14,
+     "yoy_pct": 1300.0
     },
     "median_rent": {
-     "mom_pct": 0.0,
-     "value": 1800,
-     "yoy_pct": -12.2
+     "mom_pct": 8.33,
+     "value": 1950,
+     "yoy_pct": 3.45
     },
-    "median_rent_per_sqft": 1.35,
-    "new_listings": 93,
+    "median_rent_per_sqft": 1.32,
+    "new_listings": 68,
     "scope_label": null,
     "source": "RentCast (active listing asking rents, ZIP-aggregated)",
     "zips_used": [
@@ -779,8 +813,8 @@
     "segments": {
      "all_residential": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 253
+       "as_of": "2026-09-02",
+       "count": 255
       },
       "history": {
        "2025-07": {
@@ -860,33 +894,39 @@
         "median_sold_price": 489900,
         "median_sold_price_per_sqft": 217.85,
         "sold_count": 80
+       },
+       "2026-08": {
+        "median_days_on_market": 36.0,
+        "median_sold_price": 515000,
+        "median_sold_price_per_sqft": 224.67,
+        "sold_count": 77
        }
       },
       "label": "All Residential",
       "median_days_on_market": {
-       "mom_pct": -1.22,
-       "value": 40.5,
-       "yoy_pct": 35.0
+       "mom_pct": -11.11,
+       "value": 36.0,
+       "yoy_pct": -5.26
       },
       "median_sold_price": {
-       "mom_pct": 0.49,
-       "value": 489900,
-       "yoy_pct": -2.02
+       "mom_pct": 5.12,
+       "value": 515000,
+       "yoy_pct": 0.49
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": -2.74,
-       "value": 217.85,
-       "yoy_pct": 0.03
+       "mom_pct": 3.13,
+       "value": 224.67,
+       "yoy_pct": 6.45
       },
       "sold_count": {
-       "mom_pct": -11.11,
-       "value": 80,
-       "yoy_pct": 3.9
+       "mom_pct": -3.75,
+       "value": 77,
+       "yoy_pct": 1.32
       }
      },
      "condo": {
       "active_listings": {
-       "as_of": "2026-08-25",
+       "as_of": "2026-09-02",
        "count": 8
       },
       "history": {
@@ -967,33 +1007,39 @@
         "median_sold_price": 400000,
         "median_sold_price_per_sqft": 132.63,
         "sold_count": 1
+       },
+       "2026-08": {
+        "median_days_on_market": null,
+        "median_sold_price": null,
+        "median_sold_price_per_sqft": null,
+        "sold_count": 0
        }
       },
       "label": "Condo",
       "median_days_on_market": {
-       "mom_pct": -21.82,
-       "value": 43.0,
-       "yoy_pct": -15.69
+       "mom_pct": null,
+       "value": null,
+       "yoy_pct": null
       },
       "median_sold_price": {
-       "mom_pct": 27.84,
-       "value": 400000,
-       "yoy_pct": 18.17
+       "mom_pct": null,
+       "value": null,
+       "yoy_pct": null
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": -41.36,
-       "value": 132.63,
-       "yoy_pct": -23.43
+       "mom_pct": null,
+       "value": null,
+       "yoy_pct": null
       },
       "sold_count": {
-       "mom_pct": -66.67,
-       "value": 1,
-       "yoy_pct": -50.0
+       "mom_pct": -100.0,
+       "value": 0,
+       "yoy_pct": null
       }
      },
      "multi_family": {
       "active_listings": {
-       "as_of": "2026-08-25",
+       "as_of": "2026-09-02",
        "count": 6
       },
       "history": {
@@ -1074,6 +1120,12 @@
         "median_sold_price": null,
         "median_sold_price_per_sqft": null,
         "sold_count": 0
+       },
+       "2026-08": {
+        "median_days_on_market": null,
+        "median_sold_price": null,
+        "median_sold_price_per_sqft": null,
+        "sold_count": 0
        }
       },
       "label": "Multi-Family (2+ units)",
@@ -1093,15 +1145,15 @@
        "yoy_pct": null
       },
       "sold_count": {
-       "mom_pct": -100.0,
+       "mom_pct": null,
        "value": 0,
        "yoy_pct": null
       }
      },
      "single_family": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 158
+       "as_of": "2026-09-02",
+       "count": 162
       },
       "history": {
        "2025-07": {
@@ -1181,34 +1233,40 @@
         "median_sold_price": 535000,
         "median_sold_price_per_sqft": 219.14,
         "sold_count": 58
+       },
+       "2026-08": {
+        "median_days_on_market": 37.0,
+        "median_sold_price": 549900,
+        "median_sold_price_per_sqft": 228.73,
+        "sold_count": 62
        }
       },
       "label": "Single Family",
       "median_days_on_market": {
-       "mom_pct": -8.33,
-       "value": 33.0,
-       "yoy_pct": 15.79
+       "mom_pct": 12.12,
+       "value": 37.0,
+       "yoy_pct": 4.23
       },
       "median_sold_price": {
-       "mom_pct": -2.73,
-       "value": 535000,
-       "yoy_pct": -2.28
+       "mom_pct": 2.79,
+       "value": 549900,
+       "yoy_pct": 0.58
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": -3.81,
-       "value": 219.14,
-       "yoy_pct": -0.47
+       "mom_pct": 4.38,
+       "value": 228.73,
+       "yoy_pct": 7.71
       },
       "sold_count": {
-       "mom_pct": -7.94,
-       "value": 58,
-       "yoy_pct": -3.33
+       "mom_pct": 6.9,
+       "value": 62,
+       "yoy_pct": -6.06
       }
      },
      "townhouse": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 39
+       "as_of": "2026-09-02",
+       "count": 40
       },
       "history": {
        "2025-07": {
@@ -1288,28 +1346,34 @@
         "median_sold_price": 415750,
         "median_sold_price_per_sqft": 233.37,
         "sold_count": 14
+       },
+       "2026-08": {
+        "median_days_on_market": 22.0,
+        "median_sold_price": 427495,
+        "median_sold_price_per_sqft": 218.01,
+        "sold_count": 10
        }
       },
       "label": "Townhouse",
       "median_days_on_market": {
-       "mom_pct": -4.24,
-       "value": 56.5,
-       "yoy_pct": 3.67
+       "mom_pct": -61.06,
+       "value": 22.0,
+       "yoy_pct": -33.33
       },
       "median_sold_price": {
-       "mom_pct": -0.54,
-       "value": 415750,
-       "yoy_pct": 1.41
+       "mom_pct": 2.83,
+       "value": 427495,
+       "yoy_pct": 2.52
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": 9.05,
-       "value": 233.37,
-       "yoy_pct": 1.09
+       "mom_pct": -6.58,
+       "value": 218.01,
+       "yoy_pct": 7.31
       },
       "sold_count": {
-       "mom_pct": -17.65,
-       "value": 14,
-       "yoy_pct": 75.0
+       "mom_pct": -28.57,
+       "value": 10,
+       "yoy_pct": 66.67
       }
      }
     },
@@ -1320,7 +1384,7 @@
   "millcreek": {
    "derived": {
     "price_to_rent_note": "Median single-family sold price (WFRMLS) divided by 12x median asking rent (RentCast).",
-    "price_to_rent_ratio": 40.9
+    "price_to_rent_ratio": 43.6
    },
    "label": "Millcreek",
    "listing_prices": {
@@ -1397,51 +1461,51 @@
      },
      "2026-08": {
       "median_days_on_market": 46,
-      "median_listing_price": 749950,
-      "total_listings": 256
+      "median_listing_price": 739900,
+      "total_listings": 253
      }
     },
     "median_listing_price": {
-     "mom_pct": -6.47,
-     "value": 795000,
-     "yoy_pct": -17.19
+     "mom_pct": -6.93,
+     "value": 739900,
+     "yoy_pct": -15.92
     },
     "source": "RentCast (active listing ASKING prices -- not sold prices)"
    },
    "rentals": {
     "active_rentals": {
-     "mom_pct": 22.31,
+     "mom_pct": 0.0,
      "value": 159,
-     "yoy_pct": 89.29
+     "yoy_pct": 93.9
     },
     "by_bedrooms": {
      "0": {
-      "listings": 3,
-      "median_rent": 1200
+      "listings": 4,
+      "median_rent": 1088
      },
      "1": {
-      "listings": 32,
-      "median_rent": 1148
+      "listings": 36,
+      "median_rent": 1100
      },
      "2": {
       "listings": 51,
-      "median_rent": 1350
+      "median_rent": 1490
      },
      "3": {
-      "listings": 35,
-      "median_rent": 2650
+      "listings": 24,
+      "median_rent": 2395
      },
      "4": {
-      "listings": 27,
-      "median_rent": 2990
+      "listings": 30,
+      "median_rent": 2895
      },
      "5": {
-      "listings": 5,
+      "listings": 9,
       "median_rent": 4200
      },
      "6": {
-      "listings": 4,
-      "median_rent": 4250
+      "listings": 3,
+      "median_rent": 4950
      },
      "7": {
       "listings": 2,
@@ -1521,22 +1585,22 @@
      },
      "2026-08": {
       "median_days_on_market": 9,
-      "median_rent": 1550,
-      "total_listings": 160
+      "median_rent": 1500,
+      "total_listings": 159
      }
     },
     "median_days_on_market": {
-     "mom_pct": 0.0,
-     "value": 1,
-     "yoy_pct": -83.33
+     "mom_pct": 800.0,
+     "value": 9,
+     "yoy_pct": 800.0
     },
     "median_rent": {
-     "mom_pct": -12.23,
-     "value": 1650,
-     "yoy_pct": -33.87
+     "mom_pct": -9.09,
+     "value": 1500,
+     "yoy_pct": -18.92
     },
     "median_rent_per_sqft": 1.55,
-    "new_listings": 73,
+    "new_listings": 69,
     "scope_label": null,
     "source": "RentCast (active listing asking rents, ZIP-aggregated)",
     "zips_used": [
@@ -1548,8 +1612,8 @@
     "segments": {
      "all_residential": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 134
+       "as_of": "2026-09-02",
+       "count": 141
       },
       "history": {
        "2025-07": {
@@ -1629,34 +1693,40 @@
         "median_sold_price": 670000,
         "median_sold_price_per_sqft": 306.48,
         "sold_count": 37
+       },
+       "2026-08": {
+        "median_days_on_market": 40.0,
+        "median_sold_price": 630000,
+        "median_sold_price_per_sqft": 304.49,
+        "sold_count": 31
        }
       },
       "label": "All Residential",
       "median_days_on_market": {
-       "mom_pct": -27.59,
-       "value": 21.0,
-       "yoy_pct": -33.33
+       "mom_pct": 90.48,
+       "value": 40.0,
+       "yoy_pct": -4.76
       },
       "median_sold_price": {
-       "mom_pct": 8.06,
-       "value": 670000,
-       "yoy_pct": 4.69
+       "mom_pct": -5.97,
+       "value": 630000,
+       "yoy_pct": -2.33
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": -1.29,
-       "value": 306.48,
-       "yoy_pct": 5.97
+       "mom_pct": -0.65,
+       "value": 304.49,
+       "yoy_pct": -3.75
       },
       "sold_count": {
-       "mom_pct": -11.9,
-       "value": 37,
-       "yoy_pct": 2.78
+       "mom_pct": -16.22,
+       "value": 31,
+       "yoy_pct": -16.22
       }
      },
      "condo": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 24
+       "as_of": "2026-09-02",
+       "count": 26
       },
       "history": {
        "2025-07": {
@@ -1736,34 +1806,40 @@
         "median_sold_price": 381000,
         "median_sold_price_per_sqft": 321.5,
         "sold_count": 4
+       },
+       "2026-08": {
+        "median_days_on_market": 58.0,
+        "median_sold_price": 335000,
+        "median_sold_price_per_sqft": 279.07,
+        "sold_count": 5
        }
       },
       "label": "Condo",
       "median_days_on_market": {
-       "mom_pct": -28.57,
-       "value": 20.0,
-       "yoy_pct": -70.15
+       "mom_pct": 190.0,
+       "value": 58.0,
+       "yoy_pct": -4.92
       },
       "median_sold_price": {
-       "mom_pct": 34.87,
-       "value": 381000,
-       "yoy_pct": 5.83
+       "mom_pct": -12.07,
+       "value": 335000,
+       "yoy_pct": 1.0
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": 25.47,
-       "value": 321.5,
-       "yoy_pct": 8.06
+       "mom_pct": -13.2,
+       "value": 279.07,
+       "yoy_pct": -6.86
       },
       "sold_count": {
-       "mom_pct": -33.33,
-       "value": 4,
-       "yoy_pct": -55.56
+       "mom_pct": 25.0,
+       "value": 5,
+       "yoy_pct": -50.0
       }
      },
      "multi_family": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 12
+       "as_of": "2026-09-02",
+       "count": 14
       },
       "history": {
        "2025-07": {
@@ -1843,34 +1919,40 @@
         "median_sold_price": null,
         "median_sold_price_per_sqft": null,
         "sold_count": 0
+       },
+       "2026-08": {
+        "median_days_on_market": 84.0,
+        "median_sold_price": 845000,
+        "median_sold_price_per_sqft": 215.56,
+        "sold_count": 1
        }
       },
       "label": "Multi-Family (2+ units)",
       "median_days_on_market": {
        "mom_pct": null,
-       "value": null,
-       "yoy_pct": null
+       "value": 84.0,
+       "yoy_pct": 162.5
       },
       "median_sold_price": {
        "mom_pct": null,
-       "value": null,
-       "yoy_pct": null
+       "value": 845000,
+       "yoy_pct": -1.11
       },
       "median_sold_price_per_sqft": {
        "mom_pct": null,
-       "value": null,
-       "yoy_pct": null
+       "value": 215.56,
+       "yoy_pct": -34.71
       },
       "sold_count": {
-       "mom_pct": -100.0,
-       "value": 0,
-       "yoy_pct": -100.0
+       "mom_pct": null,
+       "value": 1,
+       "yoy_pct": -50.0
       }
      },
      "single_family": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 66
+       "as_of": "2026-09-02",
+       "count": 69
       },
       "history": {
        "2025-07": {
@@ -1950,33 +2032,39 @@
         "median_sold_price": 810000,
         "median_sold_price_per_sqft": 328.36,
         "sold_count": 23
+       },
+       "2026-08": {
+        "median_days_on_market": 40.0,
+        "median_sold_price": 785000,
+        "median_sold_price_per_sqft": 332.01,
+        "sold_count": 23
        }
       },
       "label": "Single Family",
       "median_days_on_market": {
-       "mom_pct": 47.37,
-       "value": 28.0,
-       "yoy_pct": 5.66
+       "mom_pct": 42.86,
+       "value": 40.0,
+       "yoy_pct": 12.68
       },
       "median_sold_price": {
-       "mom_pct": -5.81,
-       "value": 810000,
-       "yoy_pct": 7.64
+       "mom_pct": -3.09,
+       "value": 785000,
+       "yoy_pct": 3.43
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": -3.99,
-       "value": 328.36,
-       "yoy_pct": 6.17
+       "mom_pct": 1.11,
+       "value": 332.01,
+       "yoy_pct": -1.59
       },
       "sold_count": {
-       "mom_pct": 9.52,
+       "mom_pct": 0.0,
        "value": 23,
-       "yoy_pct": 15.0
+       "yoy_pct": -4.17
       }
      },
      "townhouse": {
       "active_listings": {
-       "as_of": "2026-08-25",
+       "as_of": "2026-09-02",
        "count": 32
       },
       "history": {
@@ -2057,27 +2145,33 @@
         "median_sold_price": 584500,
         "median_sold_price_per_sqft": 289.44,
         "sold_count": 10
+       },
+       "2026-08": {
+        "median_days_on_market": 0.5,
+        "median_sold_price": 545000,
+        "median_sold_price_per_sqft": 335.08,
+        "sold_count": 2
        }
       },
       "label": "Townhouse",
       "median_days_on_market": {
-       "mom_pct": -62.5,
-       "value": 10.5,
-       "yoy_pct": -38.24
+       "mom_pct": -95.24,
+       "value": 0.5,
+       "yoy_pct": -99.4
       },
       "median_sold_price": {
-       "mom_pct": 0.97,
-       "value": 584500,
-       "yoy_pct": -14.42
+       "mom_pct": -6.76,
+       "value": 545000,
+       "yoy_pct": -7.63
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": 0.0,
-       "value": 289.44,
-       "yoy_pct": 15.45
+       "mom_pct": 15.77,
+       "value": 335.08,
+       "yoy_pct": -11.86
       },
       "sold_count": {
-       "mom_pct": -23.08,
-       "value": 10,
+       "mom_pct": -80.0,
+       "value": 2,
        "yoy_pct": 100.0
       }
      }
@@ -2089,7 +2183,7 @@
   "ogden": {
    "derived": {
     "price_to_rent_note": "Median single-family sold price (WFRMLS) divided by 12x median asking rent (RentCast).",
-    "price_to_rent_ratio": 21.8
+    "price_to_rent_ratio": 21.9
    },
    "label": "Ogden",
    "listing_prices": {
@@ -2165,52 +2259,52 @@
       "total_listings": 1163
      },
      "2026-08": {
-      "median_days_on_market": 44,
+      "median_days_on_market": 45,
       "median_listing_price": 435000,
-      "total_listings": 1189
+      "total_listings": 1200
      }
     },
     "median_listing_price": {
-     "mom_pct": 1.38,
-     "value": 434900,
-     "yoy_pct": -4.94
+     "mom_pct": 0.02,
+     "value": 435000,
+     "yoy_pct": -5.43
     },
     "source": "RentCast (active listing ASKING prices -- not sold prices)"
    },
    "rentals": {
     "active_rentals": {
-     "mom_pct": 7.64,
-     "value": 521,
-     "yoy_pct": 14.0
+     "mom_pct": 1.73,
+     "value": 530,
+     "yoy_pct": 7.51
     },
     "by_bedrooms": {
      "0": {
-      "listings": 18,
-      "median_rent": 925
+      "listings": 21,
+      "median_rent": 900
      },
      "1": {
-      "listings": 119,
-      "median_rent": 950
+      "listings": 113,
+      "median_rent": 995
      },
      "2": {
-      "listings": 158,
+      "listings": 157,
       "median_rent": 1295
      },
      "3": {
-      "listings": 165,
-      "median_rent": 1889
+      "listings": 167,
+      "median_rent": 1895
      },
      "4": {
-      "listings": 39,
-      "median_rent": 2099
+      "listings": 49,
+      "median_rent": 2100
      },
      "5": {
-      "listings": 15,
+      "listings": 17,
       "median_rent": 2500
      },
      "6": {
-      "listings": 7,
-      "median_rent": 700
+      "listings": 6,
+      "median_rent": 2738
      }
     },
     "history": {
@@ -2285,23 +2379,23 @@
       "total_listings": 521
      },
      "2026-08": {
-      "median_days_on_market": 9,
+      "median_days_on_market": 6,
       "median_rent": 1500,
-      "total_listings": 532
+      "total_listings": 530
      }
     },
     "median_days_on_market": {
-     "mom_pct": 114.29,
-     "value": 15,
-     "yoy_pct": 650.0
+     "mom_pct": -60.0,
+     "value": 6,
+     "yoy_pct": 50.0
     },
     "median_rent": {
-     "mom_pct": 7.53,
+     "mom_pct": 0.0,
      "value": 1500,
-     "yoy_pct": 2.25
+     "yoy_pct": 7.53
     },
     "median_rent_per_sqft": 1.31,
-    "new_listings": 197,
+    "new_listings": 192,
     "scope_label": null,
     "source": "RentCast (active listing asking rents, ZIP-aggregated)",
     "zips_used": [
@@ -2314,8 +2408,8 @@
     "segments": {
      "all_residential": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 434
+       "as_of": "2026-09-02",
+       "count": 423
       },
       "history": {
        "2025-07": {
@@ -2395,34 +2489,40 @@
         "median_sold_price": 367500,
         "median_sold_price_per_sqft": 225.67,
         "sold_count": 112
+       },
+       "2026-08": {
+        "median_days_on_market": 55.0,
+        "median_sold_price": 369495,
+        "median_sold_price_per_sqft": 219.18,
+        "sold_count": 96
        }
       },
       "label": "All Residential",
       "median_days_on_market": {
-       "mom_pct": 20.0,
-       "value": 45.0,
-       "yoy_pct": 26.76
+       "mom_pct": 22.22,
+       "value": 55.0,
+       "yoy_pct": 34.15
       },
       "median_sold_price": {
-       "mom_pct": -6.37,
-       "value": 367500,
-       "yoy_pct": -7.61
+       "mom_pct": 0.54,
+       "value": 369495,
+       "yoy_pct": -4.65
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": 1.96,
-       "value": 225.67,
-       "yoy_pct": 1.17
+       "mom_pct": -2.88,
+       "value": 219.18,
+       "yoy_pct": 1.64
       },
       "sold_count": {
-       "mom_pct": 21.74,
-       "value": 112,
-       "yoy_pct": 16.67
+       "mom_pct": -14.29,
+       "value": 96,
+       "yoy_pct": -5.88
       }
      },
      "condo": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 35
+       "as_of": "2026-09-02",
+       "count": 32
       },
       "history": {
        "2025-07": {
@@ -2502,34 +2602,40 @@
         "median_sold_price": 299900,
         "median_sold_price_per_sqft": 161.62,
         "sold_count": 7
+       },
+       "2026-08": {
+        "median_days_on_market": 70.5,
+        "median_sold_price": 303750,
+        "median_sold_price_per_sqft": 200.09,
+        "sold_count": 8
        }
       },
       "label": "Condo",
       "median_days_on_market": {
-       "mom_pct": 0.79,
-       "value": 64.0,
-       "yoy_pct": 88.24
+       "mom_pct": 10.16,
+       "value": 70.5,
+       "yoy_pct": 252.5
       },
       "median_sold_price": {
-       "mom_pct": 7.68,
-       "value": 299900,
-       "yoy_pct": -6.25
+       "mom_pct": 1.28,
+       "value": 303750,
+       "yoy_pct": 25.52
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": -32.59,
-       "value": 161.62,
-       "yoy_pct": -22.8
+       "mom_pct": 23.8,
+       "value": 200.09,
+       "yoy_pct": -4.62
       },
       "sold_count": {
-       "mom_pct": -30.0,
-       "value": 7,
-       "yoy_pct": 0.0
+       "mom_pct": 14.29,
+       "value": 8,
+       "yoy_pct": -11.11
       }
      },
      "multi_family": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 51
+       "as_of": "2026-09-02",
+       "count": 48
       },
       "history": {
        "2025-07": {
@@ -2609,34 +2715,40 @@
         "median_sold_price": 466500,
         "median_sold_price_per_sqft": 162.66,
         "sold_count": 3
+       },
+       "2026-08": {
+        "median_days_on_market": 387.5,
+        "median_sold_price": 488850,
+        "median_sold_price_per_sqft": 196.53,
+        "sold_count": 2
        }
       },
       "label": "Multi-Family (2+ units)",
       "median_days_on_market": {
-       "mom_pct": -86.46,
-       "value": 39.0,
-       "yoy_pct": -17.02
+       "mom_pct": 893.59,
+       "value": 387.5,
+       "yoy_pct": 770.79
       },
       "median_sold_price": {
-       "mom_pct": -64.92,
-       "value": 466500,
-       "yoy_pct": -5.66
+       "mom_pct": 4.79,
+       "value": 488850,
+       "yoy_pct": -14.69
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": -42.76,
-       "value": 162.66,
-       "yoy_pct": -34.31
+       "mom_pct": 20.82,
+       "value": 196.53,
+       "yoy_pct": -9.15
       },
       "sold_count": {
-       "mom_pct": 200.0,
-       "value": 3,
-       "yoy_pct": -50.0
+       "mom_pct": -33.33,
+       "value": 2,
+       "yoy_pct": -66.67
       }
      },
      "single_family": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 255
+       "as_of": "2026-09-02",
+       "count": 253
       },
       "history": {
        "2025-07": {
@@ -2716,34 +2828,40 @@
         "median_sold_price": 392500,
         "median_sold_price_per_sqft": 233.55,
         "sold_count": 86
+       },
+       "2026-08": {
+        "median_days_on_market": 53.5,
+        "median_sold_price": 395000,
+        "median_sold_price_per_sqft": 224.91,
+        "sold_count": 70
        }
       },
       "label": "Single Family",
       "median_days_on_market": {
-       "mom_pct": 32.81,
-       "value": 42.5,
-       "yoy_pct": 21.43
+       "mom_pct": 25.88,
+       "value": 53.5,
+       "yoy_pct": 30.49
       },
       "median_sold_price": {
-       "mom_pct": -4.15,
-       "value": 392500,
-       "yoy_pct": -1.38
+       "mom_pct": 0.64,
+       "value": 395000,
+       "yoy_pct": 1.28
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": 5.1,
-       "value": 233.55,
-       "yoy_pct": 2.58
+       "mom_pct": -3.7,
+       "value": 224.91,
+       "yoy_pct": 4.62
       },
       "sold_count": {
-       "mom_pct": 19.44,
-       "value": 86,
-       "yoy_pct": 8.86
+       "mom_pct": -18.6,
+       "value": 70,
+       "yoy_pct": -16.67
       }
      },
      "townhouse": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 68
+       "as_of": "2026-09-02",
+       "count": 66
       },
       "history": {
        "2025-07": {
@@ -2823,28 +2941,34 @@
         "median_sold_price": 319000,
         "median_sold_price_per_sqft": 213.21,
         "sold_count": 14
+       },
+       "2026-08": {
+        "median_days_on_market": 18.0,
+        "median_sold_price": 337400,
+        "median_sold_price_per_sqft": 203.47,
+        "sold_count": 11
        }
       },
       "label": "Townhouse",
       "median_days_on_market": {
-       "mom_pct": 81.82,
-       "value": 60.0,
-       "yoy_pct": -56.68
+       "mom_pct": -70.0,
+       "value": 18.0,
+       "yoy_pct": -47.06
       },
       "median_sold_price": {
-       "mom_pct": -17.99,
-       "value": 319000,
-       "yoy_pct": -4.99
+       "mom_pct": 5.77,
+       "value": 337400,
+       "yoy_pct": 2.55
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": 1.79,
-       "value": 213.21,
-       "yoy_pct": -6.19
+       "mom_pct": -4.57,
+       "value": 203.47,
+       "yoy_pct": -10.36
       },
       "sold_count": {
-       "mom_pct": 100.0,
-       "value": 14,
-       "yoy_pct": 600.0
+       "mom_pct": -21.43,
+       "value": 11,
+       "yoy_pct": 450.0
       }
      }
     },
@@ -2855,7 +2979,7 @@
   "orem": {
    "derived": {
     "price_to_rent_note": "Median single-family sold price (WFRMLS) divided by 12x median asking rent (RentCast).",
-    "price_to_rent_ratio": 30.9
+    "price_to_rent_ratio": 33.5
    },
    "label": "Orem",
    "listing_prices": {
@@ -2931,43 +3055,43 @@
       "total_listings": 331
      },
      "2026-08": {
-      "median_days_on_market": 49,
-      "median_listing_price": 535000,
-      "total_listings": 332
+      "median_days_on_market": 51,
+      "median_listing_price": 525000,
+      "total_listings": 334
      }
     },
     "median_listing_price": {
-     "mom_pct": -0.74,
-     "value": 535000,
-     "yoy_pct": 7.0
+     "mom_pct": -1.87,
+     "value": 525000,
+     "yoy_pct": 5.02
     },
     "source": "RentCast (active listing ASKING prices -- not sold prices)"
    },
    "rentals": {
     "active_rentals": {
-     "mom_pct": 14.38,
-     "value": 342,
-     "yoy_pct": 29.55
+     "mom_pct": -1.75,
+     "value": 336,
+     "yoy_pct": 34.4
     },
     "by_bedrooms": {
      "0": {
-      "listings": 7,
+      "listings": 9,
       "median_rent": 850
      },
      "1": {
       "listings": 36,
-      "median_rent": 1000
+      "median_rent": 815
      },
      "2": {
-      "listings": 135,
+      "listings": 136,
       "median_rent": 1350
      },
      "3": {
-      "listings": 91,
-      "median_rent": 1800
+      "listings": 83,
+      "median_rent": 1775
      },
      "4": {
-      "listings": 39,
+      "listings": 40,
       "median_rent": 2300
      },
      "5": {
@@ -2975,8 +3099,8 @@
       "median_rent": 2500
      },
      "6": {
-      "listings": 10,
-      "median_rent": 2605
+      "listings": 8,
+      "median_rent": 2650
      },
      "7": {
       "listings": 2,
@@ -3055,23 +3179,23 @@
       "total_listings": 342
      },
      "2026-08": {
-      "median_days_on_market": 8,
-      "median_rent": 1400,
-      "total_listings": 346
+      "median_days_on_market": 10,
+      "median_rent": 1419,
+      "total_listings": 336
      }
     },
     "median_days_on_market": {
-     "mom_pct": 75.0,
-     "value": 7,
-     "yoy_pct": 600.0
+     "mom_pct": 42.86,
+     "value": 10,
+     "yoy_pct": 900.0
     },
     "median_rent": {
-     "mom_pct": 0.0,
-     "value": 1450,
-     "yoy_pct": 3.57
+     "mom_pct": -2.14,
+     "value": 1419,
+     "yoy_pct": 1.36
     },
-    "median_rent_per_sqft": 1.36,
-    "new_listings": 162,
+    "median_rent_per_sqft": 1.34,
+    "new_listings": 132,
     "scope_label": null,
     "source": "RentCast (active listing asking rents, ZIP-aggregated)",
     "zips_used": [
@@ -3084,8 +3208,8 @@
     "segments": {
      "all_residential": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 202
+       "as_of": "2026-09-02",
+       "count": 203
       },
       "history": {
        "2025-07": {
@@ -3165,34 +3289,40 @@
         "median_sold_price": 503500,
         "median_sold_price_per_sqft": 224.65,
         "sold_count": 66
+       },
+       "2026-08": {
+        "median_days_on_market": 53.0,
+        "median_sold_price": 535000,
+        "median_sold_price_per_sqft": 224.29,
+        "sold_count": 49
        }
       },
       "label": "All Residential",
       "median_days_on_market": {
-       "mom_pct": 36.54,
-       "value": 35.5,
-       "yoy_pct": 14.52
+       "mom_pct": 49.3,
+       "value": 53.0,
+       "yoy_pct": 35.9
       },
       "median_sold_price": {
-       "mom_pct": 0.7,
-       "value": 503500,
-       "yoy_pct": -0.3
+       "mom_pct": 6.26,
+       "value": 535000,
+       "yoy_pct": 1.9
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": -3.99,
-       "value": 224.65,
-       "yoy_pct": -9.58
+       "mom_pct": -0.16,
+       "value": 224.29,
+       "yoy_pct": -5.43
       },
       "sold_count": {
-       "mom_pct": -9.59,
-       "value": 66,
-       "yoy_pct": 0.0
+       "mom_pct": -25.76,
+       "value": 49,
+       "yoy_pct": -22.22
       }
      },
      "condo": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 42
+       "as_of": "2026-09-02",
+       "count": 43
       },
       "history": {
        "2025-07": {
@@ -3272,33 +3402,39 @@
         "median_sold_price": 305000,
         "median_sold_price_per_sqft": 263.63,
         "sold_count": 11
+       },
+       "2026-08": {
+        "median_days_on_market": 46.0,
+        "median_sold_price": 325000,
+        "median_sold_price_per_sqft": 224.29,
+        "sold_count": 5
        }
       },
       "label": "Condo",
       "median_days_on_market": {
-       "mom_pct": 30.77,
-       "value": 34.0,
-       "yoy_pct": -26.09
+       "mom_pct": 35.29,
+       "value": 46.0,
+       "yoy_pct": -23.33
       },
       "median_sold_price": {
-       "mom_pct": 16.86,
-       "value": 305000,
-       "yoy_pct": 11.35
+       "mom_pct": 6.56,
+       "value": 325000,
+       "yoy_pct": 10.36
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": -1.97,
-       "value": 263.63,
-       "yoy_pct": -15.74
+       "mom_pct": -14.92,
+       "value": 224.29,
+       "yoy_pct": -21.71
       },
       "sold_count": {
-       "mom_pct": 37.5,
-       "value": 11,
-       "yoy_pct": -26.67
+       "mom_pct": -54.55,
+       "value": 5,
+       "yoy_pct": -50.0
       }
      },
      "multi_family": {
       "active_listings": {
-       "as_of": "2026-08-25",
+       "as_of": "2026-09-02",
        "count": 7
       },
       "history": {
@@ -3379,34 +3515,40 @@
         "median_sold_price": 714500,
         "median_sold_price_per_sqft": 238.0,
         "sold_count": 2
+       },
+       "2026-08": {
+        "median_days_on_market": 68.5,
+        "median_sold_price": 1067500,
+        "median_sold_price_per_sqft": 220.55,
+        "sold_count": 2
        }
       },
       "label": "Multi-Family (2+ units)",
       "median_days_on_market": {
-       "mom_pct": 134.38,
-       "value": 37.5,
-       "yoy_pct": -47.18
+       "mom_pct": 82.67,
+       "value": 68.5,
+       "yoy_pct": 6750.0
       },
       "median_sold_price": {
-       "mom_pct": 26.46,
-       "value": 714500,
-       "yoy_pct": -9.1
+       "mom_pct": 49.41,
+       "value": 1067500,
+       "yoy_pct": 20.28
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": -6.95,
-       "value": 238.0,
-       "yoy_pct": -10.44
+       "mom_pct": -7.33,
+       "value": 220.55,
+       "yoy_pct": -18.89
       },
       "sold_count": {
-       "mom_pct": -50.0,
+       "mom_pct": 0.0,
        "value": 2,
-       "yoy_pct": -50.0
+       "yoy_pct": -33.33
       }
      },
      "single_family": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 112
+       "as_of": "2026-09-02",
+       "count": 114
       },
       "history": {
        "2025-07": {
@@ -3486,34 +3628,40 @@
         "median_sold_price": 538500,
         "median_sold_price_per_sqft": 220.09,
         "sold_count": 40
+       },
+       "2026-08": {
+        "median_days_on_market": 47.0,
+        "median_sold_price": 570000,
+        "median_sold_price_per_sqft": 223.71,
+        "sold_count": 35
        }
       },
       "label": "Single Family",
       "median_days_on_market": {
-       "mom_pct": 72.73,
-       "value": 38.0,
-       "yoy_pct": 28.81
+       "mom_pct": 23.68,
+       "value": 47.0,
+       "yoy_pct": 17.5
       },
       "median_sold_price": {
-       "mom_pct": 0.47,
-       "value": 538500,
-       "yoy_pct": -2.27
+       "mom_pct": 5.85,
+       "value": 570000,
+       "yoy_pct": 1.79
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": -2.6,
-       "value": 220.09,
-       "yoy_pct": -8.74
+       "mom_pct": 1.64,
+       "value": 223.71,
+       "yoy_pct": -2.87
       },
       "sold_count": {
-       "mom_pct": 2.56,
-       "value": 40,
-       "yoy_pct": 11.11
+       "mom_pct": -12.5,
+       "value": 35,
+       "yoy_pct": -5.41
       }
      },
      "townhouse": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 29
+       "as_of": "2026-09-02",
+       "count": 28
       },
       "history": {
        "2025-07": {
@@ -3593,28 +3741,34 @@
         "median_sold_price": 469900,
         "median_sold_price_per_sqft": 187.47,
         "sold_count": 13
+       },
+       "2026-08": {
+        "median_days_on_market": 63.5,
+        "median_sold_price": 437000,
+        "median_sold_price_per_sqft": 237.62,
+        "sold_count": 6
        }
       },
       "label": "Townhouse",
       "median_days_on_market": {
-       "mom_pct": 47.22,
-       "value": 53.0,
-       "yoy_pct": 231.25
+       "mom_pct": 19.81,
+       "value": 63.5,
+       "yoy_pct": 62.82
       },
       "median_sold_price": {
-       "mom_pct": 4.42,
-       "value": 469900,
-       "yoy_pct": -1.04
+       "mom_pct": -7.0,
+       "value": 437000,
+       "yoy_pct": -1.7
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": -9.36,
-       "value": 187.47,
-       "yoy_pct": -14.49
+       "mom_pct": 26.75,
+       "value": 237.62,
+       "yoy_pct": 8.61
       },
       "sold_count": {
-       "mom_pct": -27.78,
-       "value": 13,
-       "yoy_pct": 18.18
+       "mom_pct": -53.85,
+       "value": 6,
+       "yoy_pct": -45.45
       }
      }
     },
@@ -3625,7 +3779,7 @@
   "park-city": {
    "derived": {
     "price_to_rent_note": "Median single-family sold price (WFRMLS) divided by 12x median asking rent (RentCast).",
-    "price_to_rent_ratio": 69.2
+    "price_to_rent_ratio": 73.0
    },
    "label": "Park City",
    "listing_prices": {
@@ -3701,52 +3855,52 @@
       "total_listings": 1245
      },
      "2026-08": {
-      "median_days_on_market": 73,
+      "median_days_on_market": 75,
       "median_listing_price": 1500000,
-      "total_listings": 1247
+      "total_listings": 1244
      }
     },
     "median_listing_price": {
-     "mom_pct": 5.08,
-     "value": 1550000,
-     "yoy_pct": 10.71
+     "mom_pct": -3.23,
+     "value": 1500000,
+     "yoy_pct": 7.14
     },
     "source": "RentCast (active listing ASKING prices -- not sold prices)"
    },
    "rentals": {
     "active_rentals": {
-     "mom_pct": -1.67,
-     "value": 177,
-     "yoy_pct": 17.22
+     "mom_pct": 0.56,
+     "value": 178,
+     "yoy_pct": 33.83
     },
     "by_bedrooms": {
      "0": {
-      "listings": 16,
-      "median_rent": 1500
+      "listings": 17,
+      "median_rent": 1599
      },
      "1": {
-      "listings": 22,
-      "median_rent": 2000
+      "listings": 16,
+      "median_rent": 1825
      },
      "2": {
-      "listings": 53,
+      "listings": 55,
       "median_rent": 2800
      },
      "3": {
-      "listings": 42,
-      "median_rent": 3900
+      "listings": 47,
+      "median_rent": 3650
      },
      "4": {
-      "listings": 22,
-      "median_rent": 4556
+      "listings": 23,
+      "median_rent": 5200
      },
      "5": {
-      "listings": 19,
-      "median_rent": 7254
+      "listings": 16,
+      "median_rent": 6250
      },
      "6": {
-      "listings": 2,
-      "median_rent": 6250
+      "listings": 3,
+      "median_rent": 5000
      },
      "7": {
       "listings": 1,
@@ -3826,22 +3980,22 @@
      },
      "2026-08": {
       "median_days_on_market": 30,
-      "median_rent": 3200,
-      "total_listings": 181
+      "median_rent": 3400,
+      "total_listings": 178
      }
     },
     "median_days_on_market": {
-     "mom_pct": 40.0,
-     "value": 28,
-     "yoy_pct": 47.37
+     "mom_pct": 7.14,
+     "value": 30,
+     "yoy_pct": 500.0
     },
     "median_rent": {
-     "mom_pct": -8.57,
-     "value": 3200,
-     "yoy_pct": -12.33
+     "mom_pct": 6.25,
+     "value": 3400,
+     "yoy_pct": -2.86
     },
-    "median_rent_per_sqft": 2.4,
-    "new_listings": 62,
+    "median_rent_per_sqft": 2.36,
+    "new_listings": 40,
     "scope_label": null,
     "source": "RentCast (active listing asking rents, ZIP-aggregated)",
     "zips_used": [
@@ -3853,8 +4007,8 @@
     "segments": {
      "all_residential": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 648
+       "as_of": "2026-09-02",
+       "count": 643
       },
       "history": {
        "2025-07": {
@@ -3934,34 +4088,40 @@
         "median_sold_price": 2234000,
         "median_sold_price_per_sqft": 817.3,
         "sold_count": 66
+       },
+       "2026-08": {
+        "median_days_on_market": 49.0,
+        "median_sold_price": 1987500,
+        "median_sold_price_per_sqft": 886.16,
+        "sold_count": 79
        }
       },
       "label": "All Residential",
       "median_days_on_market": {
-       "mom_pct": -26.19,
-       "value": 31.0,
-       "yoy_pct": -17.33
+       "mom_pct": 58.06,
+       "value": 49.0,
+       "yoy_pct": -11.71
       },
       "median_sold_price": {
-       "mom_pct": 16.08,
-       "value": 2234000,
-       "yoy_pct": 24.28
+       "mom_pct": -11.03,
+       "value": 1987500,
+       "yoy_pct": 9.05
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": -6.62,
-       "value": 817.3,
-       "yoy_pct": 2.7
+       "mom_pct": 8.43,
+       "value": 886.16,
+       "yoy_pct": 9.74
       },
       "sold_count": {
-       "mom_pct": -17.5,
-       "value": 66,
-       "yoy_pct": -19.51
+       "mom_pct": 19.7,
+       "value": 79,
+       "yoy_pct": -22.55
       }
      },
      "condo": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 278
+       "as_of": "2026-09-02",
+       "count": 270
       },
       "history": {
        "2025-07": {
@@ -4041,33 +4201,39 @@
         "median_sold_price": 1085000,
         "median_sold_price_per_sqft": 946.39,
         "sold_count": 16
+       },
+       "2026-08": {
+        "median_days_on_market": 55.0,
+        "median_sold_price": 835999,
+        "median_sold_price_per_sqft": 855.75,
+        "sold_count": 23
        }
       },
       "label": "Condo",
       "median_days_on_market": {
-       "mom_pct": -18.57,
-       "value": 57.0,
-       "yoy_pct": -0.87
+       "mom_pct": -3.51,
+       "value": 55.0,
+       "yoy_pct": 17.02
       },
       "median_sold_price": {
-       "mom_pct": 4.08,
-       "value": 1085000,
-       "yoy_pct": 55.56
+       "mom_pct": -22.95,
+       "value": 835999,
+       "yoy_pct": 12.21
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": -7.28,
-       "value": 946.39,
-       "yoy_pct": 8.92
+       "mom_pct": -9.58,
+       "value": 855.75,
+       "yoy_pct": 10.53
       },
       "sold_count": {
-       "mom_pct": -30.43,
-       "value": 16,
-       "yoy_pct": -38.46
+       "mom_pct": 43.75,
+       "value": 23,
+       "yoy_pct": -32.35
       }
      },
      "multi_family": {
       "active_listings": {
-       "as_of": "2026-08-25",
+       "as_of": "2026-09-02",
        "count": 1
       },
       "history": {
@@ -4148,6 +4314,12 @@
         "median_sold_price": null,
         "median_sold_price_per_sqft": null,
         "sold_count": 0
+       },
+       "2026-08": {
+        "median_days_on_market": null,
+        "median_sold_price": null,
+        "median_sold_price_per_sqft": null,
+        "sold_count": 0
        }
       },
       "label": "Multi-Family (2+ units)",
@@ -4174,8 +4346,8 @@
      },
      "single_family": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 277
+       "as_of": "2026-09-02",
+       "count": 276
       },
       "history": {
        "2025-07": {
@@ -4255,34 +4427,40 @@
         "median_sold_price": 2657220,
         "median_sold_price_per_sqft": 713.69,
         "sold_count": 42
+       },
+       "2026-08": {
+        "median_days_on_market": 45.0,
+        "median_sold_price": 2980000,
+        "median_sold_price_per_sqft": 900.94,
+        "sold_count": 47
        }
       },
       "label": "Single Family",
       "median_days_on_market": {
-       "mom_pct": -35.29,
-       "value": 22.0,
-       "yoy_pct": -26.67
+       "mom_pct": 104.55,
+       "value": 45.0,
+       "yoy_pct": -44.44
       },
       "median_sold_price": {
-       "mom_pct": -4.24,
-       "value": 2657220,
-       "yoy_pct": 7.36
+       "mom_pct": 12.15,
+       "value": 2980000,
+       "yoy_pct": 5.14
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": -9.46,
-       "value": 713.69,
-       "yoy_pct": 5.63
+       "mom_pct": 26.24,
+       "value": 900.94,
+       "yoy_pct": 0.57
       },
       "sold_count": {
-       "mom_pct": -10.64,
-       "value": 42,
-       "yoy_pct": -2.33
+       "mom_pct": 11.9,
+       "value": 47,
+       "yoy_pct": -7.84
       }
      },
      "townhouse": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 91
+       "as_of": "2026-09-02",
+       "count": 95
       },
       "history": {
        "2025-07": {
@@ -4362,28 +4540,34 @@
         "median_sold_price": 1440000,
         "median_sold_price_per_sqft": 619.88,
         "sold_count": 8
+       },
+       "2026-08": {
+        "median_days_on_market": 31.0,
+        "median_sold_price": 1338000,
+        "median_sold_price_per_sqft": 886.16,
+        "sold_count": 9
        }
       },
       "label": "Townhouse",
       "median_days_on_market": {
-       "mom_pct": -1.33,
-       "value": 37.0,
-       "yoy_pct": -7.5
+       "mom_pct": -16.22,
+       "value": 31.0,
+       "yoy_pct": -26.19
       },
       "median_sold_price": {
-       "mom_pct": 3.72,
-       "value": 1440000,
-       "yoy_pct": -14.03
+       "mom_pct": -7.08,
+       "value": 1338000,
+       "yoy_pct": -0.82
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": -7.14,
-       "value": 619.88,
-       "yoy_pct": -17.54
+       "mom_pct": 42.96,
+       "value": 886.16,
+       "yoy_pct": 10.03
       },
       "sold_count": {
-       "mom_pct": -20.0,
-       "value": 8,
-       "yoy_pct": -38.46
+       "mom_pct": 12.5,
+       "value": 9,
+       "yoy_pct": -47.06
       }
      }
     },
@@ -4394,7 +4578,7 @@
   "provo": {
    "derived": {
     "price_to_rent_note": "Median single-family sold price (WFRMLS) divided by 12x median asking rent (RentCast).",
-    "price_to_rent_ratio": 44.7
+    "price_to_rent_ratio": 40.5
    },
    "label": "Provo",
    "listing_prices": {
@@ -4471,55 +4655,55 @@
      },
      "2026-08": {
       "median_days_on_market": 54,
-      "median_listing_price": 519900,
-      "total_listings": 475
+      "median_listing_price": 524900,
+      "total_listings": 477
      }
     },
     "median_listing_price": {
-     "mom_pct": 2.25,
-     "value": 500000,
-     "yoy_pct": 6.39
+     "mom_pct": 4.98,
+     "value": 524900,
+     "yoy_pct": 19.3
     },
     "source": "RentCast (active listing ASKING prices -- not sold prices)"
    },
    "rentals": {
     "active_rentals": {
-     "mom_pct": 10.94,
-     "value": 568,
-     "yoy_pct": 44.9
+     "mom_pct": -3.17,
+     "value": 550,
+     "yoy_pct": 41.75
     },
     "by_bedrooms": {
      "0": {
-      "listings": 31,
-      "median_rent": 1065
+      "listings": 22,
+      "median_rent": 995
      },
      "1": {
-      "listings": 160,
-      "median_rent": 650
+      "listings": 144,
+      "median_rent": 630
      },
      "2": {
-      "listings": 153,
-      "median_rent": 1275
+      "listings": 163,
+      "median_rent": 1270
      },
      "3": {
-      "listings": 133,
+      "listings": 130,
       "median_rent": 1725
      },
      "4": {
       "listings": 60,
-      "median_rent": 2200
+      "median_rent": 2250
      },
      "5": {
-      "listings": 18,
-      "median_rent": 2654
+      "listings": 16,
+      "median_rent": 2685
      },
      "6": {
-      "listings": 10,
+      "listings": 13,
       "median_rent": 3095
      },
      "7": {
-      "listings": 2,
-      "median_rent": 4748
+      "listings": 1,
+      "median_rent": 4495
      },
      "8": {
       "listings": 1,
@@ -4599,22 +4783,22 @@
      },
      "2026-08": {
       "median_days_on_market": 8,
-      "median_rent": 1250,
-      "total_listings": 557
+      "median_rent": 1260,
+      "total_listings": 550
      }
     },
     "median_days_on_market": {
-     "mom_pct": 200.0,
-     "value": 3,
-     "yoy_pct": 200.0
+     "mom_pct": 166.67,
+     "value": 8,
+     "yoy_pct": 700.0
     },
     "median_rent": {
-     "mom_pct": 9.17,
-     "value": 1250,
-     "yoy_pct": 0.08
+     "mom_pct": 0.8,
+     "value": 1260,
+     "yoy_pct": 5.09
     },
-    "median_rent_per_sqft": 1.33,
-    "new_listings": 250,
+    "median_rent_per_sqft": 1.32,
+    "new_listings": 201,
     "scope_label": null,
     "source": "RentCast (active listing asking rents, ZIP-aggregated)",
     "zips_used": [
@@ -4627,8 +4811,8 @@
     "segments": {
      "all_residential": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 290
+       "as_of": "2026-09-02",
+       "count": 287
       },
       "history": {
        "2025-07": {
@@ -4708,34 +4892,40 @@
         "median_sold_price": 565500,
         "median_sold_price_per_sqft": 234.65,
         "sold_count": 82
+       },
+       "2026-08": {
+        "median_days_on_market": 38.5,
+        "median_sold_price": 512500,
+        "median_sold_price_per_sqft": 244.91,
+        "sold_count": 54
        }
       },
       "label": "All Residential",
       "median_days_on_market": {
-       "mom_pct": 20.45,
-       "value": 26.5,
-       "yoy_pct": -1.85
+       "mom_pct": 45.28,
+       "value": 38.5,
+       "yoy_pct": -2.53
       },
       "median_sold_price": {
-       "mom_pct": 18.43,
-       "value": 565500,
-       "yoy_pct": 33.06
+       "mom_pct": -9.37,
+       "value": 512500,
+       "yoy_pct": 17.55
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": -10.89,
-       "value": 234.65,
-       "yoy_pct": -10.99
+       "mom_pct": 4.37,
+       "value": 244.91,
+       "yoy_pct": -2.25
       },
       "sold_count": {
-       "mom_pct": 0.0,
-       "value": 82,
-       "yoy_pct": 12.33
+       "mom_pct": -34.15,
+       "value": 54,
+       "yoy_pct": -34.15
       }
      },
      "condo": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 52
+       "as_of": "2026-09-02",
+       "count": 55
       },
       "history": {
        "2025-07": {
@@ -4815,34 +5005,40 @@
         "median_sold_price": 332500,
         "median_sold_price_per_sqft": 253.63,
         "sold_count": 12
+       },
+       "2026-08": {
+        "median_days_on_market": 53.5,
+        "median_sold_price": 310000,
+        "median_sold_price_per_sqft": 283.6,
+        "sold_count": 8
        }
       },
       "label": "Condo",
       "median_days_on_market": {
-       "mom_pct": 96.77,
-       "value": 30.5,
-       "yoy_pct": 17.31
+       "mom_pct": 75.41,
+       "value": 53.5,
+       "yoy_pct": 16.3
       },
       "median_sold_price": {
-       "mom_pct": 9.02,
-       "value": 332500,
-       "yoy_pct": 2.7
+       "mom_pct": -6.77,
+       "value": 310000,
+       "yoy_pct": 7.45
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": -18.04,
-       "value": 253.63,
-       "yoy_pct": -14.81
+       "mom_pct": 11.82,
+       "value": 283.6,
+       "yoy_pct": -6.39
       },
       "sold_count": {
-       "mom_pct": -40.0,
-       "value": 12,
-       "yoy_pct": -25.0
+       "mom_pct": -33.33,
+       "value": 8,
+       "yoy_pct": -50.0
       }
      },
      "multi_family": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 31
+       "as_of": "2026-09-02",
+       "count": 33
       },
       "history": {
        "2025-07": {
@@ -4922,34 +5118,40 @@
         "median_sold_price": 822500,
         "median_sold_price_per_sqft": 219.56,
         "sold_count": 4
+       },
+       "2026-08": {
+        "median_days_on_market": 72.0,
+        "median_sold_price": 867695,
+        "median_sold_price_per_sqft": 259.91,
+        "sold_count": 2
        }
       },
       "label": "Multi-Family (2+ units)",
       "median_days_on_market": {
-       "mom_pct": -50.0,
-       "value": 23.0,
-       "yoy_pct": -58.18
+       "mom_pct": 213.04,
+       "value": 72.0,
+       "yoy_pct": 323.53
       },
       "median_sold_price": {
-       "mom_pct": -30.0,
-       "value": 822500,
-       "yoy_pct": -3.24
+       "mom_pct": 5.49,
+       "value": 867695,
+       "yoy_pct": 43.42
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": -22.96,
-       "value": 219.56,
-       "yoy_pct": -17.6
+       "mom_pct": 18.38,
+       "value": 259.91,
+       "yoy_pct": -1.55
       },
       "sold_count": {
-       "mom_pct": 33.33,
-       "value": 4,
-       "yoy_pct": 33.33
+       "mom_pct": -50.0,
+       "value": 2,
+       "yoy_pct": -33.33
       }
      },
      "single_family": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 143
+       "as_of": "2026-09-02",
+       "count": 138
       },
       "history": {
        "2025-07": {
@@ -5029,34 +5231,40 @@
         "median_sold_price": 670000,
         "median_sold_price_per_sqft": 229.26,
         "sold_count": 54
+       },
+       "2026-08": {
+        "median_days_on_market": 35.0,
+        "median_sold_price": 612500,
+        "median_sold_price_per_sqft": 238.05,
+        "sold_count": 30
        }
       },
       "label": "Single Family",
       "median_days_on_market": {
-       "mom_pct": 9.09,
-       "value": 30.0,
-       "yoy_pct": 3.45
+       "mom_pct": 16.67,
+       "value": 35.0,
+       "yoy_pct": -10.26
       },
       "median_sold_price": {
-       "mom_pct": 11.95,
-       "value": 670000,
-       "yoy_pct": 26.65
+       "mom_pct": -8.58,
+       "value": 612500,
+       "yoy_pct": 16.67
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": -10.08,
-       "value": 229.26,
-       "yoy_pct": -5.89
+       "mom_pct": 3.83,
+       "value": 238.05,
+       "yoy_pct": 4.92
       },
       "sold_count": {
-       "mom_pct": 22.73,
-       "value": 54,
-       "yoy_pct": 45.95
+       "mom_pct": -44.44,
+       "value": 30,
+       "yoy_pct": -23.08
       }
      },
      "townhouse": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 50
+       "as_of": "2026-09-02",
+       "count": 49
       },
       "history": {
        "2025-07": {
@@ -5136,28 +5344,34 @@
         "median_sold_price": 400000,
         "median_sold_price_per_sqft": 256.4,
         "sold_count": 11
+       },
+       "2026-08": {
+        "median_days_on_market": 48.0,
+        "median_sold_price": 461750,
+        "median_sold_price_per_sqft": 222.4,
+        "sold_count": 14
        }
       },
       "label": "Townhouse",
       "median_days_on_market": {
-       "mom_pct": -35.48,
-       "value": 10.0,
-       "yoy_pct": 0.0
+       "mom_pct": 380.0,
+       "value": 48.0,
+       "yoy_pct": -6.8
       },
       "median_sold_price": {
-       "mom_pct": -4.02,
-       "value": 400000,
-       "yoy_pct": -3.24
+       "mom_pct": 15.44,
+       "value": 461750,
+       "yoy_pct": 9.97
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": 8.58,
-       "value": 256.4,
-       "yoy_pct": -11.06
+       "mom_pct": -13.26,
+       "value": 222.4,
+       "yoy_pct": 4.42
       },
       "sold_count": {
-       "mom_pct": -21.43,
-       "value": 11,
-       "yoy_pct": -26.67
+       "mom_pct": 27.27,
+       "value": 14,
+       "yoy_pct": -41.67
       }
      }
     },
@@ -5168,7 +5382,7 @@
   "salt-lake-city": {
    "derived": {
     "price_to_rent_note": "Median single-family sold price (WFRMLS) divided by 12x median asking rent (RentCast).",
-    "price_to_rent_ratio": 43.9
+    "price_to_rent_ratio": 36.2
    },
    "label": "Salt Lake City",
    "listing_prices": {
@@ -5244,52 +5458,56 @@
       "total_listings": 1081
      },
      "2026-08": {
-      "median_days_on_market": 55,
-      "median_listing_price": 590000,
-      "total_listings": 1058
+      "median_days_on_market": 53,
+      "median_listing_price": 589900,
+      "total_listings": 1075
      }
     },
     "median_listing_price": {
-     "mom_pct": -0.02,
-     "value": 599900,
-     "yoy_pct": 5.25
+     "mom_pct": -1.67,
+     "value": 589900,
+     "yoy_pct": -1.68
     },
     "source": "RentCast (active listing ASKING prices -- not sold prices)"
    },
    "rentals": {
     "active_rentals": {
-     "mom_pct": 11.66,
-     "value": 1619,
-     "yoy_pct": 32.49
+     "mom_pct": 1.54,
+     "value": 1644,
+     "yoy_pct": 32.58
     },
     "by_bedrooms": {
      "0": {
-      "listings": 188,
-      "median_rent": 950
+      "listings": 196,
+      "median_rent": 993
      },
      "1": {
-      "listings": 536,
-      "median_rent": 1149
+      "listings": 543,
+      "median_rent": 1140
      },
      "2": {
-      "listings": 505,
-      "median_rent": 1588
+      "listings": 540,
+      "median_rent": 1595
      },
      "3": {
-      "listings": 229,
-      "median_rent": 2360
+      "listings": 206,
+      "median_rent": 2400
      },
      "4": {
-      "listings": 125,
-      "median_rent": 2800
+      "listings": 116,
+      "median_rent": 2900
      },
      "5": {
-      "listings": 21,
-      "median_rent": 3500
+      "listings": 24,
+      "median_rent": 3199
      },
      "6": {
-      "listings": 15,
-      "median_rent": 2695
+      "listings": 18,
+      "median_rent": 3700
+     },
+     "7": {
+      "listings": 1,
+      "median_rent": 3700
      }
     },
     "history": {
@@ -5364,23 +5582,23 @@
       "total_listings": 1619
      },
      "2026-08": {
-      "median_days_on_market": 10,
+      "median_days_on_market": 13,
       "median_rent": 1350,
-      "total_listings": 1672
+      "total_listings": 1644
      }
     },
     "median_days_on_market": {
-     "mom_pct": 42.86,
-     "value": 10,
-     "yoy_pct": 900.0
+     "mom_pct": 30.0,
+     "value": 13,
+     "yoy_pct": 1200.0
     },
     "median_rent": {
-     "mom_pct": 3.33,
-     "value": 1395,
-     "yoy_pct": 3.33
+     "mom_pct": -3.23,
+     "value": 1350,
+     "yoy_pct": 1.89
     },
-    "median_rent_per_sqft": 1.8,
-    "new_listings": 634,
+    "median_rent_per_sqft": 1.75,
+    "new_listings": 596,
     "scope_label": null,
     "source": "RentCast (active listing asking rents, ZIP-aggregated)",
     "zips_used": [
@@ -5399,8 +5617,8 @@
     "segments": {
      "all_residential": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 896
+       "as_of": "2026-09-02",
+       "count": 892
       },
       "history": {
        "2025-07": {
@@ -5480,34 +5698,40 @@
         "median_sold_price": 652000,
         "median_sold_price_per_sqft": 361.16,
         "sold_count": 251
+       },
+       "2026-08": {
+        "median_days_on_market": 39.0,
+        "median_sold_price": 534000,
+        "median_sold_price_per_sqft": 335.89,
+        "sold_count": 162
        }
       },
       "label": "All Residential",
       "median_days_on_market": {
-       "mom_pct": 32.0,
-       "value": 33.0,
-       "yoy_pct": 13.79
+       "mom_pct": 18.18,
+       "value": 39.0,
+       "yoy_pct": 18.18
       },
       "median_sold_price": {
-       "mom_pct": 9.58,
-       "value": 652000,
-       "yoy_pct": 16.43
+       "mom_pct": -18.1,
+       "value": 534000,
+       "yoy_pct": -7.69
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": 8.19,
-       "value": 361.16,
-       "yoy_pct": 10.21
+       "mom_pct": -7.0,
+       "value": 335.89,
+       "yoy_pct": -0.56
       },
       "sold_count": {
-       "mom_pct": -20.82,
-       "value": 251,
-       "yoy_pct": -2.33
+       "mom_pct": -35.46,
+       "value": 162,
+       "yoy_pct": -33.61
       }
      },
      "condo": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 258
+       "as_of": "2026-09-02",
+       "count": 256
       },
       "history": {
        "2025-07": {
@@ -5587,34 +5811,40 @@
         "median_sold_price": 375000,
         "median_sold_price_per_sqft": 347.62,
         "sold_count": 49
+       },
+       "2026-08": {
+        "median_days_on_market": 59.0,
+        "median_sold_price": 370000,
+        "median_sold_price_per_sqft": 353.54,
+        "sold_count": 33
        }
       },
       "label": "Condo",
       "median_days_on_market": {
-       "mom_pct": 56.25,
-       "value": 50.0,
-       "yoy_pct": 42.86
+       "mom_pct": 18.0,
+       "value": 59.0,
+       "yoy_pct": 40.48
       },
       "median_sold_price": {
-       "mom_pct": 2.74,
-       "value": 375000,
-       "yoy_pct": 4.17
+       "mom_pct": -1.33,
+       "value": 370000,
+       "yoy_pct": -5.67
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": 4.16,
-       "value": 347.62,
-       "yoy_pct": 2.95
+       "mom_pct": 1.7,
+       "value": 353.54,
+       "yoy_pct": -8.31
       },
       "sold_count": {
-       "mom_pct": -16.95,
-       "value": 49,
-       "yoy_pct": -16.95
+       "mom_pct": -32.65,
+       "value": 33,
+       "yoy_pct": -15.38
       }
      },
      "multi_family": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 100
+       "as_of": "2026-09-02",
+       "count": 101
       },
       "history": {
        "2025-07": {
@@ -5694,34 +5924,40 @@
         "median_sold_price": 751000,
         "median_sold_price_per_sqft": 332.41,
         "sold_count": 19
+       },
+       "2026-08": {
+        "median_days_on_market": 145.5,
+        "median_sold_price": 744450,
+        "median_sold_price_per_sqft": 287.77,
+        "sold_count": 4
        }
       },
       "label": "Multi-Family (2+ units)",
       "median_days_on_market": {
-       "mom_pct": -8.11,
-       "value": 34.0,
-       "yoy_pct": 17.24
+       "mom_pct": 327.94,
+       "value": 145.5,
+       "yoy_pct": 977.78
       },
       "median_sold_price": {
-       "mom_pct": -2.09,
-       "value": 751000,
-       "yoy_pct": -10.86
+       "mom_pct": -0.87,
+       "value": 744450,
+       "yoy_pct": -24.19
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": 19.86,
-       "value": 332.41,
-       "yoy_pct": 49.69
+       "mom_pct": -13.43,
+       "value": 287.77,
+       "yoy_pct": -11.37
       },
       "sold_count": {
-       "mom_pct": 90.0,
-       "value": 19,
-       "yoy_pct": 90.0
+       "mom_pct": -78.95,
+       "value": 4,
+       "yoy_pct": -60.0
       }
      },
      "single_family": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 429
+       "as_of": "2026-09-02",
+       "count": 430
       },
       "history": {
        "2025-07": {
@@ -5801,34 +6037,40 @@
         "median_sold_price": 735000,
         "median_sold_price_per_sqft": 378.15,
         "sold_count": 167
+       },
+       "2026-08": {
+        "median_days_on_market": 33.0,
+        "median_sold_price": 586920,
+        "median_sold_price_per_sqft": 337.82,
+        "sold_count": 113
        }
       },
       "label": "Single Family",
       "median_days_on_market": {
-       "mom_pct": 33.33,
-       "value": 28.0,
-       "yoy_pct": 0.0
+       "mom_pct": 17.86,
+       "value": 33.0,
+       "yoy_pct": 13.79
       },
       "median_sold_price": {
-       "mom_pct": 7.3,
-       "value": 735000,
-       "yoy_pct": 7.28
+       "mom_pct": -20.15,
+       "value": 586920,
+       "yoy_pct": -8.19
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": 9.7,
-       "value": 378.15,
-       "yoy_pct": 12.2
+       "mom_pct": -10.67,
+       "value": 337.82,
+       "yoy_pct": 0.35
       },
       "sold_count": {
-       "mom_pct": -25.11,
-       "value": 167,
-       "yoy_pct": -1.18
+       "mom_pct": -32.34,
+       "value": 113,
+       "yoy_pct": -35.06
       }
      },
      "townhouse": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 70
+       "as_of": "2026-09-02",
+       "count": 68
       },
       "history": {
        "2025-07": {
@@ -5908,28 +6150,34 @@
         "median_sold_price": 505000,
         "median_sold_price_per_sqft": 308.98,
         "sold_count": 12
+       },
+       "2026-08": {
+        "median_days_on_market": 15.0,
+        "median_sold_price": 438500,
+        "median_sold_price_per_sqft": 286.95,
+        "sold_count": 9
        }
       },
       "label": "Townhouse",
       "median_days_on_market": {
-       "mom_pct": 114.29,
-       "value": 30.0,
-       "yoy_pct": 1900.0
+       "mom_pct": -50.0,
+       "value": 15.0,
+       "yoy_pct": -77.44
       },
       "median_sold_price": {
-       "mom_pct": -1.94,
-       "value": 505000,
-       "yoy_pct": 7.26
+       "mom_pct": -13.17,
+       "value": 438500,
+       "yoy_pct": -20.1
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": 1.92,
-       "value": 308.98,
-       "yoy_pct": 8.16
+       "mom_pct": -7.13,
+       "value": 286.95,
+       "yoy_pct": -6.64
       },
       "sold_count": {
-       "mom_pct": -42.86,
-       "value": 12,
-       "yoy_pct": -25.0
+       "mom_pct": -25.0,
+       "value": 9,
+       "yoy_pct": -50.0
       }
      }
     },
@@ -5949,8 +6197,8 @@
     "segments": {
      "all_residential": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 3898
+       "as_of": "2026-09-02",
+       "count": 3882
       },
       "history": {
        "2025-07": {
@@ -6028,36 +6276,42 @@
        "2026-07": {
         "median_days_on_market": 36.0,
         "median_sold_price": 550000,
-        "median_sold_price_per_sqft": 259.83,
-        "sold_count": 1198
+        "median_sold_price_per_sqft": 259.82,
+        "sold_count": 1201
+       },
+       "2026-08": {
+        "median_days_on_market": 43.0,
+        "median_sold_price": 555000,
+        "median_sold_price_per_sqft": 255.43,
+        "sold_count": 942
        }
       },
       "label": "All Residential",
       "median_days_on_market": {
-       "mom_pct": 18.03,
-       "value": 36.0,
-       "yoy_pct": 2.86
+       "mom_pct": 19.44,
+       "value": 43.0,
+       "yoy_pct": 10.26
       },
       "median_sold_price": {
-       "mom_pct": -2.65,
-       "value": 550000,
-       "yoy_pct": 0.0
+       "mom_pct": 0.91,
+       "value": 555000,
+       "yoy_pct": -0.88
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": -0.13,
-       "value": 259.83,
-       "yoy_pct": -0.56
+       "mom_pct": -1.69,
+       "value": 255.43,
+       "yoy_pct": -0.75
       },
       "sold_count": {
-       "mom_pct": -9.52,
-       "value": 1198,
-       "yoy_pct": 3.45
+       "mom_pct": -21.57,
+       "value": 942,
+       "yoy_pct": -18.02
       }
      },
      "condo": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 608
+       "as_of": "2026-09-02",
+       "count": 596
       },
       "history": {
        "2025-07": {
@@ -6137,34 +6391,40 @@
         "median_sold_price": 344900,
         "median_sold_price_per_sqft": 290.8,
         "sold_count": 137
+       },
+       "2026-08": {
+        "median_days_on_market": 56.0,
+        "median_sold_price": 350000,
+        "median_sold_price_per_sqft": 301.01,
+        "sold_count": 101
        }
       },
       "label": "Condo",
       "median_days_on_market": {
-       "mom_pct": 8.51,
-       "value": 51.0,
-       "yoy_pct": 10.87
+       "mom_pct": 9.8,
+       "value": 56.0,
+       "yoy_pct": -17.04
       },
       "median_sold_price": {
-       "mom_pct": 1.23,
-       "value": 344900,
-       "yoy_pct": -4.17
+       "mom_pct": 1.48,
+       "value": 350000,
+       "yoy_pct": 0.05
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": 0.27,
-       "value": 290.8,
-       "yoy_pct": -3.96
+       "mom_pct": 3.51,
+       "value": 301.01,
+       "yoy_pct": 2.85
       },
       "sold_count": {
-       "mom_pct": 0.74,
-       "value": 137,
-       "yoy_pct": -6.16
+       "mom_pct": -26.28,
+       "value": 101,
+       "yoy_pct": -15.83
       }
      },
      "multi_family": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 176
+       "as_of": "2026-09-02",
+       "count": 180
       },
       "history": {
        "2025-07": {
@@ -6244,34 +6504,40 @@
         "median_sold_price": 751000,
         "median_sold_price_per_sqft": 312.92,
         "sold_count": 23
+       },
+       "2026-08": {
+        "median_days_on_market": 102.0,
+        "median_sold_price": 744450,
+        "median_sold_price_per_sqft": 222.64,
+        "sold_count": 14
        }
       },
       "label": "Multi-Family (2+ units)",
       "median_days_on_market": {
-       "mom_pct": -20.79,
-       "value": 40.0,
-       "yoy_pct": 8.11
+       "mom_pct": 155.0,
+       "value": 102.0,
+       "yoy_pct": 325.0
       },
       "median_sold_price": {
-       "mom_pct": -2.78,
-       "value": 751000,
-       "yoy_pct": -10.06
+       "mom_pct": -0.87,
+       "value": 744450,
+       "yoy_pct": -14.14
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": 20.97,
-       "value": 312.92,
-       "yoy_pct": 31.37
+       "mom_pct": -28.85,
+       "value": 222.64,
+       "yoy_pct": -24.9
       },
       "sold_count": {
-       "mom_pct": -4.17,
-       "value": 23,
-       "yoy_pct": 21.05
+       "mom_pct": -39.13,
+       "value": 14,
+       "yoy_pct": -22.22
       }
      },
      "single_family": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 2162
+       "as_of": "2026-09-02",
+       "count": 2152
       },
       "history": {
        "2025-07": {
@@ -6349,36 +6615,42 @@
        "2026-07": {
         "median_days_on_market": 31.0,
         "median_sold_price": 650000,
-        "median_sold_price_per_sqft": 259.11,
-        "sold_count": 779
+        "median_sold_price_per_sqft": 258.51,
+        "sold_count": 780
+       },
+       "2026-08": {
+        "median_days_on_market": 39.0,
+        "median_sold_price": 640000,
+        "median_sold_price_per_sqft": 250.61,
+        "sold_count": 630
        }
       },
       "label": "Single Family",
       "median_days_on_market": {
-       "mom_pct": 19.23,
-       "value": 31.0,
-       "yoy_pct": -3.12
+       "mom_pct": 25.81,
+       "value": 39.0,
+       "yoy_pct": 11.43
       },
       "median_sold_price": {
-       "mom_pct": -0.61,
-       "value": 650000,
-       "yoy_pct": 1.96
+       "mom_pct": -1.54,
+       "value": 640000,
+       "yoy_pct": 2.32
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": 0.33,
-       "value": 259.11,
-       "yoy_pct": 0.78
+       "mom_pct": -3.06,
+       "value": 250.61,
+       "yoy_pct": -0.71
       },
       "sold_count": {
-       "mom_pct": -14.11,
-       "value": 779,
-       "yoy_pct": -1.14
+       "mom_pct": -19.23,
+       "value": 630,
+       "yoy_pct": -21.64
       }
      },
      "townhouse": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 787
+       "as_of": "2026-09-02",
+       "count": 794
       },
       "history": {
        "2025-07": {
@@ -6455,31 +6727,37 @@
        },
        "2026-07": {
         "median_days_on_market": 40.0,
-        "median_sold_price": 454400,
-        "median_sold_price_per_sqft": 243.41,
-        "sold_count": 239
+        "median_sold_price": 454200,
+        "median_sold_price_per_sqft": 244.02,
+        "sold_count": 240
+       },
+       "2026-08": {
+        "median_days_on_market": 40.0,
+        "median_sold_price": 467200,
+        "median_sold_price_per_sqft": 249.33,
+        "sold_count": 178
        }
       },
       "label": "Townhouse",
       "median_days_on_market": {
-       "mom_pct": 8.11,
+       "mom_pct": 0.0,
        "value": 40.0,
-       "yoy_pct": 17.65
+       "yoy_pct": -18.37
       },
       "median_sold_price": {
-       "mom_pct": -2.27,
-       "value": 454400,
-       "yoy_pct": 0.03
+       "mom_pct": 2.86,
+       "value": 467200,
+       "yoy_pct": 1.57
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": -3.07,
-       "value": 243.41,
-       "yoy_pct": -1.57
+       "mom_pct": 2.18,
+       "value": 249.33,
+       "yoy_pct": -2.51
       },
       "sold_count": {
-       "mom_pct": 3.91,
-       "value": 239,
-       "yoy_pct": 32.78
+       "mom_pct": -25.83,
+       "value": 178,
+       "yoy_pct": -6.81
       }
      }
     },
@@ -6490,7 +6768,7 @@
   "sandy": {
    "derived": {
     "price_to_rent_note": "Median single-family sold price (WFRMLS) divided by 12x median asking rent (RentCast).",
-    "price_to_rent_ratio": 27.5
+    "price_to_rent_ratio": 27.0
    },
    "label": "Sandy",
    "listing_prices": {
@@ -6566,23 +6844,23 @@
       "total_listings": 515
      },
      "2026-08": {
-      "median_days_on_market": 56,
+      "median_days_on_market": 54,
       "median_listing_price": 849000,
-      "total_listings": 528
+      "total_listings": 534
      }
     },
     "median_listing_price": {
-     "mom_pct": -2.09,
-     "value": 849900,
-     "yoy_pct": 11.1
+     "mom_pct": -0.11,
+     "value": 849000,
+     "yoy_pct": 2.91
     },
     "source": "RentCast (active listing ASKING prices -- not sold prices)"
    },
    "rentals": {
     "active_rentals": {
-     "mom_pct": 8.48,
-     "value": 243,
-     "yoy_pct": 26.56
+     "mom_pct": 4.12,
+     "value": 253,
+     "yoy_pct": 24.63
     },
     "by_bedrooms": {
      "0": {
@@ -6590,32 +6868,32 @@
       "median_rent": 1210
      },
      "1": {
-      "listings": 34,
-      "median_rent": 1300
+      "listings": 32,
+      "median_rent": 1309
      },
      "2": {
-      "listings": 44,
-      "median_rent": 1450
+      "listings": 49,
+      "median_rent": 1580
      },
      "3": {
-      "listings": 53,
-      "median_rent": 2300
+      "listings": 56,
+      "median_rent": 2200
      },
      "4": {
-      "listings": 50,
-      "median_rent": 2750
+      "listings": 59,
+      "median_rent": 2695
      },
      "5": {
-      "listings": 43,
-      "median_rent": 2995
+      "listings": 37,
+      "median_rent": 3350
      },
      "6": {
-      "listings": 9,
-      "median_rent": 4150
+      "listings": 7,
+      "median_rent": 3300
      },
      "7": {
-      "listings": 2,
-      "median_rent": 2672
+      "listings": 5,
+      "median_rent": 3899
      }
     },
     "history": {
@@ -6690,23 +6968,23 @@
       "total_listings": 243
      },
      "2026-08": {
-      "median_days_on_market": 13,
-      "median_rent": 2250,
-      "total_listings": 252
+      "median_days_on_market": 15,
+      "median_rent": 2275,
+      "total_listings": 253
      }
     },
     "median_days_on_market": {
-     "mom_pct": 100.0,
-     "value": 12,
-     "yoy_pct": 1100.0
+     "mom_pct": 25.0,
+     "value": 15,
+     "yoy_pct": 1400.0
     },
     "median_rent": {
-     "mom_pct": -9.68,
-     "value": 2100,
-     "yoy_pct": -12.5
+     "mom_pct": 8.33,
+     "value": 2275,
+     "yoy_pct": -1.04
     },
-    "median_rent_per_sqft": 1.36,
-    "new_listings": 95,
+    "median_rent_per_sqft": 1.33,
+    "new_listings": 101,
     "scope_label": null,
     "source": "RentCast (active listing asking rents, ZIP-aggregated)",
     "zips_used": [
@@ -6720,8 +6998,8 @@
     "segments": {
      "all_residential": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 287
+       "as_of": "2026-09-02",
+       "count": 280
       },
       "history": {
        "2025-07": {
@@ -6801,34 +7079,40 @@
         "median_sold_price": 635000,
         "median_sold_price_per_sqft": 266.67,
         "sold_count": 99
+       },
+       "2026-08": {
+        "median_days_on_market": 42.5,
+        "median_sold_price": 685500,
+        "median_sold_price_per_sqft": 258.84,
+        "sold_count": 72
        }
       },
       "label": "All Residential",
       "median_days_on_market": {
-       "mom_pct": 34.78,
-       "value": 31.0,
-       "yoy_pct": -8.82
+       "mom_pct": 37.1,
+       "value": 42.5,
+       "yoy_pct": 70.0
       },
       "median_sold_price": {
-       "mom_pct": -8.24,
-       "value": 635000,
-       "yoy_pct": 1.02
+       "mom_pct": 7.95,
+       "value": 685500,
+       "yoy_pct": 12.38
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": -3.18,
-       "value": 266.67,
-       "yoy_pct": 1.9
+       "mom_pct": -2.94,
+       "value": 258.84,
+       "yoy_pct": -2.16
       },
       "sold_count": {
-       "mom_pct": 8.79,
-       "value": 99,
-       "yoy_pct": 11.24
+       "mom_pct": -27.27,
+       "value": 72,
+       "yoy_pct": -25.77
       }
      },
      "condo": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 20
+       "as_of": "2026-09-02",
+       "count": 17
       },
       "history": {
        "2025-07": {
@@ -6908,33 +7192,39 @@
         "median_sold_price": 315000,
         "median_sold_price_per_sqft": 267.67,
         "sold_count": 9
+       },
+       "2026-08": {
+        "median_days_on_market": 95.0,
+        "median_sold_price": 326000,
+        "median_sold_price_per_sqft": 256.72,
+        "sold_count": 3
        }
       },
       "label": "Condo",
       "median_days_on_market": {
-       "mom_pct": 68.42,
-       "value": 32.0,
-       "yoy_pct": -48.39
+       "mom_pct": 196.88,
+       "value": 95.0,
+       "yoy_pct": 20.25
       },
       "median_sold_price": {
-       "mom_pct": -5.83,
-       "value": 315000,
-       "yoy_pct": -6.46
+       "mom_pct": 3.49,
+       "value": 326000,
+       "yoy_pct": 5.2
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": -5.18,
-       "value": 267.67,
-       "yoy_pct": -15.8
+       "mom_pct": -4.09,
+       "value": 256.72,
+       "yoy_pct": -2.96
       },
       "sold_count": {
-       "mom_pct": 350.0,
-       "value": 9,
-       "yoy_pct": 350.0
+       "mom_pct": -66.67,
+       "value": 3,
+       "yoy_pct": -40.0
       }
      },
      "multi_family": {
       "active_listings": {
-       "as_of": "2026-08-25",
+       "as_of": "2026-09-02",
        "count": 3
       },
       "history": {
@@ -7015,6 +7305,12 @@
         "median_sold_price": null,
         "median_sold_price_per_sqft": null,
         "sold_count": 0
+       },
+       "2026-08": {
+        "median_days_on_market": null,
+        "median_sold_price": null,
+        "median_sold_price_per_sqft": null,
+        "sold_count": 0
        }
       },
       "label": "Multi-Family (2+ units)",
@@ -7036,13 +7332,13 @@
       "sold_count": {
        "mom_pct": null,
        "value": 0,
-       "yoy_pct": null
+       "yoy_pct": -100.0
       }
      },
      "single_family": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 220
+       "as_of": "2026-09-02",
+       "count": 216
       },
       "history": {
        "2025-07": {
@@ -7122,33 +7418,39 @@
         "median_sold_price": 693968,
         "median_sold_price_per_sqft": 270.16,
         "sold_count": 78
+       },
+       "2026-08": {
+        "median_days_on_market": 41.0,
+        "median_sold_price": 737705,
+        "median_sold_price_per_sqft": 262.15,
+        "sold_count": 57
        }
       },
       "label": "Single Family",
       "median_days_on_market": {
-       "mom_pct": 38.64,
-       "value": 30.5,
-       "yoy_pct": 8.93
+       "mom_pct": 34.43,
+       "value": 41.0,
+       "yoy_pct": 90.7
       },
       "median_sold_price": {
-       "mom_pct": -3.62,
-       "value": 693968,
-       "yoy_pct": 6.76
+       "mom_pct": 6.3,
+       "value": 737705,
+       "yoy_pct": 13.49
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": -2.65,
-       "value": 270.16,
-       "yoy_pct": 3.23
+       "mom_pct": -2.96,
+       "value": 262.15,
+       "yoy_pct": -1.95
       },
       "sold_count": {
-       "mom_pct": -3.7,
-       "value": 78,
-       "yoy_pct": -3.7
+       "mom_pct": -26.92,
+       "value": 57,
+       "yoy_pct": -26.92
       }
      },
      "townhouse": {
       "active_listings": {
-       "as_of": "2026-08-25",
+       "as_of": "2026-09-02",
        "count": 29
       },
       "history": {
@@ -7229,28 +7531,34 @@
         "median_sold_price": 510000,
         "median_sold_price_per_sqft": 251.32,
         "sold_count": 11
+       },
+       "2026-08": {
+        "median_days_on_market": 47.0,
+        "median_sold_price": 552500,
+        "median_sold_price_per_sqft": 262.78,
+        "sold_count": 10
        }
       },
       "label": "Townhouse",
       "median_days_on_market": {
-       "mom_pct": 9.76,
-       "value": 45.0,
-       "yoy_pct": -20.35
+       "mom_pct": 4.44,
+       "value": 47.0,
+       "yoy_pct": 11.9
       },
       "median_sold_price": {
-       "mom_pct": 5.15,
-       "value": 510000,
-       "yoy_pct": -5.47
+       "mom_pct": 8.33,
+       "value": 552500,
+       "yoy_pct": 9.42
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": 10.68,
-       "value": 251.32,
-       "yoy_pct": -4.39
+       "mom_pct": 4.56,
+       "value": 262.78,
+       "yoy_pct": 7.22
       },
       "sold_count": {
-       "mom_pct": 120.0,
-       "value": 11,
-       "yoy_pct": 175.0
+       "mom_pct": -9.09,
+       "value": 10,
+       "yoy_pct": -16.67
       }
      }
     },
@@ -7261,7 +7569,7 @@
   "utah": {
    "derived": {
     "price_to_rent_note": "Median single-family sold price (WFRMLS) divided by 12x median asking rent (RentCast).",
-    "price_to_rent_ratio": 32.5
+    "price_to_rent_ratio": 32.2
    },
    "label": "Utah (statewide)",
    "listing_prices": {
@@ -7337,56 +7645,56 @@
       "total_listings": 5476
      },
      "2026-08": {
-      "median_days_on_market": 52,
+      "median_days_on_market": 53,
       "median_listing_price": 585000,
-      "total_listings": 5478
+      "total_listings": 5513
      }
     },
     "median_listing_price": {
-     "mom_pct": -0.02,
-     "value": 599900,
-     "yoy_pct": 1.51
+     "mom_pct": -2.48,
+     "value": 585000,
+     "yoy_pct": -2.5
     },
     "source": "RentCast (active listing ASKING prices -- not sold prices)"
    },
    "rentals": {
     "active_rentals": {
-     "mom_pct": 11.12,
-     "value": 3817,
-     "yoy_pct": 31.48
+     "mom_pct": 0.5,
+     "value": 3836,
+     "yoy_pct": 30.61
     },
     "by_bedrooms": {
      "0": {
-      "listings": 275,
-      "median_rent": 999
+      "listings": 280,
+      "median_rent": 993
      },
      "1": {
-      "listings": 969,
-      "median_rent": 1100
+      "listings": 946,
+      "median_rent": 1125
      },
      "2": {
-      "listings": 1146,
-      "median_rent": 1445
+      "listings": 1189,
+      "median_rent": 1545
      },
      "3": {
-      "listings": 803,
+      "listings": 768,
       "median_rent": 2000
      },
      "4": {
-      "listings": 395,
-      "median_rent": 2520
+      "listings": 414,
+      "median_rent": 2500
      },
      "5": {
-      "listings": 159,
-      "median_rent": 2895
+      "listings": 163,
+      "median_rent": 2810
      },
      "6": {
-      "listings": 60,
-      "median_rent": 2695
+      "listings": 62,
+      "median_rent": 3122
      },
      "7": {
-      "listings": 9,
-      "median_rent": 4695
+      "listings": 13,
+      "median_rent": 3899
      },
      "8": {
       "listings": 1,
@@ -7465,23 +7773,23 @@
       "total_listings": 3817
      },
      "2026-08": {
-      "median_days_on_market": 9,
-      "median_rent": 1490,
-      "total_listings": 3884
+      "median_days_on_market": 13,
+      "median_rent": 1495,
+      "total_listings": 3836
      }
     },
     "median_days_on_market": {
-     "mom_pct": 50.0,
-     "value": 9,
-     "yoy_pct": 800.0
+     "mom_pct": 44.44,
+     "value": 13,
+     "yoy_pct": 1200.0
     },
     "median_rent": {
-     "mom_pct": 7.53,
-     "value": 1500,
-     "yoy_pct": 3.81
+     "mom_pct": -0.33,
+     "value": 1495,
+     "yoy_pct": 7.17
     },
-    "median_rent_per_sqft": 1.55,
-    "new_listings": 1566,
+    "median_rent_per_sqft": 1.5,
+    "new_listings": 1399,
     "scope_label": "Wasatch Front + Park City metro ZIPs",
     "source": "RentCast (active listing asking rents, ZIP-aggregated)",
     "zips_used": [
@@ -7519,8 +7827,8 @@
     "segments": {
      "all_residential": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 15394
+       "as_of": "2026-09-02",
+       "count": 15277
       },
       "history": {
        "2025-07": {
@@ -7598,36 +7906,42 @@
        "2026-07": {
         "median_days_on_market": 41.0,
         "median_sold_price": 525000,
-        "median_sold_price_per_sqft": 232.39,
-        "sold_count": 3811
+        "median_sold_price_per_sqft": 232.37,
+        "sold_count": 3829
+       },
+       "2026-08": {
+        "median_days_on_market": 46.0,
+        "median_sold_price": 520000,
+        "median_sold_price_per_sqft": 232.62,
+        "sold_count": 3131
        }
       },
       "label": "All Residential",
       "median_days_on_market": {
-       "mom_pct": 10.81,
-       "value": 41.0,
-       "yoy_pct": 7.89
+       "mom_pct": 12.2,
+       "value": 46.0,
+       "yoy_pct": 6.98
       },
       "median_sold_price": {
-       "mom_pct": 0.0,
-       "value": 525000,
-       "yoy_pct": 1.05
+       "mom_pct": -0.95,
+       "value": 520000,
+       "yoy_pct": 0.0
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": -1.17,
-       "value": 232.39,
-       "yoy_pct": -0.52
+       "mom_pct": 0.11,
+       "value": 232.62,
+       "yoy_pct": -0.16
       },
       "sold_count": {
-       "mom_pct": -6.04,
-       "value": 3811,
-       "yoy_pct": -0.03
+       "mom_pct": -18.23,
+       "value": 3131,
+       "yoy_pct": -17.32
       }
      },
      "condo": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 1667
+       "as_of": "2026-09-02",
+       "count": 1601
       },
       "history": {
        "2025-07": {
@@ -7703,38 +8017,44 @@
         "sold_count": 300
        },
        "2026-07": {
-        "median_days_on_market": 60.5,
+        "median_days_on_market": 60.0,
         "median_sold_price": 335000,
-        "median_sold_price_per_sqft": 277.2,
-        "sold_count": 298
+        "median_sold_price_per_sqft": 276.92,
+        "sold_count": 299
+       },
+       "2026-08": {
+        "median_days_on_market": 64.0,
+        "median_sold_price": 334900,
+        "median_sold_price_per_sqft": 274.53,
+        "sold_count": 241
        }
       },
       "label": "Condo",
       "median_days_on_market": {
-       "mom_pct": 16.35,
-       "value": 60.5,
-       "yoy_pct": 26.04
+       "mom_pct": 6.67,
+       "value": 64.0,
+       "yoy_pct": 18.52
       },
       "median_sold_price": {
-       "mom_pct": 3.47,
-       "value": 335000,
-       "yoy_pct": -1.18
+       "mom_pct": -0.03,
+       "value": 334900,
+       "yoy_pct": -0.59
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": 1.39,
-       "value": 277.2,
-       "yoy_pct": -3.29
+       "mom_pct": -0.86,
+       "value": 274.53,
+       "yoy_pct": -1.01
       },
       "sold_count": {
-       "mom_pct": -0.67,
-       "value": 298,
-       "yoy_pct": -7.74
+       "mom_pct": -19.4,
+       "value": 241,
+       "yoy_pct": -18.31
       }
      },
      "multi_family": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 426
+       "as_of": "2026-09-02",
+       "count": 421
       },
       "history": {
        "2025-07": {
@@ -7814,34 +8134,40 @@
         "median_sold_price": 680000,
         "median_sold_price_per_sqft": 230.82,
         "sold_count": 51
+       },
+       "2026-08": {
+        "median_days_on_market": 94.0,
+        "median_sold_price": 642500,
+        "median_sold_price_per_sqft": 208.43,
+        "sold_count": 32
        }
       },
       "label": "Multi-Family (2+ units)",
       "median_days_on_market": {
-       "mom_pct": 13.04,
-       "value": 52.0,
-       "yoy_pct": 13.04
+       "mom_pct": 80.77,
+       "value": 94.0,
+       "yoy_pct": 193.75
       },
       "median_sold_price": {
-       "mom_pct": -9.33,
-       "value": 680000,
-       "yoy_pct": -10.53
+       "mom_pct": -5.51,
+       "value": 642500,
+       "yoy_pct": -12.59
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": -6.65,
-       "value": 230.82,
-       "yoy_pct": 1.68
+       "mom_pct": -9.7,
+       "value": 208.43,
+       "yoy_pct": -16.63
       },
       "sold_count": {
-       "mom_pct": 18.6,
-       "value": 51,
-       "yoy_pct": 13.33
+       "mom_pct": -37.25,
+       "value": 32,
+       "yoy_pct": -28.89
       }
      },
      "single_family": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 10121
+       "as_of": "2026-09-02",
+       "count": 10129
       },
       "history": {
        "2025-07": {
@@ -7919,36 +8245,42 @@
        "2026-07": {
         "median_days_on_market": 39.0,
         "median_sold_price": 585000,
-        "median_sold_price_per_sqft": 228.94,
-        "sold_count": 2756
+        "median_sold_price_per_sqft": 228.82,
+        "sold_count": 2768
+       },
+       "2026-08": {
+        "median_days_on_market": 43.0,
+        "median_sold_price": 577845,
+        "median_sold_price_per_sqft": 231.01,
+        "sold_count": 2245
        }
       },
       "label": "Single Family",
       "median_days_on_market": {
-       "mom_pct": 14.71,
-       "value": 39.0,
-       "yoy_pct": 5.41
+       "mom_pct": 10.26,
+       "value": 43.0,
+       "yoy_pct": 2.38
       },
       "median_sold_price": {
-       "mom_pct": -2.01,
-       "value": 585000,
-       "yoy_pct": 0.0
+       "mom_pct": -1.22,
+       "value": 577845,
+       "yoy_pct": 0.49
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": -1.72,
-       "value": 228.94,
-       "yoy_pct": -0.51
+       "mom_pct": 0.96,
+       "value": 231.01,
+       "yoy_pct": 1.38
       },
       "sold_count": {
-       "mom_pct": -4.8,
-       "value": 2756,
-       "yoy_pct": 2.19
+       "mom_pct": -18.89,
+       "value": 2245,
+       "yoy_pct": -17.43
       }
      },
      "townhouse": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 2696
+       "as_of": "2026-09-02",
+       "count": 2664
       },
       "history": {
        "2025-07": {
@@ -8025,31 +8357,37 @@
        },
        "2026-07": {
         "median_days_on_market": 41.0,
-        "median_sold_price": 430000,
-        "median_sold_price_per_sqft": 229.13,
-        "sold_count": 651
+        "median_sold_price": 430435,
+        "median_sold_price_per_sqft": 229.42,
+        "sold_count": 655
+       },
+       "2026-08": {
+        "median_days_on_market": 44.5,
+        "median_sold_price": 424995,
+        "median_sold_price_per_sqft": 228.01,
+        "sold_count": 552
        }
       },
       "label": "Townhouse",
       "median_days_on_market": {
-       "mom_pct": 7.89,
-       "value": 41.0,
-       "yoy_pct": 17.14
+       "mom_pct": 8.54,
+       "value": 44.5,
+       "yoy_pct": -8.25
       },
       "median_sold_price": {
-       "mom_pct": 1.06,
-       "value": 430000,
-       "yoy_pct": -0.69
+       "mom_pct": -1.26,
+       "value": 424995,
+       "yoy_pct": -1.45
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": -0.9,
-       "value": 229.13,
-       "yoy_pct": 1.94
+       "mom_pct": -0.61,
+       "value": 228.01,
+       "yoy_pct": -0.25
       },
       "sold_count": {
-       "mom_pct": -11.31,
-       "value": 651,
-       "yoy_pct": -4.12
+       "mom_pct": -15.73,
+       "value": 552,
+       "yoy_pct": -18.34
       }
      }
     },
@@ -8069,8 +8407,8 @@
     "segments": {
      "all_residential": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 3272
+       "as_of": "2026-09-02",
+       "count": 3212
       },
       "history": {
        "2025-07": {
@@ -8146,38 +8484,44 @@
         "sold_count": 949
        },
        "2026-07": {
-        "median_days_on_market": 42.0,
-        "median_sold_price": 539990,
-        "median_sold_price_per_sqft": 213.03,
-        "sold_count": 959
+        "median_days_on_market": 43.0,
+        "median_sold_price": 540000,
+        "median_sold_price_per_sqft": 212.79,
+        "sold_count": 969
+       },
+       "2026-08": {
+        "median_days_on_market": 45.0,
+        "median_sold_price": 525000,
+        "median_sold_price_per_sqft": 215.27,
+        "sold_count": 715
        }
       },
       "label": "All Residential",
       "median_days_on_market": {
-       "mom_pct": 16.67,
-       "value": 42.0,
-       "yoy_pct": 13.51
+       "mom_pct": 4.65,
+       "value": 45.0,
+       "yoy_pct": -2.17
       },
       "median_sold_price": {
-       "mom_pct": 1.9,
-       "value": 539990,
-       "yoy_pct": 5.99
+       "mom_pct": -2.78,
+       "value": 525000,
+       "yoy_pct": 3.9
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": -0.98,
-       "value": 213.03,
-       "yoy_pct": 1.39
+       "mom_pct": 1.17,
+       "value": 215.27,
+       "yoy_pct": 0.76
       },
       "sold_count": {
-       "mom_pct": 1.05,
-       "value": 959,
-       "yoy_pct": 2.46
+       "mom_pct": -26.21,
+       "value": 715,
+       "yoy_pct": -25.05
       }
      },
      "condo": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 271
+       "as_of": "2026-09-02",
+       "count": 265
       },
       "history": {
        "2025-07": {
@@ -8253,37 +8597,43 @@
         "sold_count": 89
        },
        "2026-07": {
-        "median_days_on_market": 68.5,
-        "median_sold_price": 311000,
-        "median_sold_price_per_sqft": 251.87,
-        "sold_count": 80
+        "median_days_on_market": 66.0,
+        "median_sold_price": 312000,
+        "median_sold_price_per_sqft": 251.57,
+        "sold_count": 81
+       },
+       "2026-08": {
+        "median_days_on_market": 94.0,
+        "median_sold_price": 314700,
+        "median_sold_price_per_sqft": 249.33,
+        "sold_count": 71
        }
       },
       "label": "Condo",
       "median_days_on_market": {
-       "mom_pct": 37.0,
-       "value": 68.5,
-       "yoy_pct": 24.55
+       "mom_pct": 42.42,
+       "value": 94.0,
+       "yoy_pct": 91.84
       },
       "median_sold_price": {
-       "mom_pct": 0.13,
-       "value": 311000,
-       "yoy_pct": -0.23
+       "mom_pct": 0.87,
+       "value": 314700,
+       "yoy_pct": -0.07
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": 0.12,
-       "value": 251.87,
-       "yoy_pct": -1.58
+       "mom_pct": -0.89,
+       "value": 249.33,
+       "yoy_pct": -1.83
       },
       "sold_count": {
-       "mom_pct": -10.11,
-       "value": 80,
-       "yoy_pct": -9.09
+       "mom_pct": -12.35,
+       "value": 71,
+       "yoy_pct": -21.11
       }
      },
      "multi_family": {
       "active_listings": {
-       "as_of": "2026-08-25",
+       "as_of": "2026-09-02",
        "count": 70
       },
       "history": {
@@ -8364,34 +8714,40 @@
         "median_sold_price": 714500,
         "median_sold_price_per_sqft": 221.25,
         "sold_count": 10
+       },
+       "2026-08": {
+        "median_days_on_market": 71.0,
+        "median_sold_price": 580390,
+        "median_sold_price_per_sqft": 211.42,
+        "sold_count": 5
        }
       },
       "label": "Multi-Family (2+ units)",
       "median_days_on_market": {
-       "mom_pct": 36.92,
-       "value": 44.5,
-       "yoy_pct": -9.18
+       "mom_pct": 59.55,
+       "value": 71.0,
+       "yoy_pct": 358.06
       },
       "median_sold_price": {
-       "mom_pct": -2.84,
-       "value": 714500,
-       "yoy_pct": 4.54
+       "mom_pct": -18.77,
+       "value": 580390,
+       "yoy_pct": -16.49
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": -13.5,
-       "value": 221.25,
-       "yoy_pct": -10.33
+       "mom_pct": -4.44,
+       "value": 211.42,
+       "yoy_pct": -18.88
       },
       "sold_count": {
-       "mom_pct": 25.0,
-       "value": 10,
-       "yoy_pct": 0.0
+       "mom_pct": -50.0,
+       "value": 5,
+       "yoy_pct": -58.33
       }
      },
      "single_family": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 2177
+       "as_of": "2026-09-02",
+       "count": 2156
       },
       "history": {
        "2025-07": {
@@ -8469,36 +8825,42 @@
        "2026-07": {
         "median_days_on_market": 42.0,
         "median_sold_price": 620000,
-        "median_sold_price_per_sqft": 206.44,
-        "sold_count": 647
+        "median_sold_price_per_sqft": 206.43,
+        "sold_count": 655
+       },
+       "2026-08": {
+        "median_days_on_market": 38.5,
+        "median_sold_price": 615000,
+        "median_sold_price_per_sqft": 208.36,
+        "sold_count": 452
        }
       },
       "label": "Single Family",
       "median_days_on_market": {
-       "mom_pct": 23.53,
-       "value": 42.0,
-       "yoy_pct": 10.53
+       "mom_pct": -8.33,
+       "value": 38.5,
+       "yoy_pct": -16.3
       },
       "median_sold_price": {
-       "mom_pct": -1.57,
-       "value": 620000,
-       "yoy_pct": -1.51
+       "mom_pct": -0.81,
+       "value": 615000,
+       "yoy_pct": 2.5
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": -1.91,
-       "value": 206.44,
-       "yoy_pct": -0.91
+       "mom_pct": 0.93,
+       "value": 208.36,
+       "yoy_pct": -0.86
       },
       "sold_count": {
-       "mom_pct": 6.24,
-       "value": 647,
-       "yoy_pct": 17.0
+       "mom_pct": -30.99,
+       "value": 452,
+       "yoy_pct": -21.25
       }
      },
      "townhouse": {
       "active_listings": {
-       "as_of": "2026-08-25",
-       "count": 719
+       "as_of": "2026-09-02",
+       "count": 688
       },
       "history": {
        "2025-07": {
@@ -8574,32 +8936,38 @@
         "sold_count": 233
        },
        "2026-07": {
-        "median_days_on_market": 39.0,
-        "median_sold_price": 425445,
-        "median_sold_price_per_sqft": 210.59,
-        "sold_count": 219
+        "median_days_on_market": 38.5,
+        "median_sold_price": 425852,
+        "median_sold_price_per_sqft": 210.72,
+        "sold_count": 220
+       },
+       "2026-08": {
+        "median_days_on_market": 49.5,
+        "median_sold_price": 431240,
+        "median_sold_price_per_sqft": 207.64,
+        "sold_count": 184
        }
       },
       "label": "Townhouse",
       "median_days_on_market": {
-       "mom_pct": 11.43,
-       "value": 39.0,
-       "yoy_pct": 25.81
+       "mom_pct": 28.57,
+       "value": 49.5,
+       "yoy_pct": 11.24
       },
       "median_sold_price": {
-       "mom_pct": -0.36,
-       "value": 425445,
-       "yoy_pct": -1.18
+       "mom_pct": 1.27,
+       "value": 431240,
+       "yoy_pct": 1.78
       },
       "median_sold_price_per_sqft": {
-       "mom_pct": 0.59,
-       "value": 210.59,
-       "yoy_pct": 3.55
+       "mom_pct": -1.46,
+       "value": 207.64,
+       "yoy_pct": 2.22
       },
       "sold_count": {
-       "mom_pct": -6.01,
-       "value": 219,
-       "yoy_pct": -21.22
+       "mom_pct": -16.36,
+       "value": 184,
+       "yoy_pct": -33.33
       }
      }
     },
