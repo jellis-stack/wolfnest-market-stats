@@ -67,8 +67,12 @@
     "count": 6439
    },
    "2026-10": {
-    "computed_at": "2026-11-05T07:00:00",
-    "count": 6480
+    "computed_at": "2026-12-05T07:00:02",
+    "count": 6075
+   },
+   "2026-11": {
+    "computed_at": "2026-12-05T07:00:02",
+    "count": 5923
    }
   },
   "property_subtype": "Single Family Residence",
@@ -221,14 +225,24 @@
     "sold_count": 1402
    },
    "2026-10": {
-    "computed_at": "2026-11-05T07:00:00",
-    "median_days_on_market": 45.0,
-    "median_living_area": 2803,
-    "median_sale_to_list_pct": 99.4,
-    "median_sold_price": 607500,
-    "median_sold_price_per_sqft": 223.5,
-    "median_year_built": 1998,
-    "sold_count": 1156
+    "computed_at": "2026-12-05T07:00:02",
+    "median_days_on_market": 44.0,
+    "median_living_area": 2822,
+    "median_sale_to_list_pct": 99.5,
+    "median_sold_price": 608950,
+    "median_sold_price_per_sqft": 224.01,
+    "median_year_built": 1999,
+    "sold_count": 1194
+   },
+   "2026-11": {
+    "computed_at": "2026-12-05T07:00:02",
+    "median_days_on_market": 52.0,
+    "median_living_area": 2700,
+    "median_sale_to_list_pct": 99.3,
+    "median_sold_price": 599700,
+    "median_sold_price_per_sqft": 226.47,
+    "median_year_built": 1997,
+    "sold_count": 1002
    }
   }
  },
@@ -673,7 +687,7 @@
      "zipCount": 2
     },
     "2025-11": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 19,
@@ -766,7 +780,7 @@
      "zipCount": 2
     },
     "2025-12": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 50,
@@ -875,7 +889,7 @@
      "zipCount": 2
     },
     "2026-01": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 81,
@@ -984,7 +998,7 @@
      "zipCount": 2
     },
     "2026-02": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": null,
@@ -1093,7 +1107,7 @@
      "zipCount": 2
     },
     "2026-03": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": null,
@@ -1202,7 +1216,7 @@
      "zipCount": 2
     },
     "2026-04": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": null,
@@ -1311,7 +1325,7 @@
      "zipCount": 2
     },
     "2026-05": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 201,
@@ -1420,7 +1434,7 @@
      "zipCount": 2
     },
     "2026-06": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 231,
@@ -1529,7 +1543,7 @@
      "zipCount": 2
     },
     "2026-07": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 100,
@@ -1638,7 +1652,7 @@
      "zipCount": 2
     },
     "2026-08": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 293,
@@ -1755,7 +1769,7 @@
      "zipCount": 2
     },
     "2026-09": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 323,
@@ -1864,7 +1878,7 @@
      "zipCount": 2
     },
     "2026-10": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": null,
@@ -1978,6 +1992,115 @@
      "medianRentPerSquareFoot": 1.34,
      "newListings": 80,
      "totalListings": 179,
+     "zipCount": 2
+    },
+    "2026-11": {
+     "computed_at": "2026-12-05T07:00:02",
+     "dataByBedrooms": {
+      "0": {
+       "medianDaysOnMarket": null,
+       "medianRent": 767,
+       "medianRentPerSquareFoot": 2.35,
+       "newListings": 3,
+       "totalListings": 7,
+       "zipCount": 1
+      },
+      "1": {
+       "medianDaysOnMarket": 7,
+       "medianRent": 1299,
+       "medianRentPerSquareFoot": 1.73,
+       "newListings": 10,
+       "totalListings": 29,
+       "zipCount": 2
+      },
+      "2": {
+       "medianDaysOnMarket": 16,
+       "medianRent": 1389,
+       "medianRentPerSquareFoot": 1.4,
+       "newListings": 10,
+       "totalListings": 33,
+       "zipCount": 2
+      },
+      "3": {
+       "medianDaysOnMarket": 22,
+       "medianRent": 1950,
+       "medianRentPerSquareFoot": 1.34,
+       "newListings": 12,
+       "totalListings": 43,
+       "zipCount": 2
+      },
+      "4": {
+       "medianDaysOnMarket": 15,
+       "medianRent": 2300,
+       "medianRentPerSquareFoot": 1.1,
+       "newListings": 11,
+       "totalListings": 32,
+       "zipCount": 2
+      },
+      "5": {
+       "medianDaysOnMarket": 11,
+       "medianRent": 2700,
+       "medianRentPerSquareFoot": 1.07,
+       "newListings": 9,
+       "totalListings": 18,
+       "zipCount": 2
+      },
+      "6": {
+       "medianDaysOnMarket": 8,
+       "medianRent": 700,
+       "medianRentPerSquareFoot": 0.41,
+       "newListings": 2,
+       "totalListings": 5,
+       "zipCount": 2
+      }
+     },
+     "dataByPropertyType": {
+      "Apartment": {
+       "medianDaysOnMarket": 16,
+       "medianRent": 1334,
+       "medianRentPerSquareFoot": 1.67,
+       "newListings": 18,
+       "totalListings": 53,
+       "zipCount": 2
+      },
+      "Condo": {
+       "medianDaysOnMarket": 33,
+       "medianRent": 1625,
+       "medianRentPerSquareFoot": 1.21,
+       "newListings": 1,
+       "totalListings": 10,
+       "zipCount": 2
+      },
+      "Multi-Family": {
+       "medianDaysOnMarket": 72,
+       "medianRent": 1850,
+       "medianRentPerSquareFoot": 1.4,
+       "newListings": 0,
+       "totalListings": 2,
+       "zipCount": 2
+      },
+      "Single Family": {
+       "medianDaysOnMarket": 11,
+       "medianRent": 2295,
+       "medianRentPerSquareFoot": 1.15,
+       "newListings": 33,
+       "totalListings": 76,
+       "zipCount": 2
+      },
+      "Townhouse": {
+       "medianDaysOnMarket": 34,
+       "medianRent": 2000,
+       "medianRentPerSquareFoot": 1.21,
+       "newListings": 5,
+       "totalListings": 26,
+       "zipCount": 2
+      }
+     },
+     "medianDaysOnMarket": 15,
+     "medianRent": 1688,
+     "medianRentPerSquareFoot": 1.31,
+     "newListings": 57,
+     "totalListings": 167,
      "zipCount": 2
     }
    },
@@ -2500,7 +2623,7 @@
      "zipCount": 2
     },
     "2025-11": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 44,
@@ -2625,7 +2748,7 @@
      "zipCount": 2
     },
     "2025-12": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 75,
@@ -2750,7 +2873,7 @@
      "zipCount": 2
     },
     "2026-01": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 106,
@@ -2875,7 +2998,7 @@
      "zipCount": 2
     },
     "2026-02": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 134,
@@ -3000,7 +3123,7 @@
      "zipCount": 2
     },
     "2026-03": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 138,
@@ -3117,7 +3240,7 @@
      "zipCount": 2
     },
     "2026-04": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 138,
@@ -3242,7 +3365,7 @@
      "zipCount": 2
     },
     "2026-05": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 213,
@@ -3367,7 +3490,7 @@
      "zipCount": 2
     },
     "2026-06": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 13,
@@ -3492,7 +3615,7 @@
      "zipCount": 2
     },
     "2026-07": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 25,
@@ -3609,7 +3732,7 @@
      "zipCount": 2
     },
     "2026-08": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 25,
@@ -3734,7 +3857,7 @@
      "zipCount": 2
     },
     "2026-09": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "2": {
        "medianDaysOnMarket": 110,
@@ -3851,7 +3974,7 @@
      "zipCount": 2
     },
     "2026-10": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "2": {
        "medianDaysOnMarket": 106,
@@ -3965,6 +4088,123 @@
      "medianPricePerSquareFoot": 223.05,
      "newListings": 89,
      "totalListings": 367,
+     "zipCount": 2
+    },
+    "2026-11": {
+     "computed_at": "2026-12-05T07:00:02",
+     "dataByBedrooms": {
+      "2": {
+       "medianDaysOnMarket": 74,
+       "medianPrice": 300000,
+       "medianPricePerSquareFoot": 230.82,
+       "newListings": 4,
+       "totalListings": 28,
+       "zipCount": 2
+      },
+      "3": {
+       "medianDaysOnMarket": 62,
+       "medianPrice": 387000,
+       "medianPricePerSquareFoot": 226.43,
+       "newListings": 35,
+       "totalListings": 127,
+       "zipCount": 2
+      },
+      "4": {
+       "medianDaysOnMarket": 36,
+       "medianPrice": 450000,
+       "medianPricePerSquareFoot": 226.11,
+       "newListings": 24,
+       "totalListings": 84,
+       "zipCount": 2
+      },
+      "5": {
+       "medianDaysOnMarket": 36,
+       "medianPrice": 539900,
+       "medianPricePerSquareFoot": 208.61,
+       "newListings": 21,
+       "totalListings": 66,
+       "zipCount": 2
+      },
+      "6": {
+       "medianDaysOnMarket": 59,
+       "medianPrice": 799900,
+       "medianPricePerSquareFoot": 221.09,
+       "newListings": 4,
+       "totalListings": 29,
+       "zipCount": 2
+      },
+      "7": {
+       "medianDaysOnMarket": 98,
+       "medianPrice": 1650000,
+       "medianPricePerSquareFoot": 251.2,
+       "newListings": 2,
+       "totalListings": 9,
+       "zipCount": 2
+      },
+      "8": {
+       "medianDaysOnMarket": 122,
+       "medianPrice": 850000,
+       "medianPricePerSquareFoot": 214.65,
+       "newListings": 0,
+       "totalListings": 3,
+       "zipCount": 2
+      }
+     },
+     "dataByPropertyType": {
+      "Condo": {
+       "medianDaysOnMarket": 80,
+       "medianPrice": 299900,
+       "medianPricePerSquareFoot": 236.19,
+       "newListings": 2,
+       "totalListings": 6,
+       "zipCount": 2
+      },
+      "Land": {
+       "medianDaysOnMarket": 96,
+       "medianPrice": 289000,
+       "medianPricePerSquareFoot": null,
+       "newListings": 1,
+       "totalListings": 9,
+       "zipCount": 1
+      },
+      "Manufactured": {
+       "medianDaysOnMarket": 101,
+       "medianPrice": 82500,
+       "medianPricePerSquareFoot": 73.37,
+       "newListings": 7,
+       "totalListings": 49,
+       "zipCount": 2
+      },
+      "Multi-Family": {
+       "medianDaysOnMarket": 112,
+       "medianPrice": 585000,
+       "medianPricePerSquareFoot": 218.3,
+       "newListings": 0,
+       "totalListings": 5,
+       "zipCount": 2
+      },
+      "Single Family": {
+       "medianDaysOnMarket": 45,
+       "medianPrice": 499500,
+       "medianPricePerSquareFoot": 230.99,
+       "newListings": 67,
+       "totalListings": 240,
+       "zipCount": 2
+      },
+      "Townhouse": {
+       "medianDaysOnMarket": 41,
+       "medianPrice": 414990,
+       "medianPricePerSquareFoot": 227.11,
+       "newListings": 14,
+       "totalListings": 46,
+       "zipCount": 2
+      }
+     },
+     "medianDaysOnMarket": 52,
+     "medianPrice": 439000,
+     "medianPricePerSquareFoot": 221.37,
+     "newListings": 91,
+     "totalListings": 355,
      "zipCount": 2
     }
    },
@@ -4423,7 +4663,7 @@
      "zipCount": 2
     },
     "2025-11": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 160,
@@ -4524,7 +4764,7 @@
      "zipCount": 2
     },
     "2025-12": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 31,
@@ -4617,7 +4857,7 @@
      "zipCount": 2
     },
     "2026-01": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 95,
@@ -4710,7 +4950,7 @@
      "zipCount": 2
     },
     "2026-02": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 114,
@@ -4803,7 +5043,7 @@
      "zipCount": 2
     },
     "2026-03": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": null,
@@ -4904,7 +5144,7 @@
      "zipCount": 2
     },
     "2026-04": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 15,
@@ -5005,7 +5245,7 @@
      "zipCount": 2
     },
     "2026-05": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": null,
@@ -5106,7 +5346,7 @@
      "zipCount": 2
     },
     "2026-06": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 9,
@@ -5223,7 +5463,7 @@
      "zipCount": 2
     },
     "2026-07": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 29,
@@ -5340,7 +5580,7 @@
      "zipCount": 2
     },
     "2026-08": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 18,
@@ -5457,7 +5697,7 @@
      "zipCount": 2
     },
     "2026-09": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 16,
@@ -5574,7 +5814,7 @@
      "zipCount": 2
     },
     "2026-10": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 36,
@@ -5672,6 +5912,107 @@
      "medianRentPerSquareFoot": 1.48,
      "newListings": 48,
      "totalListings": 131,
+     "zipCount": 2
+    },
+    "2026-11": {
+     "computed_at": "2026-12-05T07:00:02",
+     "dataByBedrooms": {
+      "0": {
+       "medianDaysOnMarket": 36,
+       "medianRent": 1195,
+       "medianRentPerSquareFoot": 1.91,
+       "newListings": 0,
+       "totalListings": 3,
+       "zipCount": 2
+      },
+      "1": {
+       "medianDaysOnMarket": 80,
+       "medianRent": 1045,
+       "medianRentPerSquareFoot": 1.55,
+       "newListings": 5,
+       "totalListings": 25,
+       "zipCount": 2
+      },
+      "2": {
+       "medianDaysOnMarket": 21,
+       "medianRent": 1300,
+       "medianRentPerSquareFoot": 1.42,
+       "newListings": 15,
+       "totalListings": 42,
+       "zipCount": 2
+      },
+      "3": {
+       "medianDaysOnMarket": 31,
+       "medianRent": 2400,
+       "medianRentPerSquareFoot": 1.47,
+       "newListings": 11,
+       "totalListings": 25,
+       "zipCount": 2
+      },
+      "4": {
+       "medianDaysOnMarket": 16,
+       "medianRent": 2600,
+       "medianRentPerSquareFoot": 1.39,
+       "newListings": 7,
+       "totalListings": 25,
+       "zipCount": 2
+      },
+      "5": {
+       "medianDaysOnMarket": 28,
+       "medianRent": 3500,
+       "medianRentPerSquareFoot": 1.28,
+       "newListings": 2,
+       "totalListings": 7,
+       "zipCount": 2
+      }
+     },
+     "dataByPropertyType": {
+      "Apartment": {
+       "medianDaysOnMarket": 12,
+       "medianRent": 1145,
+       "medianRentPerSquareFoot": 1.36,
+       "newListings": 12,
+       "totalListings": 45,
+       "zipCount": 2
+      },
+      "Condo": {
+       "medianDaysOnMarket": 8,
+       "medianRent": 1650,
+       "medianRentPerSquareFoot": 1.64,
+       "newListings": 9,
+       "totalListings": 21,
+       "zipCount": 2
+      },
+      "Multi-Family": {
+       "medianDaysOnMarket": 58,
+       "medianRent": 1950,
+       "medianRentPerSquareFoot": 1.36,
+       "newListings": 1,
+       "totalListings": 5,
+       "zipCount": 2
+      },
+      "Single Family": {
+       "medianDaysOnMarket": 15,
+       "medianRent": 3200,
+       "medianRentPerSquareFoot": 1.49,
+       "newListings": 15,
+       "totalListings": 48,
+       "zipCount": 2
+      },
+      "Townhouse": {
+       "medianDaysOnMarket": 23,
+       "medianRent": 2850,
+       "medianRentPerSquareFoot": 1.85,
+       "newListings": 3,
+       "totalListings": 8,
+       "zipCount": 2
+      }
+     },
+     "medianDaysOnMarket": 22,
+     "medianRent": 1600,
+     "medianRentPerSquareFoot": 1.42,
+     "newListings": 40,
+     "totalListings": 127,
      "zipCount": 2
     }
    },
@@ -6146,7 +6487,7 @@
      "zipCount": 2
     },
     "2025-11": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 48,
@@ -6255,7 +6596,7 @@
      "zipCount": 2
     },
     "2025-12": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 69,
@@ -6364,7 +6705,7 @@
      "zipCount": 2
     },
     "2026-01": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 29,
@@ -6473,7 +6814,7 @@
      "zipCount": 2
     },
     "2026-02": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 57,
@@ -6590,7 +6931,7 @@
      "zipCount": 2
     },
     "2026-03": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 6,
@@ -6707,7 +7048,7 @@
      "zipCount": 2
     },
     "2026-04": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 6,
@@ -6824,7 +7165,7 @@
      "zipCount": 2
     },
     "2026-05": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 149,
@@ -6941,7 +7282,7 @@
      "zipCount": 2
     },
     "2026-06": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 179,
@@ -7058,7 +7399,7 @@
      "zipCount": 2
     },
     "2026-07": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 31,
@@ -7175,7 +7516,7 @@
      "zipCount": 2
     },
     "2026-08": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 62,
@@ -7292,7 +7633,7 @@
      "zipCount": 2
     },
     "2026-09": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 92,
@@ -7409,7 +7750,7 @@
      "zipCount": 2
     },
     "2026-10": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 123,
@@ -7523,6 +7864,123 @@
      "medianPricePerSquareFoot": 336.54,
      "newListings": 62,
      "totalListings": 257,
+     "zipCount": 2
+    },
+    "2026-11": {
+     "computed_at": "2026-12-05T07:00:02",
+     "dataByBedrooms": {
+      "1": {
+       "medianDaysOnMarket": 153,
+       "medianPrice": 199999,
+       "medianPricePerSquareFoot": 400.0,
+       "newListings": 0,
+       "totalListings": 3,
+       "zipCount": 2
+      },
+      "2": {
+       "medianDaysOnMarket": 82,
+       "medianPrice": 509900,
+       "medianPricePerSquareFoot": 326.61,
+       "newListings": 5,
+       "totalListings": 24,
+       "zipCount": 2
+      },
+      "3": {
+       "medianDaysOnMarket": 45,
+       "medianPrice": 689450,
+       "medianPricePerSquareFoot": 325.41,
+       "newListings": 6,
+       "totalListings": 36,
+       "zipCount": 2
+      },
+      "4": {
+       "medianDaysOnMarket": 52,
+       "medianPrice": 900000,
+       "medianPricePerSquareFoot": 346.19,
+       "newListings": 12,
+       "totalListings": 86,
+       "zipCount": 2
+      },
+      "5": {
+       "medianDaysOnMarket": 76,
+       "medianPrice": 979000,
+       "medianPricePerSquareFoot": 338.64,
+       "newListings": 2,
+       "totalListings": 35,
+       "zipCount": 2
+      },
+      "6": {
+       "medianDaysOnMarket": 56,
+       "medianPrice": 1349000,
+       "medianPricePerSquareFoot": 355.59,
+       "newListings": 1,
+       "totalListings": 23,
+       "zipCount": 2
+      },
+      "7": {
+       "medianDaysOnMarket": 38,
+       "medianPrice": 1295000,
+       "medianPricePerSquareFoot": 323.43,
+       "newListings": 1,
+       "totalListings": 5,
+       "zipCount": 2
+      },
+      "8": {
+       "medianDaysOnMarket": 116,
+       "medianPrice": 1200000,
+       "medianPricePerSquareFoot": 302.72,
+       "newListings": 0,
+       "totalListings": 8,
+       "zipCount": 2
+      }
+     },
+     "dataByPropertyType": {
+      "Condo": {
+       "medianDaysOnMarket": 62,
+       "medianPrice": 367000,
+       "medianPricePerSquareFoot": 325.07,
+       "newListings": 3,
+       "totalListings": 22,
+       "zipCount": 2
+      },
+      "Land": {
+       "medianDaysOnMarket": 146,
+       "medianPrice": 624000,
+       "medianPricePerSquareFoot": null,
+       "newListings": 0,
+       "totalListings": 14,
+       "zipCount": 2
+      },
+      "Multi-Family": {
+       "medianDaysOnMarket": 76,
+       "medianPrice": 919900,
+       "medianPricePerSquareFoot": 298.33,
+       "newListings": 0,
+       "totalListings": 12,
+       "zipCount": 2
+      },
+      "Single Family": {
+       "medianDaysOnMarket": 56,
+       "medianPrice": 949900,
+       "medianPricePerSquareFoot": 357.79,
+       "newListings": 23,
+       "totalListings": 171,
+       "zipCount": 2
+      },
+      "Townhouse": {
+       "medianDaysOnMarket": 83,
+       "medianPrice": 509900,
+       "medianPricePerSquareFoot": 320.65,
+       "newListings": 1,
+       "totalListings": 15,
+       "zipCount": 2
+      }
+     },
+     "medianDaysOnMarket": 60,
+     "medianPrice": 798000,
+     "medianPricePerSquareFoot": 339.24,
+     "newListings": 27,
+     "totalListings": 234,
      "zipCount": 2
     }
    },
@@ -7997,7 +8455,7 @@
      "zipCount": 3
     },
     "2025-11": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 115,
@@ -8106,7 +8564,7 @@
      "zipCount": 3
     },
     "2025-12": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 225,
@@ -8215,7 +8673,7 @@
      "zipCount": 3
     },
     "2026-01": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 256,
@@ -8324,7 +8782,7 @@
      "zipCount": 3
     },
     "2026-02": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 258,
@@ -8433,7 +8891,7 @@
      "zipCount": 3
     },
     "2026-03": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 22,
@@ -8542,7 +9000,7 @@
      "zipCount": 3
     },
     "2026-04": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 52,
@@ -8651,7 +9109,7 @@
      "zipCount": 3
     },
     "2026-05": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 83,
@@ -8760,7 +9218,7 @@
      "zipCount": 3
     },
     "2026-06": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 113,
@@ -8869,7 +9327,7 @@
      "zipCount": 3
     },
     "2026-07": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 144,
@@ -8978,7 +9436,7 @@
      "zipCount": 3
     },
     "2026-08": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 52,
@@ -9087,7 +9545,7 @@
      "zipCount": 3
     },
     "2026-09": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 13,
@@ -9196,7 +9654,7 @@
      "zipCount": 3
     },
     "2026-10": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 52,
@@ -9302,6 +9760,115 @@
      "medianRentPerSquareFoot": 1.31,
      "newListings": 178,
      "totalListings": 511,
+     "zipCount": 3
+    },
+    "2026-11": {
+     "computed_at": "2026-12-05T07:00:02",
+     "dataByBedrooms": {
+      "0": {
+       "medianDaysOnMarket": 17,
+       "medianRent": 1099,
+       "medianRentPerSquareFoot": 1.47,
+       "newListings": 3,
+       "totalListings": 17,
+       "zipCount": 3
+      },
+      "1": {
+       "medianDaysOnMarket": 32,
+       "medianRent": 962,
+       "medianRentPerSquareFoot": 1.69,
+       "newListings": 20,
+       "totalListings": 113,
+       "zipCount": 3
+      },
+      "2": {
+       "medianDaysOnMarket": 28,
+       "medianRent": 1245,
+       "medianRentPerSquareFoot": 1.32,
+       "newListings": 37,
+       "totalListings": 136,
+       "zipCount": 3
+      },
+      "3": {
+       "medianDaysOnMarket": 21,
+       "medianRent": 1895,
+       "medianRentPerSquareFoot": 1.25,
+       "newListings": 43,
+       "totalListings": 138,
+       "zipCount": 3
+      },
+      "4": {
+       "medianDaysOnMarket": 29,
+       "medianRent": 2075,
+       "medianRentPerSquareFoot": 1.15,
+       "newListings": 19,
+       "totalListings": 46,
+       "zipCount": 3
+      },
+      "5": {
+       "medianDaysOnMarket": 11,
+       "medianRent": 2550,
+       "medianRentPerSquareFoot": 0.93,
+       "newListings": 10,
+       "totalListings": 17,
+       "zipCount": 3
+      },
+      "6": {
+       "medianDaysOnMarket": 37,
+       "medianRent": 2900,
+       "medianRentPerSquareFoot": 0.98,
+       "newListings": 1,
+       "totalListings": 5,
+       "zipCount": 2
+      }
+     },
+     "dataByPropertyType": {
+      "Apartment": {
+       "medianDaysOnMarket": 36,
+       "medianRent": 1195,
+       "medianRentPerSquareFoot": 1.35,
+       "newListings": 49,
+       "totalListings": 202,
+       "zipCount": 3
+      },
+      "Condo": {
+       "medianDaysOnMarket": 25,
+       "medianRent": 1349,
+       "medianRentPerSquareFoot": 1.38,
+       "newListings": 19,
+       "totalListings": 50,
+       "zipCount": 3
+      },
+      "Multi-Family": {
+       "medianDaysOnMarket": 74,
+       "medianRent": 1395,
+       "medianRentPerSquareFoot": 1.24,
+       "newListings": 0,
+       "totalListings": 8,
+       "zipCount": 3
+      },
+      "Single Family": {
+       "medianDaysOnMarket": 14,
+       "medianRent": 1950,
+       "medianRentPerSquareFoot": 1.26,
+       "newListings": 48,
+       "totalListings": 145,
+       "zipCount": 3
+      },
+      "Townhouse": {
+       "medianDaysOnMarket": 22,
+       "medianRent": 1800,
+       "medianRentPerSquareFoot": 1.23,
+       "newListings": 17,
+       "totalListings": 67,
+       "zipCount": 3
+      }
+     },
+     "medianDaysOnMarket": 22,
+     "medianRent": 1349,
+     "medianRentPerSquareFoot": 1.29,
+     "newListings": 133,
+     "totalListings": 472,
      "zipCount": 3
     }
    },
@@ -9832,7 +10399,7 @@
      "zipCount": 3
     },
     "2025-11": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 107,
@@ -9957,7 +10524,7 @@
      "zipCount": 3
     },
     "2025-12": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 127,
@@ -10082,7 +10649,7 @@
      "zipCount": 3
     },
     "2026-01": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 129,
@@ -10207,7 +10774,7 @@
      "zipCount": 3
     },
     "2026-02": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 129,
@@ -10332,7 +10899,7 @@
      "zipCount": 3
     },
     "2026-03": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 55,
@@ -10457,7 +11024,7 @@
      "zipCount": 3
     },
     "2026-04": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 61,
@@ -10582,7 +11149,7 @@
      "zipCount": 3
     },
     "2026-05": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 70,
@@ -10707,7 +11274,7 @@
      "zipCount": 3
     },
     "2026-06": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 70,
@@ -10832,7 +11399,7 @@
      "zipCount": 3
     },
     "2026-07": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 84,
@@ -10957,7 +11524,7 @@
      "zipCount": 3
     },
     "2026-08": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 70,
@@ -11082,7 +11649,7 @@
      "zipCount": 3
     },
     "2026-09": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 89,
@@ -11207,7 +11774,7 @@
      "zipCount": 3
     },
     "2026-10": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 19,
@@ -11329,6 +11896,131 @@
      "medianPricePerSquareFoot": 212.68,
      "newListings": 249,
      "totalListings": 1128,
+     "zipCount": 3
+    },
+    "2026-11": {
+     "computed_at": "2026-12-05T07:00:02",
+     "dataByBedrooms": {
+      "1": {
+       "medianDaysOnMarket": 49,
+       "medianPrice": 165000,
+       "medianPricePerSquareFoot": 275.55,
+       "newListings": 0,
+       "totalListings": 13,
+       "zipCount": 3
+      },
+      "2": {
+       "medianDaysOnMarket": 69,
+       "medianPrice": 239000,
+       "medianPricePerSquareFoot": 217.59,
+       "newListings": 25,
+       "totalListings": 121,
+       "zipCount": 3
+      },
+      "3": {
+       "medianDaysOnMarket": 48,
+       "medianPrice": 354990,
+       "medianPricePerSquareFoot": 228.99,
+       "newListings": 94,
+       "totalListings": 440,
+       "zipCount": 3
+      },
+      "4": {
+       "medianDaysOnMarket": 55,
+       "medianPrice": 450000,
+       "medianPricePerSquareFoot": 209.69,
+       "newListings": 43,
+       "totalListings": 242,
+       "zipCount": 3
+      },
+      "5": {
+       "medianDaysOnMarket": 60,
+       "medianPrice": 669900,
+       "medianPricePerSquareFoot": 192.98,
+       "newListings": 26,
+       "totalListings": 140,
+       "zipCount": 3
+      },
+      "6": {
+       "medianDaysOnMarket": 55,
+       "medianPrice": 699000,
+       "medianPricePerSquareFoot": 197.32,
+       "newListings": 14,
+       "totalListings": 89,
+       "zipCount": 3
+      },
+      "7": {
+       "medianDaysOnMarket": 105,
+       "medianPrice": 789000,
+       "medianPricePerSquareFoot": 177.77,
+       "newListings": 3,
+       "totalListings": 19,
+       "zipCount": 3
+      },
+      "8": {
+       "medianDaysOnMarket": 64,
+       "medianPrice": 593500,
+       "medianPricePerSquareFoot": 128.82,
+       "newListings": 1,
+       "totalListings": 4,
+       "zipCount": 3
+      }
+     },
+     "dataByPropertyType": {
+      "Condo": {
+       "medianDaysOnMarket": 88,
+       "medianPrice": 234450,
+       "medianPricePerSquareFoot": 218.44,
+       "newListings": 5,
+       "totalListings": 46,
+       "zipCount": 3
+      },
+      "Land": {
+       "medianDaysOnMarket": 247,
+       "medianPrice": 230000,
+       "medianPricePerSquareFoot": null,
+       "newListings": 10,
+       "totalListings": 53,
+       "zipCount": 3
+      },
+      "Manufactured": {
+       "medianDaysOnMarket": 71,
+       "medianPrice": 70000,
+       "medianPricePerSquareFoot": 58.63,
+       "newListings": 14,
+       "totalListings": 61,
+       "zipCount": 2
+      },
+      "Multi-Family": {
+       "medianDaysOnMarket": 101,
+       "medianPrice": 479900,
+       "medianPricePerSquareFoot": 199.49,
+       "newListings": 6,
+       "totalListings": 48,
+       "zipCount": 3
+      },
+      "Single Family": {
+       "medianDaysOnMarket": 54,
+       "medianPrice": 500000,
+       "medianPricePerSquareFoot": 219.36,
+       "newListings": 142,
+       "totalListings": 735,
+       "zipCount": 3
+      },
+      "Townhouse": {
+       "medianDaysOnMarket": 34,
+       "medianPrice": 349990,
+       "medianPricePerSquareFoot": 221.43,
+       "newListings": 39,
+       "totalListings": 178,
+       "zipCount": 3
+      }
+     },
+     "medianDaysOnMarket": 63,
+     "medianPrice": 410000,
+     "medianPricePerSquareFoot": 213.68,
+     "newListings": 216,
+     "totalListings": 1121,
      "zipCount": 3
     }
    },
@@ -11788,7 +12480,7 @@
      "zipCount": 3
     },
     "2025-11": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": null,
@@ -11897,7 +12589,7 @@
      "zipCount": 3
     },
     "2025-12": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": null,
@@ -12006,7 +12698,7 @@
      "zipCount": 3
     },
     "2026-01": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 22,
@@ -12107,7 +12799,7 @@
      "zipCount": 3
     },
     "2026-02": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 28,
@@ -12208,7 +12900,7 @@
      "zipCount": 3
     },
     "2026-03": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 28,
@@ -12317,7 +13009,7 @@
      "zipCount": 3
     },
     "2026-04": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": null,
@@ -12426,7 +13118,7 @@
      "zipCount": 3
     },
     "2026-05": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": null,
@@ -12535,7 +13227,7 @@
      "zipCount": 3
     },
     "2026-06": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": null,
@@ -12644,7 +13336,7 @@
      "zipCount": 3
     },
     "2026-07": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 115,
@@ -12761,7 +13453,7 @@
      "zipCount": 3
     },
     "2026-08": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 14,
@@ -12878,7 +13570,7 @@
      "zipCount": 3
     },
     "2026-09": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": null,
@@ -12995,7 +13687,7 @@
      "zipCount": 3
     },
     "2026-10": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": null,
@@ -13109,6 +13801,123 @@
      "medianRentPerSquareFoot": 1.32,
      "newListings": 90,
      "totalListings": 243,
+     "zipCount": 3
+    },
+    "2026-11": {
+     "computed_at": "2026-12-05T07:00:02",
+     "dataByBedrooms": {
+      "0": {
+       "medianDaysOnMarket": null,
+       "medianRent": 745,
+       "medianRentPerSquareFoot": 2.13,
+       "newListings": 5,
+       "totalListings": 8,
+       "zipCount": 1
+      },
+      "1": {
+       "medianDaysOnMarket": 26,
+       "medianRent": 800,
+       "medianRentPerSquareFoot": 1.56,
+       "newListings": 8,
+       "totalListings": 26,
+       "zipCount": 3
+      },
+      "2": {
+       "medianDaysOnMarket": 30,
+       "medianRent": 1325,
+       "medianRentPerSquareFoot": 1.34,
+       "newListings": 25,
+       "totalListings": 79,
+       "zipCount": 3
+      },
+      "3": {
+       "medianDaysOnMarket": 22,
+       "medianRent": 1525,
+       "medianRentPerSquareFoot": 1.21,
+       "newListings": 23,
+       "totalListings": 61,
+       "zipCount": 3
+      },
+      "4": {
+       "medianDaysOnMarket": 26,
+       "medianRent": 2250,
+       "medianRentPerSquareFoot": 1.19,
+       "newListings": 8,
+       "totalListings": 25,
+       "zipCount": 3
+      },
+      "5": {
+       "medianDaysOnMarket": 25,
+       "medianRent": 2695,
+       "medianRentPerSquareFoot": 1.03,
+       "newListings": 3,
+       "totalListings": 12,
+       "zipCount": 2
+      },
+      "6": {
+       "medianDaysOnMarket": 13,
+       "medianRent": 2600,
+       "medianRentPerSquareFoot": 0.96,
+       "newListings": 1,
+       "totalListings": 5,
+       "zipCount": 2
+      },
+      "7": {
+       "medianDaysOnMarket": 73,
+       "medianRent": 3495,
+       "medianRentPerSquareFoot": 0.73,
+       "newListings": 0,
+       "totalListings": 1,
+       "zipCount": 1
+      }
+     },
+     "dataByPropertyType": {
+      "Apartment": {
+       "medianDaysOnMarket": 31,
+       "medianRent": 1275,
+       "medianRentPerSquareFoot": 1.41,
+       "newListings": 13,
+       "totalListings": 65,
+       "zipCount": 3
+      },
+      "Condo": {
+       "medianDaysOnMarket": 22,
+       "medianRent": 1400,
+       "medianRentPerSquareFoot": 1.32,
+       "newListings": 27,
+       "totalListings": 58,
+       "zipCount": 3
+      },
+      "Multi-Family": {
+       "medianDaysOnMarket": 22,
+       "medianRent": 2250,
+       "medianRentPerSquareFoot": 1.35,
+       "newListings": 1,
+       "totalListings": 2,
+       "zipCount": 1
+      },
+      "Single Family": {
+       "medianDaysOnMarket": 22,
+       "medianRent": 1800,
+       "medianRentPerSquareFoot": 1.17,
+       "newListings": 24,
+       "totalListings": 70,
+       "zipCount": 3
+      },
+      "Townhouse": {
+       "medianDaysOnMarket": 21,
+       "medianRent": 2300,
+       "medianRentPerSquareFoot": 1.16,
+       "newListings": 8,
+       "totalListings": 22,
+       "zipCount": 3
+      }
+     },
+     "medianDaysOnMarket": 26,
+     "medianRent": 1400,
+     "medianRentPerSquareFoot": 1.36,
+     "newListings": 73,
+     "totalListings": 217,
      "zipCount": 3
     }
    },
@@ -13599,7 +14408,7 @@
      "zipCount": 3
     },
     "2025-11": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "2": {
        "medianDaysOnMarket": 84,
@@ -13716,7 +14525,7 @@
      "zipCount": 3
     },
     "2025-12": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "2": {
        "medianDaysOnMarket": 87,
@@ -13833,7 +14642,7 @@
      "zipCount": 3
     },
     "2026-01": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "2": {
        "medianDaysOnMarket": 71,
@@ -13950,7 +14759,7 @@
      "zipCount": 3
     },
     "2026-02": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "2": {
        "medianDaysOnMarket": 40,
@@ -14067,7 +14876,7 @@
      "zipCount": 3
     },
     "2026-03": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "2": {
        "medianDaysOnMarket": 43,
@@ -14184,7 +14993,7 @@
      "zipCount": 3
     },
     "2026-04": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "2": {
        "medianDaysOnMarket": 49,
@@ -14301,7 +15110,7 @@
      "zipCount": 3
     },
     "2026-05": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "2": {
        "medianDaysOnMarket": 44,
@@ -14418,7 +15227,7 @@
      "zipCount": 3
     },
     "2026-06": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "2": {
        "medianDaysOnMarket": 52,
@@ -14535,7 +15344,7 @@
      "zipCount": 3
     },
     "2026-07": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "2": {
        "medianDaysOnMarket": 62,
@@ -14652,7 +15461,7 @@
      "zipCount": 3
     },
     "2026-08": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "2": {
        "medianDaysOnMarket": 65,
@@ -14769,7 +15578,7 @@
      "zipCount": 3
     },
     "2026-09": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "2": {
        "medianDaysOnMarket": 68,
@@ -14886,7 +15695,7 @@
      "zipCount": 3
     },
     "2026-10": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "2": {
        "medianDaysOnMarket": 97,
@@ -15000,6 +15809,123 @@
      "medianPricePerSquareFoot": 230.87,
      "newListings": 53,
      "totalListings": 311,
+     "zipCount": 3
+    },
+    "2026-11": {
+     "computed_at": "2026-12-05T07:00:02",
+     "dataByBedrooms": {
+      "2": {
+       "medianDaysOnMarket": 104,
+       "medianPrice": 259750,
+       "medianPricePerSquareFoot": 300.84,
+       "newListings": 7,
+       "totalListings": 57,
+       "zipCount": 3
+      },
+      "3": {
+       "medianDaysOnMarket": 23,
+       "medianPrice": 399000,
+       "medianPricePerSquareFoot": 228.69,
+       "newListings": 16,
+       "totalListings": 47,
+       "zipCount": 3
+      },
+      "4": {
+       "medianDaysOnMarket": 71,
+       "medianPrice": 518000,
+       "medianPricePerSquareFoot": 223.47,
+       "newListings": 16,
+       "totalListings": 78,
+       "zipCount": 3
+      },
+      "5": {
+       "medianDaysOnMarket": 70,
+       "medianPrice": 575000,
+       "medianPricePerSquareFoot": 221.73,
+       "newListings": 11,
+       "totalListings": 69,
+       "zipCount": 3
+      },
+      "6": {
+       "medianDaysOnMarket": 67,
+       "medianPrice": 649900,
+       "medianPricePerSquareFoot": 201.87,
+       "newListings": 4,
+       "totalListings": 34,
+       "zipCount": 3
+      },
+      "7": {
+       "medianDaysOnMarket": 44,
+       "medianPrice": 939000,
+       "medianPricePerSquareFoot": 191.75,
+       "newListings": 1,
+       "totalListings": 10,
+       "zipCount": 3
+      },
+      "8": {
+       "medianDaysOnMarket": 122,
+       "medianPrice": 954500,
+       "medianPricePerSquareFoot": 251.18,
+       "newListings": 0,
+       "totalListings": 7,
+       "zipCount": 3
+      }
+     },
+     "dataByPropertyType": {
+      "Condo": {
+       "medianDaysOnMarket": 86,
+       "medianPrice": 267000,
+       "medianPricePerSquareFoot": 300.84,
+       "newListings": 9,
+       "totalListings": 55,
+       "zipCount": 3
+      },
+      "Land": {
+       "medianDaysOnMarket": 82,
+       "medianPrice": 312500,
+       "medianPricePerSquareFoot": null,
+       "newListings": 0,
+       "totalListings": 4,
+       "zipCount": 2
+      },
+      "Manufactured": {
+       "medianDaysOnMarket": 88,
+       "medianPrice": 90000,
+       "medianPricePerSquareFoot": 128.57,
+       "newListings": 4,
+       "totalListings": 17,
+       "zipCount": 2
+      },
+      "Multi-Family": {
+       "medianDaysOnMarket": 74,
+       "medianPrice": 1040000,
+       "medianPricePerSquareFoot": 250.0,
+       "newListings": 0,
+       "totalListings": 5,
+       "zipCount": 3
+      },
+      "Single Family": {
+       "medianDaysOnMarket": 67,
+       "medianPrice": 619000,
+       "medianPricePerSquareFoot": 230.41,
+       "newListings": 32,
+       "totalListings": 188,
+       "zipCount": 3
+      },
+      "Townhouse": {
+       "medianDaysOnMarket": 54,
+       "medianPrice": 470000,
+       "medianPricePerSquareFoot": 184.31,
+       "newListings": 10,
+       "totalListings": 37,
+       "zipCount": 3
+      }
+     },
+     "medianDaysOnMarket": 70,
+     "medianPrice": 525000,
+     "medianPricePerSquareFoot": 231.4,
+     "newListings": 55,
+     "totalListings": 306,
      "zipCount": 3
     }
    },
@@ -15451,7 +16377,7 @@
      "zipCount": 2
     },
     "2025-11": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 18,
@@ -15544,7 +16470,7 @@
      "zipCount": 2
     },
     "2025-12": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 57,
@@ -15637,7 +16563,7 @@
      "zipCount": 2
     },
     "2026-01": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 88,
@@ -15730,7 +16656,7 @@
      "zipCount": 2
     },
     "2026-02": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 23,
@@ -15831,7 +16757,7 @@
      "zipCount": 2
     },
     "2026-03": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 19,
@@ -15932,7 +16858,7 @@
      "zipCount": 2
     },
     "2026-04": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 169,
@@ -16033,7 +16959,7 @@
      "zipCount": 2
     },
     "2026-05": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 200,
@@ -16134,7 +17060,7 @@
      "zipCount": 2
     },
     "2026-06": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 7,
@@ -16243,7 +17169,7 @@
      "zipCount": 2
     },
     "2026-07": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 20,
@@ -16352,7 +17278,7 @@
      "zipCount": 2
     },
     "2026-08": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 30,
@@ -16461,7 +17387,7 @@
      "zipCount": 2
     },
     "2026-09": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 33,
@@ -16562,7 +17488,7 @@
      "zipCount": 2
     },
     "2026-10": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 94,
@@ -16660,6 +17586,107 @@
      "medianRentPerSquareFoot": 2.37,
      "newListings": 69,
      "totalListings": 184,
+     "zipCount": 2
+    },
+    "2026-11": {
+     "computed_at": "2026-12-05T07:00:02",
+     "dataByBedrooms": {
+      "0": {
+       "medianDaysOnMarket": 96,
+       "medianRent": 1700,
+       "medianRentPerSquareFoot": 4.93,
+       "newListings": 1,
+       "totalListings": 13,
+       "zipCount": 2
+      },
+      "1": {
+       "medianDaysOnMarket": 23,
+       "medianRent": 2200,
+       "medianRentPerSquareFoot": 3.02,
+       "newListings": 4,
+       "totalListings": 30,
+       "zipCount": 2
+      },
+      "2": {
+       "medianDaysOnMarket": 38,
+       "medianRent": 2700,
+       "medianRentPerSquareFoot": 2.46,
+       "newListings": 11,
+       "totalListings": 51,
+       "zipCount": 2
+      },
+      "3": {
+       "medianDaysOnMarket": 29,
+       "medianRent": 3400,
+       "medianRentPerSquareFoot": 2.22,
+       "newListings": 8,
+       "totalListings": 44,
+       "zipCount": 2
+      },
+      "4": {
+       "medianDaysOnMarket": 33,
+       "medianRent": 4500,
+       "medianRentPerSquareFoot": 1.76,
+       "newListings": 6,
+       "totalListings": 24,
+       "zipCount": 2
+      },
+      "5": {
+       "medianDaysOnMarket": 33,
+       "medianRent": 5800,
+       "medianRentPerSquareFoot": 1.81,
+       "newListings": 3,
+       "totalListings": 13,
+       "zipCount": 2
+      },
+      "6": {
+       "medianDaysOnMarket": 21,
+       "medianRent": 8995,
+       "medianRentPerSquareFoot": 1.97,
+       "newListings": 3,
+       "totalListings": 5,
+       "zipCount": 2
+      }
+     },
+     "dataByPropertyType": {
+      "Apartment": {
+       "medianDaysOnMarket": 112,
+       "medianRent": 2300,
+       "medianRentPerSquareFoot": 2.83,
+       "newListings": 1,
+       "totalListings": 21,
+       "zipCount": 2
+      },
+      "Condo": {
+       "medianDaysOnMarket": 37,
+       "medianRent": 2595,
+       "medianRentPerSquareFoot": 2.51,
+       "newListings": 11,
+       "totalListings": 64,
+       "zipCount": 2
+      },
+      "Single Family": {
+       "medianDaysOnMarket": 30,
+       "medianRent": 4495,
+       "medianRentPerSquareFoot": 1.81,
+       "newListings": 20,
+       "totalListings": 74,
+       "zipCount": 2
+      },
+      "Townhouse": {
+       "medianDaysOnMarket": 29,
+       "medianRent": 4995,
+       "medianRentPerSquareFoot": 2.55,
+       "newListings": 4,
+       "totalListings": 21,
+       "zipCount": 2
+      }
+     },
+     "medianDaysOnMarket": 33,
+     "medianRent": 3195,
+     "medianRentPerSquareFoot": 2.36,
+     "newListings": 36,
+     "totalListings": 180,
      "zipCount": 2
     }
    },
@@ -17182,7 +18209,7 @@
      "zipCount": 2
     },
     "2025-11": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 158,
@@ -17299,7 +18326,7 @@
      "zipCount": 2
     },
     "2025-12": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 130,
@@ -17416,7 +18443,7 @@
      "zipCount": 2
     },
     "2026-01": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 199,
@@ -17533,7 +18560,7 @@
      "zipCount": 2
     },
     "2026-02": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 193,
@@ -17650,7 +18677,7 @@
      "zipCount": 2
     },
     "2026-03": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 88,
@@ -17767,7 +18794,7 @@
      "zipCount": 2
     },
     "2026-04": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 99,
@@ -17884,7 +18911,7 @@
      "zipCount": 2
     },
     "2026-05": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 88,
@@ -18001,7 +19028,7 @@
      "zipCount": 2
     },
     "2026-06": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 106,
@@ -18118,7 +19145,7 @@
      "zipCount": 2
     },
     "2026-07": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 117,
@@ -18235,7 +19262,7 @@
      "zipCount": 2
     },
     "2026-08": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 130,
@@ -18360,7 +19387,7 @@
      "zipCount": 2
     },
     "2026-09": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 125,
@@ -18485,7 +19512,7 @@
      "zipCount": 2
     },
     "2026-10": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 136,
@@ -18599,6 +19626,123 @@
      "medianPricePerSquareFoot": 700.7,
      "newListings": 159,
      "totalListings": 1189,
+     "zipCount": 2
+    },
+    "2026-11": {
+     "computed_at": "2026-12-05T07:00:02",
+     "dataByBedrooms": {
+      "0": {
+       "medianDaysOnMarket": 85,
+       "medianPrice": 349900,
+       "medianPricePerSquareFoot": 1020.71,
+       "newListings": 7,
+       "totalListings": 54,
+       "zipCount": 2
+      },
+      "1": {
+       "medianDaysOnMarket": 107,
+       "medianPrice": 530000,
+       "medianPricePerSquareFoot": 846.15,
+       "newListings": 18,
+       "totalListings": 101,
+       "zipCount": 2
+      },
+      "2": {
+       "medianDaysOnMarket": 100,
+       "medianPrice": 759000,
+       "medianPricePerSquareFoot": 629.44,
+       "newListings": 20,
+       "totalListings": 191,
+       "zipCount": 2
+      },
+      "3": {
+       "medianDaysOnMarket": 101,
+       "medianPrice": 1215000,
+       "medianPricePerSquareFoot": 627.85,
+       "newListings": 22,
+       "totalListings": 205,
+       "zipCount": 2
+      },
+      "4": {
+       "medianDaysOnMarket": 87,
+       "medianPrice": 1899000,
+       "medianPricePerSquareFoot": 650.94,
+       "newListings": 14,
+       "totalListings": 195,
+       "zipCount": 2
+      },
+      "5": {
+       "medianDaysOnMarket": 105,
+       "medianPrice": 4300000,
+       "medianPricePerSquareFoot": 839.54,
+       "newListings": 17,
+       "totalListings": 137,
+       "zipCount": 2
+      },
+      "6": {
+       "medianDaysOnMarket": 103,
+       "medianPrice": 5400000,
+       "medianPricePerSquareFoot": 1106.65,
+       "newListings": 5,
+       "totalListings": 34,
+       "zipCount": 2
+      },
+      "7": {
+       "medianDaysOnMarket": 160,
+       "medianPrice": 3495000,
+       "medianPricePerSquareFoot": 686.1,
+       "newListings": 0,
+       "totalListings": 8,
+       "zipCount": 2
+      },
+      "8": {
+       "medianDaysOnMarket": 156,
+       "medianPrice": 3950000,
+       "medianPricePerSquareFoot": 630.89,
+       "newListings": 0,
+       "totalListings": 3,
+       "zipCount": 2
+      }
+     },
+     "dataByPropertyType": {
+      "Condo": {
+       "medianDaysOnMarket": 129,
+       "medianPrice": 1199000,
+       "medianPricePerSquareFoot": 1172.0,
+       "newListings": 46,
+       "totalListings": 416,
+       "zipCount": 2
+      },
+      "Land": {
+       "medianDaysOnMarket": 153,
+       "medianPrice": 1695000,
+       "medianPricePerSquareFoot": null,
+       "newListings": 8,
+       "totalListings": 201,
+       "zipCount": 2
+      },
+      "Single Family": {
+       "medianDaysOnMarket": 94,
+       "medianPrice": 2395000,
+       "medianPricePerSquareFoot": 686.99,
+       "newListings": 43,
+       "totalListings": 351,
+       "zipCount": 2
+      },
+      "Townhouse": {
+       "medianDaysOnMarket": 117,
+       "medianPrice": 1225000,
+       "medianPricePerSquareFoot": 621.94,
+       "newListings": 14,
+       "totalListings": 161,
+       "zipCount": 2
+      }
+     },
+     "medianDaysOnMarket": 111,
+     "medianPrice": 1399000,
+     "medianPricePerSquareFoot": 692.31,
+     "newListings": 111,
+     "totalListings": 1129,
      "zipCount": 2
     }
    },
@@ -19065,7 +20209,7 @@
      "zipCount": 3
     },
     "2025-11": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 31,
@@ -19174,7 +20318,7 @@
      "zipCount": 3
     },
     "2025-12": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 31,
@@ -19283,7 +20427,7 @@
      "zipCount": 3
     },
     "2026-01": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": null,
@@ -19392,7 +20536,7 @@
      "zipCount": 3
     },
     "2026-02": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 30,
@@ -19509,7 +20653,7 @@
      "zipCount": 3
     },
     "2026-03": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 363,
@@ -19626,7 +20770,7 @@
      "zipCount": 3
     },
     "2026-04": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": null,
@@ -19743,7 +20887,7 @@
      "zipCount": 3
     },
     "2026-05": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": null,
@@ -19868,7 +21012,7 @@
      "zipCount": 3
     },
     "2026-06": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": null,
@@ -19977,7 +21121,7 @@
      "zipCount": 3
     },
     "2026-07": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": null,
@@ -20094,7 +21238,7 @@
      "zipCount": 3
     },
     "2026-08": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": null,
@@ -20219,7 +21363,7 @@
      "zipCount": 3
     },
     "2026-09": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 22,
@@ -20344,7 +21488,7 @@
      "zipCount": 3
     },
     "2026-10": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 75,
@@ -20466,6 +21610,131 @@
      "medianRentPerSquareFoot": 1.25,
      "newListings": 143,
      "totalListings": 358,
+     "zipCount": 3
+    },
+    "2026-11": {
+     "computed_at": "2026-12-05T07:00:02",
+     "dataByBedrooms": {
+      "0": {
+       "medianDaysOnMarket": 30,
+       "medianRent": 1007,
+       "medianRentPerSquareFoot": 2.24,
+       "newListings": 10,
+       "totalListings": 15,
+       "zipCount": 3
+      },
+      "1": {
+       "medianDaysOnMarket": 18,
+       "medianRent": 625,
+       "medianRentPerSquareFoot": 1.4,
+       "newListings": 24,
+       "totalListings": 81,
+       "zipCount": 3
+      },
+      "2": {
+       "medianDaysOnMarket": 20,
+       "medianRent": 1300,
+       "medianRentPerSquareFoot": 1.43,
+       "newListings": 35,
+       "totalListings": 105,
+       "zipCount": 3
+      },
+      "3": {
+       "medianDaysOnMarket": 31,
+       "medianRent": 1750,
+       "medianRentPerSquareFoot": 1.31,
+       "newListings": 23,
+       "totalListings": 72,
+       "zipCount": 3
+      },
+      "4": {
+       "medianDaysOnMarket": 22,
+       "medianRent": 2195,
+       "medianRentPerSquareFoot": 1.05,
+       "newListings": 17,
+       "totalListings": 47,
+       "zipCount": 3
+      },
+      "5": {
+       "medianDaysOnMarket": 7,
+       "medianRent": 2495,
+       "medianRentPerSquareFoot": 0.94,
+       "newListings": 12,
+       "totalListings": 21,
+       "zipCount": 3
+      },
+      "6": {
+       "medianDaysOnMarket": 37,
+       "medianRent": 3500,
+       "medianRentPerSquareFoot": 0.85,
+       "newListings": 0,
+       "totalListings": 5,
+       "zipCount": 3
+      },
+      "7": {
+       "medianDaysOnMarket": 11,
+       "medianRent": 4495,
+       "medianRentPerSquareFoot": 0.81,
+       "newListings": 1,
+       "totalListings": 1,
+       "zipCount": 1
+      },
+      "8": {
+       "medianDaysOnMarket": 109,
+       "medianRent": 4995,
+       "medianRentPerSquareFoot": 1.05,
+       "newListings": 0,
+       "totalListings": 1,
+       "zipCount": 1
+      }
+     },
+     "dataByPropertyType": {
+      "Apartment": {
+       "medianDaysOnMarket": 41,
+       "medianRent": 1195,
+       "medianRentPerSquareFoot": 1.47,
+       "newListings": 40,
+       "totalListings": 139,
+       "zipCount": 3
+      },
+      "Condo": {
+       "medianDaysOnMarket": 31,
+       "medianRent": 1300,
+       "medianRentPerSquareFoot": 1.28,
+       "newListings": 26,
+       "totalListings": 63,
+       "zipCount": 3
+      },
+      "Multi-Family": {
+       "medianDaysOnMarket": 17,
+       "medianRent": 1250,
+       "medianRentPerSquareFoot": 1.46,
+       "newListings": 0,
+       "totalListings": 2,
+       "zipCount": 1
+      },
+      "Single Family": {
+       "medianDaysOnMarket": 24,
+       "medianRent": 1895,
+       "medianRentPerSquareFoot": 1.05,
+       "newListings": 40,
+       "totalListings": 107,
+       "zipCount": 3
+      },
+      "Townhouse": {
+       "medianDaysOnMarket": 15,
+       "medianRent": 1995,
+       "medianRentPerSquareFoot": 1.26,
+       "newListings": 16,
+       "totalListings": 37,
+       "zipCount": 3
+      }
+     },
+     "medianDaysOnMarket": 21,
+     "medianRent": 1349,
+     "medianRentPerSquareFoot": 1.3,
+     "newListings": 122,
+     "totalListings": 348,
      "zipCount": 3
     }
    },
@@ -20996,7 +22265,7 @@
      "zipCount": 3
     },
     "2025-11": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 38,
@@ -21121,7 +22390,7 @@
      "zipCount": 3
     },
     "2025-12": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 49,
@@ -21246,7 +22515,7 @@
      "zipCount": 3
     },
     "2026-01": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 85,
@@ -21371,7 +22640,7 @@
      "zipCount": 3
     },
     "2026-02": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 18,
@@ -21496,7 +22765,7 @@
      "zipCount": 3
     },
     "2026-03": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 21,
@@ -21621,7 +22890,7 @@
      "zipCount": 3
     },
     "2026-04": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 51,
@@ -21746,7 +23015,7 @@
      "zipCount": 3
     },
     "2026-05": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 39,
@@ -21871,7 +23140,7 @@
      "zipCount": 3
     },
     "2026-06": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 37,
@@ -21996,7 +23265,7 @@
      "zipCount": 3
     },
     "2026-07": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 72,
@@ -22121,7 +23390,7 @@
      "zipCount": 3
     },
     "2026-08": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 72,
@@ -22246,7 +23515,7 @@
      "zipCount": 3
     },
     "2026-09": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 9,
@@ -22371,7 +23640,7 @@
      "zipCount": 3
     },
     "2026-10": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 51,
@@ -22493,6 +23762,131 @@
      "medianPricePerSquareFoot": 266.36,
      "newListings": 82,
      "totalListings": 445,
+     "zipCount": 3
+    },
+    "2026-11": {
+     "computed_at": "2026-12-05T07:00:02",
+     "dataByBedrooms": {
+      "1": {
+       "medianDaysOnMarket": 104,
+       "medianPrice": 197950,
+       "medianPricePerSquareFoot": 348.81,
+       "newListings": 0,
+       "totalListings": 2,
+       "zipCount": 2
+      },
+      "2": {
+       "medianDaysOnMarket": 72,
+       "medianPrice": 309000,
+       "medianPricePerSquareFoot": 285.05,
+       "newListings": 8,
+       "totalListings": 60,
+       "zipCount": 3
+      },
+      "3": {
+       "medianDaysOnMarket": 73,
+       "medianPrice": 389999,
+       "medianPricePerSquareFoot": 275.26,
+       "newListings": 24,
+       "totalListings": 124,
+       "zipCount": 3
+      },
+      "4": {
+       "medianDaysOnMarket": 72,
+       "medianPrice": 550000,
+       "medianPricePerSquareFoot": 268.55,
+       "newListings": 18,
+       "totalListings": 98,
+       "zipCount": 3
+      },
+      "5": {
+       "medianDaysOnMarket": 77,
+       "medianPrice": 585000,
+       "medianPricePerSquareFoot": 242.37,
+       "newListings": 9,
+       "totalListings": 55,
+       "zipCount": 3
+      },
+      "6": {
+       "medianDaysOnMarket": 109,
+       "medianPrice": 1150000,
+       "medianPricePerSquareFoot": 242.82,
+       "newListings": 6,
+       "totalListings": 39,
+       "zipCount": 3
+      },
+      "7": {
+       "medianDaysOnMarket": 156,
+       "medianPrice": 734900,
+       "medianPricePerSquareFoot": 215.01,
+       "newListings": 1,
+       "totalListings": 7,
+       "zipCount": 2
+      },
+      "8": {
+       "medianDaysOnMarket": 49,
+       "medianPrice": 819000,
+       "medianPricePerSquareFoot": 276.26,
+       "newListings": 1,
+       "totalListings": 9,
+       "zipCount": 3
+      }
+     },
+     "dataByPropertyType": {
+      "Condo": {
+       "medianDaysOnMarket": 81,
+       "medianPrice": 315000,
+       "medianPricePerSquareFoot": 267.46,
+       "newListings": 11,
+       "totalListings": 85,
+       "zipCount": 3
+      },
+      "Land": {
+       "medianDaysOnMarket": 72,
+       "medianPrice": 549900,
+       "medianPricePerSquareFoot": null,
+       "newListings": 1,
+       "totalListings": 22,
+       "zipCount": 3
+      },
+      "Manufactured": {
+       "medianDaysOnMarket": 99,
+       "medianPrice": 90000,
+       "medianPricePerSquareFoot": 84.61,
+       "newListings": 2,
+       "totalListings": 15,
+       "zipCount": 3
+      },
+      "Multi-Family": {
+       "medianDaysOnMarket": 95,
+       "medianPrice": 629000,
+       "medianPricePerSquareFoot": 278.32,
+       "newListings": 4,
+       "totalListings": 30,
+       "zipCount": 3
+      },
+      "Single Family": {
+       "medianDaysOnMarket": 47,
+       "medianPrice": 559400,
+       "medianPricePerSquareFoot": 261.62,
+       "newListings": 40,
+       "totalListings": 205,
+       "zipCount": 3
+      },
+      "Townhouse": {
+       "medianDaysOnMarket": 77,
+       "medianPrice": 399990,
+       "medianPricePerSquareFoot": 230.04,
+       "newListings": 10,
+       "totalListings": 59,
+       "zipCount": 3
+      }
+     },
+     "medianDaysOnMarket": 77,
+     "medianPrice": 485000,
+     "medianPricePerSquareFoot": 265.86,
+     "newListings": 68,
+     "totalListings": 416,
      "zipCount": 3
     }
    },
@@ -22968,7 +24362,7 @@
      "zipCount": 9
     },
     "2025-11": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 47,
@@ -23077,7 +24471,7 @@
      "zipCount": 9
     },
     "2025-12": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 71,
@@ -23194,7 +24588,7 @@
      "zipCount": 9
     },
     "2026-01": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 109,
@@ -23311,7 +24705,7 @@
      "zipCount": 9
     },
     "2026-02": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 137,
@@ -23428,7 +24822,7 @@
      "zipCount": 9
     },
     "2026-03": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 184,
@@ -23545,7 +24939,7 @@
      "zipCount": 9
     },
     "2026-04": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 126,
@@ -23654,7 +25048,7 @@
      "zipCount": 9
     },
     "2026-05": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 53,
@@ -23763,7 +25157,7 @@
      "zipCount": 9
     },
     "2026-06": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 29,
@@ -23872,7 +25266,7 @@
      "zipCount": 9
     },
     "2026-07": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 30,
@@ -23981,7 +25375,7 @@
      "zipCount": 9
     },
     "2026-08": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 33,
@@ -24098,7 +25492,7 @@
      "zipCount": 9
     },
     "2026-09": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 58,
@@ -24215,7 +25609,7 @@
      "zipCount": 9
     },
     "2026-10": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 65,
@@ -24329,6 +25723,123 @@
      "medianRentPerSquareFoot": 1.71,
      "newListings": 536,
      "totalListings": 1503,
+     "zipCount": 9
+    },
+    "2026-11": {
+     "computed_at": "2026-12-05T07:00:02",
+     "dataByBedrooms": {
+      "0": {
+       "medianDaysOnMarket": 40,
+       "medianRent": 899,
+       "medianRentPerSquareFoot": 2.32,
+       "newListings": 47,
+       "totalListings": 171,
+       "zipCount": 9
+      },
+      "1": {
+       "medianDaysOnMarket": 20,
+       "medianRent": 1174,
+       "medianRentPerSquareFoot": 1.87,
+       "newListings": 174,
+       "totalListings": 508,
+       "zipCount": 9
+      },
+      "2": {
+       "medianDaysOnMarket": 20,
+       "medianRent": 1595,
+       "medianRentPerSquareFoot": 1.59,
+       "newListings": 162,
+       "totalListings": 442,
+       "zipCount": 9
+      },
+      "3": {
+       "medianDaysOnMarket": 18,
+       "medianRent": 2199,
+       "medianRentPerSquareFoot": 1.48,
+       "newListings": 58,
+       "totalListings": 164,
+       "zipCount": 9
+      },
+      "4": {
+       "medianDaysOnMarket": 12,
+       "medianRent": 2495,
+       "medianRentPerSquareFoot": 1.41,
+       "newListings": 39,
+       "totalListings": 93,
+       "zipCount": 9
+      },
+      "5": {
+       "medianDaysOnMarket": 20,
+       "medianRent": 2695,
+       "medianRentPerSquareFoot": 1.07,
+       "newListings": 8,
+       "totalListings": 23,
+       "zipCount": 6
+      },
+      "6": {
+       "medianDaysOnMarket": 14,
+       "medianRent": 3150,
+       "medianRentPerSquareFoot": 1.37,
+       "newListings": 4,
+       "totalListings": 10,
+       "zipCount": 5
+      },
+      "7": {
+       "medianDaysOnMarket": null,
+       "medianRent": 3000,
+       "medianRentPerSquareFoot": 1.2,
+       "newListings": 1,
+       "totalListings": 1,
+       "zipCount": 1
+      }
+     },
+     "dataByPropertyType": {
+      "Apartment": {
+       "medianDaysOnMarket": 25,
+       "medianRent": 1200,
+       "medianRentPerSquareFoot": 1.81,
+       "newListings": 260,
+       "totalListings": 765,
+       "zipCount": 9
+      },
+      "Condo": {
+       "medianDaysOnMarket": 28,
+       "medianRent": 1348,
+       "medianRentPerSquareFoot": 1.71,
+       "newListings": 95,
+       "totalListings": 279,
+       "zipCount": 9
+      },
+      "Multi-Family": {
+       "medianDaysOnMarket": 57,
+       "medianRent": 1300,
+       "medianRentPerSquareFoot": 1.33,
+       "newListings": 1,
+       "totalListings": 15,
+       "zipCount": 7
+      },
+      "Single Family": {
+       "medianDaysOnMarket": 17,
+       "medianRent": 2295,
+       "medianRentPerSquareFoot": 1.6,
+       "newListings": 107,
+       "totalListings": 263,
+       "zipCount": 9
+      },
+      "Townhouse": {
+       "medianDaysOnMarket": 28,
+       "medianRent": 2300,
+       "medianRentPerSquareFoot": 1.49,
+       "newListings": 30,
+       "totalListings": 90,
+       "zipCount": 9
+      }
+     },
+     "medianDaysOnMarket": 20,
+     "medianRent": 1305,
+     "medianRentPerSquareFoot": 1.75,
+     "newListings": 493,
+     "totalListings": 1412,
      "zipCount": 9
     }
    },
@@ -24867,7 +26378,7 @@
      "zipCount": 9
     },
     "2025-11": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 121,
@@ -24992,7 +26503,7 @@
      "zipCount": 9
     },
     "2025-12": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 111,
@@ -25117,7 +26628,7 @@
      "zipCount": 9
     },
     "2026-01": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 46,
@@ -25242,7 +26753,7 @@
      "zipCount": 9
     },
     "2026-02": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 46,
@@ -25367,7 +26878,7 @@
      "zipCount": 9
     },
     "2026-03": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 63,
@@ -25492,7 +27003,7 @@
      "zipCount": 9
     },
     "2026-04": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 30,
@@ -25617,7 +27128,7 @@
      "zipCount": 9
     },
     "2026-05": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 49,
@@ -25742,7 +27253,7 @@
      "zipCount": 9
     },
     "2026-06": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 52,
@@ -25867,7 +27378,7 @@
      "zipCount": 9
     },
     "2026-07": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 82,
@@ -25992,7 +27503,7 @@
      "zipCount": 9
     },
     "2026-08": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 92,
@@ -26117,7 +27628,7 @@
      "zipCount": 9
     },
     "2026-09": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 85,
@@ -26242,7 +27753,7 @@
      "zipCount": 9
     },
     "2026-10": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 87,
@@ -26364,6 +27875,131 @@
      "medianPricePerSquareFoot": 372.72,
      "newListings": 219,
      "totalListings": 1115,
+     "zipCount": 9
+    },
+    "2026-11": {
+     "computed_at": "2026-12-05T07:00:02",
+     "dataByBedrooms": {
+      "1": {
+       "medianDaysOnMarket": 96,
+       "medianPrice": 299900,
+       "medianPricePerSquareFoot": 408.19,
+       "newListings": 15,
+       "totalListings": 86,
+       "zipCount": 9
+      },
+      "2": {
+       "medianDaysOnMarket": 76,
+       "medianPrice": 399000,
+       "medianPricePerSquareFoot": 376.67,
+       "newListings": 46,
+       "totalListings": 270,
+       "zipCount": 9
+      },
+      "3": {
+       "medianDaysOnMarket": 65,
+       "medianPrice": 614900,
+       "medianPricePerSquareFoot": 347.16,
+       "newListings": 37,
+       "totalListings": 270,
+       "zipCount": 9
+      },
+      "4": {
+       "medianDaysOnMarket": 60,
+       "medianPrice": 659000,
+       "medianPricePerSquareFoot": 340.5,
+       "newListings": 28,
+       "totalListings": 226,
+       "zipCount": 9
+      },
+      "5": {
+       "medianDaysOnMarket": 85,
+       "medianPrice": 995000,
+       "medianPricePerSquareFoot": 364.48,
+       "newListings": 8,
+       "totalListings": 75,
+       "zipCount": 8
+      },
+      "6": {
+       "medianDaysOnMarket": 68,
+       "medianPrice": 869000,
+       "medianPricePerSquareFoot": 320.58,
+       "newListings": 5,
+       "totalListings": 47,
+       "zipCount": 9
+      },
+      "7": {
+       "medianDaysOnMarket": 62,
+       "medianPrice": 1200000,
+       "medianPricePerSquareFoot": 296.0,
+       "newListings": 4,
+       "totalListings": 13,
+       "zipCount": 6
+      },
+      "8": {
+       "medianDaysOnMarket": 74,
+       "medianPrice": 1200000,
+       "medianPricePerSquareFoot": 278.44,
+       "newListings": 1,
+       "totalListings": 14,
+       "zipCount": 8
+      }
+     },
+     "dataByPropertyType": {
+      "Condo": {
+       "medianDaysOnMarket": 87,
+       "medianPrice": 385000,
+       "medianPricePerSquareFoot": 374.82,
+       "newListings": 37,
+       "totalListings": 289,
+       "zipCount": 8
+      },
+      "Land": {
+       "medianDaysOnMarket": 100,
+       "medianPrice": 505000,
+       "medianPricePerSquareFoot": null,
+       "newListings": 3,
+       "totalListings": 31,
+       "zipCount": 8
+      },
+      "Manufactured": {
+       "medianDaysOnMarket": 104,
+       "medianPrice": 54999,
+       "medianPricePerSquareFoot": 56.05,
+       "newListings": 2,
+       "totalListings": 16,
+       "zipCount": 3
+      },
+      "Multi-Family": {
+       "medianDaysOnMarket": 74,
+       "medianPrice": 835000,
+       "medianPricePerSquareFoot": 304.88,
+       "newListings": 17,
+       "totalListings": 94,
+       "zipCount": 9
+      },
+      "Single Family": {
+       "medianDaysOnMarket": 54,
+       "medianPrice": 649000,
+       "medianPricePerSquareFoot": 338.78,
+       "newListings": 78,
+       "totalListings": 520,
+       "zipCount": 9
+      },
+      "Townhouse": {
+       "medianDaysOnMarket": 67,
+       "medianPrice": 544900,
+       "medianPricePerSquareFoot": 296.32,
+       "newListings": 10,
+       "totalListings": 82,
+       "zipCount": 7
+      }
+     },
+     "medianDaysOnMarket": 81,
+     "medianPrice": 599900,
+     "medianPricePerSquareFoot": 369.03,
+     "newListings": 147,
+     "totalListings": 1032,
      "zipCount": 9
     }
    },
@@ -26904,7 +28540,7 @@
      "zipCount": 4
     },
     "2025-11": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 64,
@@ -27013,7 +28649,7 @@
      "zipCount": 4
     },
     "2025-12": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": null,
@@ -27122,7 +28758,7 @@
      "zipCount": 4
     },
     "2026-01": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 25,
@@ -27239,7 +28875,7 @@
      "zipCount": 4
     },
     "2026-02": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 53,
@@ -27356,7 +28992,7 @@
      "zipCount": 4
     },
     "2026-03": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 84,
@@ -27481,7 +29117,7 @@
      "zipCount": 4
     },
     "2026-04": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 114,
@@ -27606,7 +29242,7 @@
      "zipCount": 4
     },
     "2026-05": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 145,
@@ -27731,7 +29367,7 @@
      "zipCount": 4
     },
     "2026-06": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 6,
@@ -27840,7 +29476,7 @@
      "zipCount": 4
     },
     "2026-07": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 36,
@@ -27957,7 +29593,7 @@
      "zipCount": 4
     },
     "2026-08": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 68,
@@ -28074,7 +29710,7 @@
      "zipCount": 4
     },
     "2026-09": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 7,
@@ -28191,7 +29827,7 @@
      "zipCount": 4
     },
     "2026-10": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 4,
@@ -28305,6 +29941,123 @@
      "medianRentPerSquareFoot": 1.26,
      "newListings": 88,
      "totalListings": 233,
+     "zipCount": 4
+    },
+    "2026-11": {
+     "computed_at": "2026-12-05T07:00:02",
+     "dataByBedrooms": {
+      "0": {
+       "medianDaysOnMarket": 4,
+       "medianRent": 1199,
+       "medianRentPerSquareFoot": 3.18,
+       "newListings": 1,
+       "totalListings": 4,
+       "zipCount": 1
+      },
+      "1": {
+       "medianDaysOnMarket": 55,
+       "medianRent": 1295,
+       "medianRentPerSquareFoot": 1.58,
+       "newListings": 4,
+       "totalListings": 32,
+       "zipCount": 4
+      },
+      "2": {
+       "medianDaysOnMarket": 29,
+       "medianRent": 1500,
+       "medianRentPerSquareFoot": 1.44,
+       "newListings": 10,
+       "totalListings": 42,
+       "zipCount": 4
+      },
+      "3": {
+       "medianDaysOnMarket": 20,
+       "medianRent": 2295,
+       "medianRentPerSquareFoot": 1.5,
+       "newListings": 12,
+       "totalListings": 37,
+       "zipCount": 4
+      },
+      "4": {
+       "medianDaysOnMarket": 12,
+       "medianRent": 2495,
+       "medianRentPerSquareFoot": 1.22,
+       "newListings": 19,
+       "totalListings": 47,
+       "zipCount": 4
+      },
+      "5": {
+       "medianDaysOnMarket": 10,
+       "medianRent": 2800,
+       "medianRentPerSquareFoot": 1.08,
+       "newListings": 13,
+       "totalListings": 30,
+       "zipCount": 4
+      },
+      "6": {
+       "medianDaysOnMarket": 14,
+       "medianRent": 3456,
+       "medianRentPerSquareFoot": 0.82,
+       "newListings": 4,
+       "totalListings": 12,
+       "zipCount": 4
+      },
+      "7": {
+       "medianDaysOnMarket": 14,
+       "medianRent": 3600,
+       "medianRentPerSquareFoot": 0.77,
+       "newListings": 1,
+       "totalListings": 2,
+       "zipCount": 1
+      }
+     },
+     "dataByPropertyType": {
+      "Apartment": {
+       "medianDaysOnMarket": 23,
+       "medianRent": 1295,
+       "medianRentPerSquareFoot": 1.59,
+       "newListings": 6,
+       "totalListings": 43,
+       "zipCount": 4
+      },
+      "Condo": {
+       "medianDaysOnMarket": 20,
+       "medianRent": 1700,
+       "medianRentPerSquareFoot": 1.48,
+       "newListings": 8,
+       "totalListings": 27,
+       "zipCount": 4
+      },
+      "Multi-Family": {
+       "medianDaysOnMarket": 62,
+       "medianRent": 1200,
+       "medianRentPerSquareFoot": 1.18,
+       "newListings": 0,
+       "totalListings": 3,
+       "zipCount": 2
+      },
+      "Single Family": {
+       "medianDaysOnMarket": 12,
+       "medianRent": 2480,
+       "medianRentPerSquareFoot": 1.2,
+       "newListings": 44,
+       "totalListings": 118,
+       "zipCount": 4
+      },
+      "Townhouse": {
+       "medianDaysOnMarket": 17,
+       "medianRent": 2450,
+       "medianRentPerSquareFoot": 1.25,
+       "newListings": 6,
+       "totalListings": 15,
+       "zipCount": 3
+      }
+     },
+     "medianDaysOnMarket": 17,
+     "medianRent": 2295,
+     "medianRentPerSquareFoot": 1.32,
+     "newListings": 64,
+     "totalListings": 206,
      "zipCount": 4
     }
    },
@@ -28835,7 +30588,7 @@
      "zipCount": 4
     },
     "2025-11": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 163,
@@ -28960,7 +30713,7 @@
      "zipCount": 4
     },
     "2025-12": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 194,
@@ -29085,7 +30838,7 @@
      "zipCount": 4
     },
     "2026-01": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 209,
@@ -29210,7 +30963,7 @@
      "zipCount": 4
     },
     "2026-02": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 209,
@@ -29327,7 +31080,7 @@
      "zipCount": 4
     },
     "2026-03": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "2": {
        "medianDaysOnMarket": 77,
@@ -29444,7 +31197,7 @@
      "zipCount": 4
     },
     "2026-04": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 24,
@@ -29569,7 +31322,7 @@
      "zipCount": 4
     },
     "2026-05": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 6,
@@ -29694,7 +31447,7 @@
      "zipCount": 4
     },
     "2026-06": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 36,
@@ -29819,7 +31572,7 @@
      "zipCount": 4
     },
     "2026-07": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 42,
@@ -29944,7 +31697,7 @@
      "zipCount": 4
     },
     "2026-08": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 46,
@@ -30069,7 +31822,7 @@
      "zipCount": 4
     },
     "2026-09": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 49,
@@ -30194,7 +31947,7 @@
      "zipCount": 4
     },
     "2026-10": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "1": {
        "medianDaysOnMarket": 59,
@@ -30316,6 +32069,131 @@
      "medianPricePerSquareFoot": 281.97,
      "newListings": 95,
      "totalListings": 473,
+     "zipCount": 4
+    },
+    "2026-11": {
+     "computed_at": "2026-12-05T07:00:02",
+     "dataByBedrooms": {
+      "1": {
+       "medianDaysOnMarket": 50,
+       "medianPrice": 1533290,
+       "medianPricePerSquareFoot": 540.4,
+       "newListings": 0,
+       "totalListings": 2,
+       "zipCount": 2
+      },
+      "2": {
+       "medianDaysOnMarket": 61,
+       "medianPrice": 324900,
+       "medianPricePerSquareFoot": 271.75,
+       "newListings": 6,
+       "totalListings": 28,
+       "zipCount": 3
+      },
+      "3": {
+       "medianDaysOnMarket": 47,
+       "medianPrice": 429900,
+       "medianPricePerSquareFoot": 253.59,
+       "newListings": 27,
+       "totalListings": 106,
+       "zipCount": 4
+      },
+      "4": {
+       "medianDaysOnMarket": 52,
+       "medianPrice": 580000,
+       "medianPricePerSquareFoot": 274.28,
+       "newListings": 25,
+       "totalListings": 119,
+       "zipCount": 4
+      },
+      "5": {
+       "medianDaysOnMarket": 97,
+       "medianPrice": 829900,
+       "medianPricePerSquareFoot": 264.09,
+       "newListings": 9,
+       "totalListings": 88,
+       "zipCount": 4
+      },
+      "6": {
+       "medianDaysOnMarket": 74,
+       "medianPrice": 1189900,
+       "medianPricePerSquareFoot": 279.85,
+       "newListings": 9,
+       "totalListings": 56,
+       "zipCount": 4
+      },
+      "7": {
+       "medianDaysOnMarket": 122,
+       "medianPrice": 2299900,
+       "medianPricePerSquareFoot": 308.45,
+       "newListings": 2,
+       "totalListings": 23,
+       "zipCount": 3
+      },
+      "8": {
+       "medianDaysOnMarket": 139,
+       "medianPrice": 1050000,
+       "medianPricePerSquareFoot": 178.75,
+       "newListings": 0,
+       "totalListings": 5,
+       "zipCount": 2
+      }
+     },
+     "dataByPropertyType": {
+      "Condo": {
+       "medianDaysOnMarket": 61,
+       "medianPrice": 324900,
+       "medianPricePerSquareFoot": 287.15,
+       "newListings": 6,
+       "totalListings": 31,
+       "zipCount": 3
+      },
+      "Land": {
+       "medianDaysOnMarket": 108,
+       "medianPrice": 980000,
+       "medianPricePerSquareFoot": null,
+       "newListings": 1,
+       "totalListings": 26,
+       "zipCount": 4
+      },
+      "Manufactured": {
+       "medianDaysOnMarket": 62,
+       "medianPrice": 89999,
+       "medianPricePerSquareFoot": 77.42,
+       "newListings": 6,
+       "totalListings": 22,
+       "zipCount": 2
+      },
+      "Multi-Family": {
+       "medianDaysOnMarket": 51,
+       "medianPrice": 639000,
+       "medianPricePerSquareFoot": 286.07,
+       "newListings": 1,
+       "totalListings": 4,
+       "zipCount": 2
+      },
+      "Single Family": {
+       "medianDaysOnMarket": 57,
+       "medianPrice": 814999,
+       "medianPricePerSquareFoot": 280.02,
+       "newListings": 61,
+       "totalListings": 333,
+       "zipCount": 4
+      },
+      "Townhouse": {
+       "medianDaysOnMarket": 61,
+       "medianPrice": 529900,
+       "medianPricePerSquareFoot": 255.06,
+       "newListings": 4,
+       "totalListings": 37,
+       "zipCount": 3
+      }
+     },
+     "medianDaysOnMarket": 66,
+     "medianPrice": 799000,
+     "medianPricePerSquareFoot": 281.56,
+     "newListings": 79,
+     "totalListings": 453,
      "zipCount": 4
     }
    },
@@ -30872,7 +32750,7 @@
      "zipCount": 28
     },
     "2025-11": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 47,
@@ -30989,7 +32867,7 @@
      "zipCount": 28
     },
     "2025-12": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 71,
@@ -31106,7 +32984,7 @@
      "zipCount": 28
     },
     "2026-01": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 88,
@@ -31231,7 +33109,7 @@
      "zipCount": 28
     },
     "2026-02": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 137,
@@ -31356,7 +33234,7 @@
      "zipCount": 28
     },
     "2026-03": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 184,
@@ -31481,7 +33359,7 @@
      "zipCount": 28
     },
     "2026-04": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 126,
@@ -31606,7 +33484,7 @@
      "zipCount": 28
     },
     "2026-05": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 53,
@@ -31731,7 +33609,7 @@
      "zipCount": 28
     },
     "2026-06": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 29,
@@ -31848,7 +33726,7 @@
      "zipCount": 28
     },
     "2026-07": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 30,
@@ -31973,7 +33851,7 @@
      "zipCount": 28
     },
     "2026-08": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 33,
@@ -32098,7 +33976,7 @@
      "zipCount": 28
     },
     "2026-09": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 50,
@@ -32223,7 +34101,7 @@
      "zipCount": 28
     },
     "2026-10": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 65,
@@ -32345,6 +34223,131 @@
      "medianRentPerSquareFoot": 1.49,
      "newListings": 1232,
      "totalListings": 3342,
+     "zipCount": 28
+    },
+    "2026-11": {
+     "computed_at": "2026-12-05T07:00:02",
+     "dataByBedrooms": {
+      "0": {
+       "medianDaysOnMarket": 40,
+       "medianRent": 905,
+       "medianRentPerSquareFoot": 2.32,
+       "newListings": 70,
+       "totalListings": 238,
+       "zipCount": 22
+      },
+      "1": {
+       "medianDaysOnMarket": 20,
+       "medianRent": 1150,
+       "medianRentPerSquareFoot": 1.82,
+       "newListings": 249,
+       "totalListings": 844,
+       "zipCount": 28
+      },
+      "2": {
+       "medianDaysOnMarket": 22,
+       "medianRent": 1450,
+       "medianRentPerSquareFoot": 1.47,
+       "newListings": 305,
+       "totalListings": 930,
+       "zipCount": 28
+      },
+      "3": {
+       "medianDaysOnMarket": 22,
+       "medianRent": 1900,
+       "medianRentPerSquareFoot": 1.34,
+       "newListings": 190,
+       "totalListings": 584,
+       "zipCount": 28
+      },
+      "4": {
+       "medianDaysOnMarket": 16,
+       "medianRent": 2400,
+       "medianRentPerSquareFoot": 1.22,
+       "newListings": 126,
+       "totalListings": 339,
+       "zipCount": 28
+      },
+      "5": {
+       "medianDaysOnMarket": 11,
+       "medianRent": 2700,
+       "medianRentPerSquareFoot": 1.07,
+       "newListings": 60,
+       "totalListings": 141,
+       "zipCount": 24
+      },
+      "6": {
+       "medianDaysOnMarket": 15,
+       "medianRent": 3350,
+       "medianRentPerSquareFoot": 0.98,
+       "newListings": 15,
+       "totalListings": 47,
+       "zipCount": 20
+      },
+      "7": {
+       "medianDaysOnMarket": 14,
+       "medianRent": 3600,
+       "medianRentPerSquareFoot": 0.77,
+       "newListings": 3,
+       "totalListings": 5,
+       "zipCount": 4
+      },
+      "8": {
+       "medianDaysOnMarket": 109,
+       "medianRent": 4995,
+       "medianRentPerSquareFoot": 1.05,
+       "newListings": 0,
+       "totalListings": 1,
+       "zipCount": 1
+      }
+     },
+     "dataByPropertyType": {
+      "Apartment": {
+       "medianDaysOnMarket": 25,
+       "medianRent": 1200,
+       "medianRentPerSquareFoot": 1.71,
+       "newListings": 399,
+       "totalListings": 1333,
+       "zipCount": 28
+      },
+      "Condo": {
+       "medianDaysOnMarket": 28,
+       "medianRent": 1400,
+       "medianRentPerSquareFoot": 1.64,
+       "newListings": 196,
+       "totalListings": 572,
+       "zipCount": 28
+      },
+      "Multi-Family": {
+       "medianDaysOnMarket": 60,
+       "medianRent": 1395,
+       "medianRentPerSquareFoot": 1.33,
+       "newListings": 3,
+       "totalListings": 37,
+       "zipCount": 18
+      },
+      "Single Family": {
+       "medianDaysOnMarket": 19,
+       "medianRent": 2295,
+       "medianRentPerSquareFoot": 1.26,
+       "newListings": 331,
+       "totalListings": 901,
+       "zipCount": 28
+      },
+      "Townhouse": {
+       "medianDaysOnMarket": 22,
+       "medianRent": 2000,
+       "medianRentPerSquareFoot": 1.29,
+       "newListings": 89,
+       "totalListings": 286,
+       "zipCount": 27
+      }
+     },
+     "medianDaysOnMarket": 22,
+     "medianRent": 1350,
+     "medianRentPerSquareFoot": 1.5,
+     "newListings": 1018,
+     "totalListings": 3129,
      "zipCount": 28
     }
    },
@@ -32915,7 +34918,7 @@
      "zipCount": 28
     },
     "2025-11": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 158,
@@ -33048,7 +35051,7 @@
      "zipCount": 28
     },
     "2025-12": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 130,
@@ -33181,7 +35184,7 @@
      "zipCount": 28
     },
     "2026-01": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 199,
@@ -33314,7 +35317,7 @@
      "zipCount": 28
     },
     "2026-02": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 193,
@@ -33447,7 +35450,7 @@
      "zipCount": 28
     },
     "2026-03": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 88,
@@ -33580,7 +35583,7 @@
      "zipCount": 28
     },
     "2026-04": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 99,
@@ -33713,7 +35716,7 @@
      "zipCount": 28
     },
     "2026-05": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 88,
@@ -33846,7 +35849,7 @@
      "zipCount": 28
     },
     "2026-06": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 106,
@@ -33979,7 +35982,7 @@
      "zipCount": 28
     },
     "2026-07": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 117,
@@ -34112,7 +36115,7 @@
      "zipCount": 28
     },
     "2026-08": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 130,
@@ -34245,7 +36248,7 @@
      "zipCount": 28
     },
     "2026-09": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 125,
@@ -34378,7 +36381,7 @@
      "zipCount": 28
     },
     "2026-10": {
-     "computed_at": "2026-11-05T07:00:00",
+     "computed_at": "2026-12-05T07:00:02",
      "dataByBedrooms": {
       "0": {
        "medianDaysOnMarket": 136,
@@ -34508,6 +36511,139 @@
      "medianPricePerSquareFoot": 281.97,
      "newListings": 1008,
      "totalListings": 5285,
+     "zipCount": 28
+    },
+    "2026-11": {
+     "computed_at": "2026-12-05T07:00:02",
+     "dataByBedrooms": {
+      "0": {
+       "medianDaysOnMarket": 85,
+       "medianPrice": 349900,
+       "medianPricePerSquareFoot": 1020.71,
+       "newListings": 7,
+       "totalListings": 54,
+       "zipCount": 2
+      },
+      "1": {
+       "medianDaysOnMarket": 96,
+       "medianPrice": 395000,
+       "medianPricePerSquareFoot": 569.95,
+       "newListings": 33,
+       "totalListings": 207,
+       "zipCount": 20
+      },
+      "2": {
+       "medianDaysOnMarket": 82,
+       "medianPrice": 365000,
+       "medianPricePerSquareFoot": 326.61,
+       "newListings": 121,
+       "totalListings": 779,
+       "zipCount": 27
+      },
+      "3": {
+       "medianDaysOnMarket": 55,
+       "medianPrice": 400000,
+       "medianPricePerSquareFoot": 257.25,
+       "newListings": 261,
+       "totalListings": 1355,
+       "zipCount": 28
+      },
+      "4": {
+       "medianDaysOnMarket": 60,
+       "medianPrice": 587990,
+       "medianPricePerSquareFoot": 270.75,
+       "newListings": 180,
+       "totalListings": 1128,
+       "zipCount": 28
+      },
+      "5": {
+       "medianDaysOnMarket": 84,
+       "medianPrice": 714900,
+       "medianPricePerSquareFoot": 244.13,
+       "newListings": 103,
+       "totalListings": 665,
+       "zipCount": 27
+      },
+      "6": {
+       "medianDaysOnMarket": 67,
+       "medianPrice": 799900,
+       "medianPricePerSquareFoot": 242.82,
+       "newListings": 48,
+       "totalListings": 351,
+       "zipCount": 28
+      },
+      "7": {
+       "medianDaysOnMarket": 98,
+       "medianPrice": 1125000,
+       "medianPricePerSquareFoot": 251.2,
+       "newListings": 14,
+       "totalListings": 94,
+       "zipCount": 23
+      },
+      "8": {
+       "medianDaysOnMarket": 100,
+       "medianPrice": 990000,
+       "medianPricePerSquareFoot": 251.18,
+       "newListings": 3,
+       "totalListings": 53,
+       "zipCount": 25
+      }
+     },
+     "dataByPropertyType": {
+      "Condo": {
+       "medianDaysOnMarket": 108,
+       "medianPrice": 474900,
+       "medianPricePerSquareFoot": 478.68,
+       "newListings": 119,
+       "totalListings": 950,
+       "zipCount": 26
+      },
+      "Land": {
+       "medianDaysOnMarket": 153,
+       "medianPrice": 1695000,
+       "medianPricePerSquareFoot": null,
+       "newListings": 24,
+       "totalListings": 360,
+       "zipCount": 25
+      },
+      "Manufactured": {
+       "medianDaysOnMarket": 71,
+       "medianPrice": 82500,
+       "medianPricePerSquareFoot": 73.37,
+       "newListings": 35,
+       "totalListings": 180,
+       "zipCount": 14
+      },
+      "Multi-Family": {
+       "medianDaysOnMarket": 88,
+       "medianPrice": 675000,
+       "medianPricePerSquareFoot": 285.91,
+       "newListings": 28,
+       "totalListings": 198,
+       "zipCount": 24
+      },
+      "Single Family": {
+       "medianDaysOnMarket": 55,
+       "medianPrice": 625000,
+       "medianPricePerSquareFoot": 267.4,
+       "newListings": 486,
+       "totalListings": 2743,
+       "zipCount": 28
+      },
+      "Townhouse": {
+       "medianDaysOnMarket": 74,
+       "medianPrice": 415000,
+       "medianPricePerSquareFoot": 241.59,
+       "newListings": 102,
+       "totalListings": 615,
+       "zipCount": 25
+      }
+     },
+     "medianDaysOnMarket": 70,
+     "medianPrice": 569500,
+     "medianPricePerSquareFoot": 267.46,
+     "newListings": 794,
+     "totalListings": 5046,
      "zipCount": 28
     }
    },
@@ -34891,6 +37027,30 @@
     ],
     "owner_update_series": true
    }
+  },
+  {
+   "errors": [],
+   "months": [
+    "2026-10",
+    "2026-11"
+   ],
+   "rentcast": {
+    "zips_called": 30,
+    "zips_missing": [
+     "84112",
+     "84113"
+    ]
+   },
+   "started_at": "2026-12-05T07:00:02",
+   "target_month": "2026-11",
+   "wfrmls": {
+    "geographies": 12,
+    "months": [
+     "2026-10",
+     "2026-11"
+    ],
+    "owner_update_series": true
+   }
   }
  ],
  "wfrmls": {
@@ -34908,6 +37068,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 1115
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 1078
      }
     },
     "sold_by_month": {
@@ -35059,14 +37223,24 @@
       "sold_count": 259
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": 48.5,
-      "median_living_area": 2251,
+      "median_living_area": 2262,
+      "median_sale_to_list_pct": 99.5,
+      "median_sold_price": 531500,
+      "median_sold_price_per_sqft": 228.78,
+      "median_year_built": 2000,
+      "sold_count": 248
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 44.5,
+      "median_living_area": 2212,
       "median_sale_to_list_pct": 99.4,
-      "median_sold_price": 530000,
-      "median_sold_price_per_sqft": 228.51,
-      "median_year_built": 1999,
-      "sold_count": 234
+      "median_sold_price": 512450,
+      "median_sold_price_per_sqft": 228.05,
+      "median_year_built": 2004,
+      "sold_count": 184
      }
     }
    },
@@ -35083,6 +37257,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 50
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 49
      }
     },
     "sold_by_month": {
@@ -35234,7 +37412,7 @@
       "sold_count": 9
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": 68.0,
       "median_living_area": 1175,
       "median_sale_to_list_pct": 100.0,
@@ -35242,6 +37420,16 @@
       "median_sold_price_per_sqft": 246.07,
       "median_year_built": 1974,
       "sold_count": 7
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 41.0,
+      "median_living_area": 1142,
+      "median_sale_to_list_pct": 99.4,
+      "median_sold_price": 317000,
+      "median_sold_price_per_sqft": 276.7,
+      "median_year_built": 1986,
+      "sold_count": 8
      }
     }
    },
@@ -35257,6 +37445,10 @@
      },
      "2026-11": {
       "as_of": "2026-11-05",
+      "count": 19
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
       "count": 19
      }
     },
@@ -35409,7 +37601,7 @@
       "sold_count": 2
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": 238.5,
       "median_living_area": 5462,
       "median_sale_to_list_pct": 96.0,
@@ -35417,6 +37609,16 @@
       "median_sold_price_per_sqft": 220.97,
       "median_year_built": 2009,
       "sold_count": 2
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 26.0,
+      "median_living_area": 2464,
+      "median_sale_to_list_pct": 100.0,
+      "median_sold_price": 700000,
+      "median_sold_price_per_sqft": 284.09,
+      "median_year_built": 1976,
+      "sold_count": 1
      }
     }
    },
@@ -35433,6 +37635,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 824
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 795
      }
     },
     "sold_by_month": {
@@ -35584,14 +37790,24 @@
       "sold_count": 210
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": 48.0,
-      "median_living_area": 2466,
+      "median_living_area": 2508,
       "median_sale_to_list_pct": 99.3,
-      "median_sold_price": 564900,
+      "median_sold_price": 565000,
       "median_sold_price_per_sqft": 224.54,
-      "median_year_built": 1998,
-      "sold_count": 189
+      "median_year_built": 1999,
+      "sold_count": 201
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 44.0,
+      "median_living_area": 2508,
+      "median_sale_to_list_pct": 99.4,
+      "median_sold_price": 560000,
+      "median_sold_price_per_sqft": 222.62,
+      "median_year_built": 2001,
+      "sold_count": 147
      }
     }
    },
@@ -35608,6 +37824,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 161
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 157
      }
     },
     "sold_by_month": {
@@ -35759,14 +37979,24 @@
       "sold_count": 36
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
-      "median_days_on_market": 51.5,
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 50.0,
       "median_living_area": 1723,
       "median_sale_to_list_pct": 100.0,
-      "median_sold_price": 397500,
-      "median_sold_price_per_sqft": 242.69,
+      "median_sold_price": 404995,
+      "median_sold_price_per_sqft": 243.94,
       "median_year_built": 2010,
-      "sold_count": 32
+      "sold_count": 34
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 52.0,
+      "median_living_area": 1590,
+      "median_sale_to_list_pct": 99.4,
+      "median_sold_price": 418495,
+      "median_sold_price_per_sqft": 251.69,
+      "median_year_built": 2026,
+      "sold_count": 24
      }
     }
    }
@@ -35785,6 +38015,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 246
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 252
      }
     },
     "sold_by_month": {
@@ -35936,14 +38170,24 @@
       "sold_count": 55
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
-      "median_days_on_market": 56.0,
-      "median_living_area": 2203,
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 57.0,
+      "median_living_area": 2235,
       "median_sale_to_list_pct": 99.6,
-      "median_sold_price": 513390,
-      "median_sold_price_per_sqft": 214.07,
+      "median_sold_price": 537500,
+      "median_sold_price_per_sqft": 213.62,
       "median_year_built": 1998,
-      "sold_count": 53
+      "sold_count": 56
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 50.0,
+      "median_living_area": 1977,
+      "median_sale_to_list_pct": 100.0,
+      "median_sold_price": 446105,
+      "median_sold_price_per_sqft": 225.63,
+      "median_year_built": 1999,
+      "sold_count": 37
      }
     }
    },
@@ -35960,6 +38204,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 4
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 6
      }
     },
     "sold_by_month": {
@@ -36111,7 +38359,17 @@
       "sold_count": 1
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": null,
+      "median_living_area": null,
+      "median_sale_to_list_pct": null,
+      "median_sold_price": null,
+      "median_sold_price_per_sqft": null,
+      "median_year_built": null,
+      "sold_count": 0
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": null,
       "median_living_area": null,
       "median_sale_to_list_pct": null,
@@ -36135,6 +38393,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 5
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 4
      }
     },
     "sold_by_month": {
@@ -36286,7 +38548,17 @@
       "sold_count": 0
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": null,
+      "median_living_area": null,
+      "median_sale_to_list_pct": null,
+      "median_sold_price": null,
+      "median_sold_price_per_sqft": null,
+      "median_year_built": null,
+      "sold_count": 0
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": null,
       "median_living_area": null,
       "median_sale_to_list_pct": null,
@@ -36309,6 +38581,10 @@
      },
      "2026-11": {
       "as_of": "2026-11-05",
+      "count": 161
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
       "count": 161
      }
     },
@@ -36461,14 +38737,24 @@
       "sold_count": 43
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": 55.0,
-      "median_living_area": 2249,
-      "median_sale_to_list_pct": 99.6,
-      "median_sold_price": 550000,
-      "median_sold_price_per_sqft": 222.99,
+      "median_living_area": 2412,
+      "median_sale_to_list_pct": 99.5,
+      "median_sold_price": 555000,
+      "median_sold_price_per_sqft": 219.77,
       "median_year_built": 1996,
-      "sold_count": 45
+      "sold_count": 48
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 50.0,
+      "median_living_area": 2100,
+      "median_sale_to_list_pct": 100.0,
+      "median_sold_price": 490500,
+      "median_sold_price_per_sqft": 214.52,
+      "median_year_built": 1991,
+      "sold_count": 27
      }
     }
    },
@@ -36485,6 +38771,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 37
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 40
      }
     },
     "sold_by_month": {
@@ -36636,7 +38926,7 @@
       "sold_count": 11
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": 64.0,
       "median_living_area": 2008,
       "median_sale_to_list_pct": 100.0,
@@ -36644,6 +38934,16 @@
       "median_sold_price_per_sqft": 206.55,
       "median_year_built": 2016,
       "sold_count": 6
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 26.5,
+      "median_living_area": 1836,
+      "median_sale_to_list_pct": 100.0,
+      "median_sold_price": 418882,
+      "median_sold_price_per_sqft": 233.85,
+      "median_year_built": 2026,
+      "sold_count": 8
      }
     }
    }
@@ -36662,6 +38962,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 156
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 135
      }
     },
     "sold_by_month": {
@@ -36813,13 +39117,23 @@
       "sold_count": 37
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": 50.0,
       "median_living_area": 2064,
       "median_sale_to_list_pct": 96.8,
       "median_sold_price": 579000,
       "median_sold_price_per_sqft": 288.84,
       "median_year_built": 1974,
+      "sold_count": 27
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 52.0,
+      "median_living_area": 2004,
+      "median_sale_to_list_pct": 98.0,
+      "median_sold_price": 550000,
+      "median_sold_price_per_sqft": 276.54,
+      "median_year_built": 1966,
       "sold_count": 27
      }
     }
@@ -36837,6 +39151,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 31
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 27
      }
     },
     "sold_by_month": {
@@ -36988,13 +39306,23 @@
       "sold_count": 6
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": 62.0,
       "median_living_area": 1035,
       "median_sale_to_list_pct": 96.2,
       "median_sold_price": 270000,
       "median_sold_price_per_sqft": 281.25,
       "median_year_built": 1979,
+      "sold_count": 5
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 90.0,
+      "median_living_area": 1196,
+      "median_sale_to_list_pct": 97.2,
+      "median_sold_price": 310000,
+      "median_sold_price_per_sqft": 273.44,
+      "median_year_built": 1974,
       "sold_count": 5
      }
     }
@@ -37012,6 +39340,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 16
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 12
      }
     },
     "sold_by_month": {
@@ -37163,7 +39495,7 @@
       "sold_count": 1
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": null,
       "median_living_area": null,
       "median_sale_to_list_pct": null,
@@ -37171,6 +39503,16 @@
       "median_sold_price_per_sqft": null,
       "median_year_built": null,
       "sold_count": 0
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 35.0,
+      "median_living_area": 2107,
+      "median_sale_to_list_pct": 94.2,
+      "median_sold_price": 565000,
+      "median_sold_price_per_sqft": 268.15,
+      "median_year_built": 1972,
+      "sold_count": 1
      }
     }
    },
@@ -37187,6 +39529,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 74
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 64
      }
     },
     "sold_by_month": {
@@ -37338,13 +39684,23 @@
       "sold_count": 22
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": 40.0,
       "median_living_area": 2470,
       "median_sale_to_list_pct": 96.8,
       "median_sold_price": 735000,
       "median_sold_price_per_sqft": 299.6,
       "median_year_built": 1963,
+      "sold_count": 17
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 55.0,
+      "median_living_area": 2502,
+      "median_sale_to_list_pct": 98.0,
+      "median_sold_price": 630000,
+      "median_sold_price_per_sqft": 276.54,
+      "median_year_built": 1956,
       "sold_count": 17
      }
     }
@@ -37362,6 +39718,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 35
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 32
      }
     },
     "sold_by_month": {
@@ -37513,7 +39873,7 @@
       "sold_count": 8
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": 163.0,
       "median_living_area": 1890,
       "median_sale_to_list_pct": 100.0,
@@ -37521,6 +39881,16 @@
       "median_sold_price_per_sqft": 288.84,
       "median_year_built": 2017,
       "sold_count": 5
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 33.0,
+      "median_living_area": 2086,
+      "median_sale_to_list_pct": 99.4,
+      "median_sold_price": 536565,
+      "median_sold_price_per_sqft": 295.09,
+      "median_year_built": 2015,
+      "sold_count": 4
      }
     }
    }
@@ -37539,6 +39909,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 410
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 373
      }
     },
     "sold_by_month": {
@@ -37690,14 +40064,24 @@
       "sold_count": 90
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
-      "median_days_on_market": 45.0,
-      "median_living_area": 1857,
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 45.5,
+      "median_living_area": 1848,
       "median_sale_to_list_pct": 100.0,
-      "median_sold_price": 374900,
-      "median_sold_price_per_sqft": 208.33,
+      "median_sold_price": 372618,
+      "median_sold_price_per_sqft": 207.79,
       "median_year_built": 1960,
-      "sold_count": 105
+      "sold_count": 106
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 59.0,
+      "median_living_area": 1884,
+      "median_sale_to_list_pct": 99.4,
+      "median_sold_price": 365000,
+      "median_sold_price_per_sqft": 198.3,
+      "median_year_built": 1962,
+      "sold_count": 51
      }
     }
    },
@@ -37714,6 +40098,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 31
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 23
      }
     },
     "sold_by_month": {
@@ -37865,7 +40253,7 @@
       "sold_count": 8
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": 65.0,
       "median_living_area": 1568,
       "median_sale_to_list_pct": 98.0,
@@ -37873,6 +40261,16 @@
       "median_sold_price_per_sqft": 208.33,
       "median_year_built": 1982,
       "sold_count": 7
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 170.0,
+      "median_living_area": 960,
+      "median_sale_to_list_pct": 94.5,
+      "median_sold_price": 265000,
+      "median_sold_price_per_sqft": 218.75,
+      "median_year_built": 1997,
+      "sold_count": 3
      }
     }
    },
@@ -37889,6 +40287,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 48
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 46
      }
     },
     "sold_by_month": {
@@ -38040,7 +40442,7 @@
       "sold_count": 4
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": 52.5,
       "median_living_area": 1962,
       "median_sale_to_list_pct": 95.4,
@@ -38048,6 +40450,16 @@
       "median_sold_price_per_sqft": 160.58,
       "median_year_built": 1981,
       "sold_count": 4
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 61.0,
+      "median_living_area": 2136,
+      "median_sale_to_list_pct": 98.1,
+      "median_sold_price": 428500,
+      "median_sold_price_per_sqft": 200.79,
+      "median_year_built": 1963,
+      "sold_count": 2
      }
     }
    },
@@ -38064,6 +40476,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 255
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 234
      }
     },
     "sold_by_month": {
@@ -38215,7 +40631,7 @@
       "sold_count": 61
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": 44.0,
       "median_living_area": 1800,
       "median_sale_to_list_pct": 99.7,
@@ -38223,6 +40639,16 @@
       "median_sold_price_per_sqft": 213.0,
       "median_year_built": 1949,
       "sold_count": 77
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 59.0,
+      "median_living_area": 2004,
+      "median_sale_to_list_pct": 99.0,
+      "median_sold_price": 381350,
+      "median_sold_price_per_sqft": 196.32,
+      "median_year_built": 1954,
+      "sold_count": 39
      }
     }
    },
@@ -38239,6 +40665,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 57
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 49
      }
     },
     "sold_by_month": {
@@ -38390,7 +40820,7 @@
       "sold_count": 17
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": 55.0,
       "median_living_area": 1857,
       "median_sale_to_list_pct": 100.0,
@@ -38398,6 +40828,16 @@
       "median_sold_price_per_sqft": 205.99,
       "median_year_built": 2026,
       "sold_count": 15
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 35.0,
+      "median_living_area": 1299,
+      "median_sale_to_list_pct": 100.0,
+      "median_sold_price": 329031,
+      "median_sold_price_per_sqft": 226.52,
+      "median_year_built": 2011,
+      "sold_count": 5
      }
     }
    }
@@ -38416,6 +40856,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 216
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 211
      }
     },
     "sold_by_month": {
@@ -38567,14 +41011,24 @@
       "sold_count": 48
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
-      "median_days_on_market": 53.0,
-      "median_living_area": 2251,
-      "median_sale_to_list_pct": 99.6,
-      "median_sold_price": 489900,
-      "median_sold_price_per_sqft": 228.28,
-      "median_year_built": 1979,
-      "sold_count": 43
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 54.5,
+      "median_living_area": 2282,
+      "median_sale_to_list_pct": 99.8,
+      "median_sold_price": 489950,
+      "median_sold_price_per_sqft": 228.34,
+      "median_year_built": 1980,
+      "sold_count": 44
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 44.0,
+      "median_living_area": 2428,
+      "median_sale_to_list_pct": 100.0,
+      "median_sold_price": 549000,
+      "median_sold_price_per_sqft": 224.82,
+      "median_year_built": 1980,
+      "sold_count": 35
      }
     }
    },
@@ -38591,6 +41045,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 39
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 41
      }
     },
     "sold_by_month": {
@@ -38742,7 +41200,7 @@
       "sold_count": 5
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": 66.0,
       "median_living_area": 1188,
       "median_sale_to_list_pct": 98.1,
@@ -38750,6 +41208,16 @@
       "median_sold_price_per_sqft": 246.32,
       "median_year_built": 1992,
       "sold_count": 10
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 16.5,
+      "median_living_area": 2441,
+      "median_sale_to_list_pct": 100.1,
+      "median_sold_price": 434000,
+      "median_sold_price_per_sqft": 196.16,
+      "median_year_built": 1998,
+      "sold_count": 2
      }
     }
    },
@@ -38765,6 +41233,10 @@
      },
      "2026-11": {
       "as_of": "2026-11-05",
+      "count": 8
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
       "count": 8
      }
     },
@@ -38917,7 +41389,7 @@
       "sold_count": 2
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": 20.0,
       "median_living_area": 2024,
       "median_sale_to_list_pct": 100.0,
@@ -38925,6 +41397,16 @@
       "median_sold_price_per_sqft": 284.09,
       "median_year_built": 1973,
       "sold_count": 1
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 0.0,
+      "median_living_area": 2208,
+      "median_sale_to_list_pct": 95.3,
+      "median_sold_price": 512500,
+      "median_sold_price_per_sqft": 242.47,
+      "median_year_built": 1970,
+      "sold_count": 2
      }
     }
    },
@@ -38941,6 +41423,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 127
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 118
      }
     },
     "sold_by_month": {
@@ -39092,14 +41578,24 @@
       "sold_count": 30
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
-      "median_days_on_market": 32.0,
-      "median_living_area": 2482,
-      "median_sale_to_list_pct": 99.6,
-      "median_sold_price": 539900,
-      "median_sold_price_per_sqft": 228.28,
-      "median_year_built": 1973,
-      "sold_count": 23
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 37.5,
+      "median_living_area": 2513,
+      "median_sale_to_list_pct": 99.8,
+      "median_sold_price": 539950,
+      "median_sold_price_per_sqft": 228.34,
+      "median_year_built": 1974,
+      "sold_count": 24
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 45.0,
+      "median_living_area": 2492,
+      "median_sale_to_list_pct": 100.0,
+      "median_sold_price": 562450,
+      "median_sold_price_per_sqft": 228.76,
+      "median_year_built": 1979,
+      "sold_count": 28
      }
     }
    },
@@ -39116,6 +41612,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 28
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 29
      }
     },
     "sold_by_month": {
@@ -39267,7 +41767,7 @@
       "sold_count": 10
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": 88.0,
       "median_living_area": 2314,
       "median_sale_to_list_pct": 100.0,
@@ -39275,6 +41775,16 @@
       "median_sold_price_per_sqft": 198.49,
       "median_year_built": 1996,
       "sold_count": 9
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 61.0,
+      "median_living_area": 2158,
+      "median_sale_to_list_pct": 99.4,
+      "median_sold_price": 413000,
+      "median_sold_price_per_sqft": 213.16,
+      "median_year_built": 2005,
+      "sold_count": 3
      }
     }
    }
@@ -39293,6 +41803,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 571
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 549
      }
     },
     "sold_by_month": {
@@ -39444,14 +41958,24 @@
       "sold_count": 92
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
-      "median_days_on_market": 77.0,
-      "median_living_area": 2617,
-      "median_sale_to_list_pct": 96.0,
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 75.5,
+      "median_living_area": 2596,
+      "median_sale_to_list_pct": 95.9,
       "median_sold_price": 2075000,
       "median_sold_price_per_sqft": 907.01,
       "median_year_built": 2004,
-      "sold_count": 92
+      "sold_count": 94
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 75.0,
+      "median_living_area": 1821,
+      "median_sale_to_list_pct": 97.0,
+      "median_sold_price": 1365000,
+      "median_sold_price_per_sqft": 814.75,
+      "median_year_built": 2003,
+      "sold_count": 57
      }
     }
    },
@@ -39468,6 +41992,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 240
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 235
      }
     },
     "sold_by_month": {
@@ -39619,14 +42147,24 @@
       "sold_count": 28
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
-      "median_days_on_market": 82.0,
-      "median_living_area": 1072,
-      "median_sale_to_list_pct": 96.8,
-      "median_sold_price": 757000,
-      "median_sold_price_per_sqft": 813.45,
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 79.5,
+      "median_living_area": 1011,
+      "median_sale_to_list_pct": 96.5,
+      "median_sold_price": 708500,
+      "median_sold_price_per_sqft": 810.04,
       "median_year_built": 2000,
-      "sold_count": 29
+      "sold_count": 30
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 59.0,
+      "median_living_area": 1082,
+      "median_sale_to_list_pct": 97.3,
+      "median_sold_price": 790000,
+      "median_sold_price_per_sqft": 771.43,
+      "median_year_built": 2005,
+      "sold_count": 23
      }
     }
    },
@@ -39642,6 +42180,10 @@
      },
      "2026-11": {
       "as_of": "2026-11-05",
+      "count": 0
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
       "count": 0
      }
     },
@@ -39794,7 +42336,7 @@
       "sold_count": 0
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": 70.0,
       "median_living_area": 3365,
       "median_sale_to_list_pct": 87.7,
@@ -39802,6 +42344,16 @@
       "median_sold_price_per_sqft": 1029.72,
       "median_year_built": 1973,
       "sold_count": 1
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": null,
+      "median_living_area": null,
+      "median_sale_to_list_pct": null,
+      "median_sold_price": null,
+      "median_sold_price_per_sqft": null,
+      "median_year_built": null,
+      "sold_count": 0
      }
     }
    },
@@ -39818,6 +42370,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 249
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 234
      }
     },
     "sold_by_month": {
@@ -39969,7 +42525,7 @@
       "sold_count": 53
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": 79.0,
       "median_living_area": 4828,
       "median_sale_to_list_pct": 95.9,
@@ -39977,6 +42533,16 @@
       "median_sold_price_per_sqft": 859.32,
       "median_year_built": 2013,
       "sold_count": 48
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 49.5,
+      "median_living_area": 3801,
+      "median_sale_to_list_pct": 96.8,
+      "median_sold_price": 3021000,
+      "median_sold_price_per_sqft": 859.14,
+      "median_year_built": 2002,
+      "sold_count": 22
      }
     }
    },
@@ -39993,6 +42559,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 81
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 80
      }
     },
     "sold_by_month": {
@@ -40144,14 +42714,24 @@
       "sold_count": 11
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
-      "median_days_on_market": 68.5,
-      "median_living_area": 1838,
-      "median_sale_to_list_pct": 94.1,
-      "median_sold_price": 2000000,
-      "median_sold_price_per_sqft": 1005.75,
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 65.0,
+      "median_living_area": 1888,
+      "median_sale_to_list_pct": 95.0,
+      "median_sold_price": 2100000,
+      "median_sold_price_per_sqft": 1056.96,
       "median_year_built": 1999,
-      "sold_count": 14
+      "sold_count": 15
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 141.0,
+      "median_living_area": 1716,
+      "median_sale_to_list_pct": 96.5,
+      "median_sold_price": 1320000,
+      "median_sold_price_per_sqft": 815.3,
+      "median_year_built": 1982,
+      "sold_count": 12
      }
     }
    }
@@ -40170,6 +42750,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 247
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 255
      }
     },
     "sold_by_month": {
@@ -40321,14 +42905,24 @@
       "sold_count": 51
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
-      "median_days_on_market": 43.0,
-      "median_living_area": 2230,
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 41.5,
+      "median_living_area": 2241,
       "median_sale_to_list_pct": 98.8,
-      "median_sold_price": 542500,
-      "median_sold_price_per_sqft": 242.98,
+      "median_sold_price": 548750,
+      "median_sold_price_per_sqft": 242.93,
       "median_year_built": 1994,
-      "sold_count": 61
+      "sold_count": 62
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 48.5,
+      "median_living_area": 1716,
+      "median_sale_to_list_pct": 99.9,
+      "median_sold_price": 449500,
+      "median_sold_price_per_sqft": 265.8,
+      "median_year_built": 1984,
+      "sold_count": 48
      }
     }
    },
@@ -40345,6 +42939,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 56
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 58
      }
     },
     "sold_by_month": {
@@ -40496,7 +43094,7 @@
       "sold_count": 5
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": 8.0,
       "median_living_area": 1133,
       "median_sale_to_list_pct": 94.5,
@@ -40504,6 +43102,16 @@
       "median_sold_price_per_sqft": 295.68,
       "median_year_built": 1997,
       "sold_count": 5
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 122.5,
+      "median_living_area": 1127,
+      "median_sale_to_list_pct": 99.0,
+      "median_sold_price": 307500,
+      "median_sold_price_per_sqft": 293.39,
+      "median_year_built": 1992,
+      "sold_count": 8
      }
     }
    },
@@ -40520,6 +43128,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 27
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 24
      }
     },
     "sold_by_month": {
@@ -40671,7 +43283,7 @@
       "sold_count": 4
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": null,
       "median_living_area": null,
       "median_sale_to_list_pct": null,
@@ -40679,6 +43291,16 @@
       "median_sold_price_per_sqft": null,
       "median_year_built": null,
       "sold_count": 0
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 60.5,
+      "median_living_area": 2831,
+      "median_sale_to_list_pct": 100.0,
+      "median_sold_price": 675000,
+      "median_sold_price_per_sqft": 246.73,
+      "median_year_built": 1978,
+      "sold_count": 4
      }
     }
    },
@@ -40695,6 +43317,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 117
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 123
      }
     },
     "sold_by_month": {
@@ -40846,14 +43472,24 @@
       "sold_count": 37
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
-      "median_days_on_market": 43.0,
-      "median_living_area": 2614,
-      "median_sale_to_list_pct": 98.0,
-      "median_sold_price": 585000,
-      "median_sold_price_per_sqft": 242.03,
-      "median_year_built": 1981,
-      "sold_count": 39
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 41.5,
+      "median_living_area": 2643,
+      "median_sale_to_list_pct": 98.1,
+      "median_sold_price": 585500,
+      "median_sold_price_per_sqft": 239.17,
+      "median_year_built": 1982,
+      "sold_count": 40
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 46.5,
+      "median_living_area": 1794,
+      "median_sale_to_list_pct": 99.6,
+      "median_sold_price": 507500,
+      "median_sold_price_per_sqft": 274.84,
+      "median_year_built": 1957,
+      "sold_count": 26
      }
     }
    },
@@ -40870,6 +43506,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 36
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 38
      }
     },
     "sold_by_month": {
@@ -41021,7 +43661,7 @@
       "sold_count": 4
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": 61.0,
       "median_living_area": 1368,
       "median_sale_to_list_pct": 100.0,
@@ -41029,6 +43669,16 @@
       "median_sold_price_per_sqft": 253.98,
       "median_year_built": 1999,
       "sold_count": 17
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 53.0,
+      "median_living_area": 1748,
+      "median_sale_to_list_pct": 100.2,
+      "median_sold_price": 359750,
+      "median_sold_price_per_sqft": 235.05,
+      "median_year_built": 1999,
+      "sold_count": 8
      }
     }
    }
@@ -41047,6 +43697,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 933
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 852
      }
     },
     "sold_by_month": {
@@ -41198,14 +43852,24 @@
       "sold_count": 215
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
-      "median_days_on_market": 45.0,
-      "median_living_area": 1922,
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 44.0,
+      "median_living_area": 1920,
       "median_sale_to_list_pct": 98.8,
-      "median_sold_price": 611175,
-      "median_sold_price_per_sqft": 325.81,
+      "median_sold_price": 610000,
+      "median_sold_price_per_sqft": 325.52,
       "median_year_built": 1952,
-      "sold_count": 186
+      "sold_count": 191
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 55.5,
+      "median_living_area": 1990,
+      "median_sale_to_list_pct": 98.4,
+      "median_sold_price": 609500,
+      "median_sold_price_per_sqft": 321.75,
+      "median_year_built": 1953,
+      "sold_count": 170
      }
     }
    },
@@ -41222,6 +43886,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 256
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 235
      }
     },
     "sold_by_month": {
@@ -41373,13 +44041,23 @@
       "sold_count": 45
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": 52.0,
       "median_living_area": 1160,
       "median_sale_to_list_pct": 97.4,
       "median_sold_price": 377500,
       "median_sold_price_per_sqft": 328.52,
       "median_year_built": 1978,
+      "sold_count": 26
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 52.0,
+      "median_living_area": 1080,
+      "median_sale_to_list_pct": 94.1,
+      "median_sold_price": 345000,
+      "median_sold_price_per_sqft": 334.25,
+      "median_year_built": 1974,
       "sold_count": 26
      }
     }
@@ -41397,6 +44075,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 104
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 98
      }
     },
     "sold_by_month": {
@@ -41548,7 +44230,7 @@
       "sold_count": 9
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": 48.5,
       "median_living_area": 2949,
       "median_sale_to_list_pct": 95.3,
@@ -41556,6 +44238,16 @@
       "median_sold_price_per_sqft": 270.72,
       "median_year_built": 1926,
       "sold_count": 16
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 76.0,
+      "median_living_area": 2688,
+      "median_sale_to_list_pct": 97.5,
+      "median_sold_price": 745000,
+      "median_sold_price_per_sqft": 300.71,
+      "median_year_built": 1938,
+      "sold_count": 11
      }
     }
    },
@@ -41572,6 +44264,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 458
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 413
      }
     },
     "sold_by_month": {
@@ -41723,14 +44419,24 @@
       "sold_count": 141
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
-      "median_days_on_market": 43.0,
-      "median_living_area": 2078,
-      "median_sale_to_list_pct": 98.9,
-      "median_sold_price": 660000,
-      "median_sold_price_per_sqft": 339.29,
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 40.5,
+      "median_living_area": 2055,
+      "median_sale_to_list_pct": 99.0,
+      "median_sold_price": 651000,
+      "median_sold_price_per_sqft": 335.28,
       "median_year_built": 1949,
-      "sold_count": 135
+      "sold_count": 140
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 55.0,
+      "median_living_area": 2070,
+      "median_sale_to_list_pct": 98.9,
+      "median_sold_price": 655200,
+      "median_sold_price_per_sqft": 328.47,
+      "median_year_built": 1947,
+      "sold_count": 119
      }
     }
    },
@@ -41747,6 +44453,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 75
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 68
      }
     },
     "sold_by_month": {
@@ -41898,13 +44608,23 @@
       "sold_count": 12
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": 30.0,
       "median_living_area": 1493,
       "median_sale_to_list_pct": 100.0,
       "median_sold_price": 484550,
       "median_sold_price_per_sqft": 324.55,
       "median_year_built": 2024,
+      "sold_count": 7
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 62.0,
+      "median_living_area": 1980,
+      "median_sale_to_list_pct": 97.1,
+      "median_sold_price": 583348,
+      "median_sold_price_per_sqft": 294.62,
+      "median_year_built": 1988,
       "sold_count": 7
      }
     }
@@ -41924,6 +44644,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 4126
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 3747
      }
     },
     "sold_by_month": {
@@ -42075,14 +44799,24 @@
       "sold_count": 1009
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
-      "median_days_on_market": 46.0,
-      "median_living_area": 2268,
-      "median_sale_to_list_pct": 99.2,
-      "median_sold_price": 548650,
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 45.0,
+      "median_living_area": 2270,
+      "median_sale_to_list_pct": 99.3,
+      "median_sold_price": 549250,
       "median_sold_price_per_sqft": 250.33,
-      "median_year_built": 1994,
-      "sold_count": 828
+      "median_year_built": 1993,
+      "sold_count": 852
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 53.0,
+      "median_living_area": 2224,
+      "median_sale_to_list_pct": 98.8,
+      "median_sold_price": 532000,
+      "median_sold_price_per_sqft": 247.99,
+      "median_year_built": 1986,
+      "sold_count": 713
      }
     }
    },
@@ -42099,6 +44833,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 617
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 556
      }
     },
     "sold_by_month": {
@@ -42250,14 +44988,24 @@
       "sold_count": 113
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": 55.0,
       "median_living_area": 1270,
       "median_sale_to_list_pct": 98.4,
       "median_sold_price": 357450,
-      "median_sold_price_per_sqft": 285.17,
+      "median_sold_price_per_sqft": 283.19,
       "median_year_built": 1991,
-      "sold_count": 88
+      "sold_count": 90
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 59.0,
+      "median_living_area": 1196,
+      "median_sale_to_list_pct": 98.4,
+      "median_sold_price": 330500,
+      "median_sold_price_per_sqft": 279.75,
+      "median_year_built": 1979,
+      "sold_count": 73
      }
     }
    },
@@ -42274,6 +45022,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 185
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 179
      }
     },
     "sold_by_month": {
@@ -42425,7 +45177,7 @@
       "sold_count": 15
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": 45.0,
       "median_living_area": 2734,
       "median_sale_to_list_pct": 96.1,
@@ -42433,6 +45185,16 @@
       "median_sold_price_per_sqft": 246.06,
       "median_year_built": 1948,
       "sold_count": 24
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 76.0,
+      "median_living_area": 2268,
+      "median_sale_to_list_pct": 97.8,
+      "median_sold_price": 745000,
+      "median_sold_price_per_sqft": 286.36,
+      "median_year_built": 1949,
+      "sold_count": 15
      }
     }
    },
@@ -42449,6 +45211,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 2367
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 2115
      }
     },
     "sold_by_month": {
@@ -42600,14 +45366,24 @@
       "sold_count": 683
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
-      "median_days_on_market": 43.0,
-      "median_living_area": 2626,
-      "median_sale_to_list_pct": 99.2,
-      "median_sold_price": 628372,
-      "median_sold_price_per_sqft": 246.61,
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 42.0,
+      "median_living_area": 2637,
+      "median_sale_to_list_pct": 99.3,
+      "median_sold_price": 629000,
+      "median_sold_price_per_sqft": 246.38,
       "median_year_built": 1979,
-      "sold_count": 554
+      "sold_count": 572
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 51.0,
+      "median_living_area": 2526,
+      "median_sale_to_list_pct": 98.8,
+      "median_sold_price": 615000,
+      "median_sold_price_per_sqft": 241.94,
+      "median_year_built": 1979,
+      "sold_count": 498
      }
     }
    },
@@ -42624,6 +45400,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 800
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 757
      }
     },
     "sold_by_month": {
@@ -42775,14 +45555,24 @@
       "sold_count": 179
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": 47.0,
-      "median_living_area": 1933,
+      "median_living_area": 1912,
       "median_sale_to_list_pct": 100.0,
-      "median_sold_price": 451900,
-      "median_sold_price_per_sqft": 240.78,
+      "median_sold_price": 450000,
+      "median_sold_price_per_sqft": 242.13,
       "median_year_built": 2020,
-      "sold_count": 151
+      "sold_count": 155
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 54.5,
+      "median_living_area": 2027,
+      "median_sale_to_list_pct": 99.9,
+      "median_sold_price": 463000,
+      "median_sold_price_per_sqft": 250.61,
+      "median_year_built": 2019,
+      "sold_count": 104
      }
     }
    }
@@ -42801,6 +45591,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 283
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 273
      }
     },
     "sold_by_month": {
@@ -42952,14 +45746,24 @@
       "sold_count": 84
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
-      "median_days_on_market": 41.0,
-      "median_living_area": 2428,
-      "median_sale_to_list_pct": 98.7,
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 39.0,
+      "median_living_area": 2462,
+      "median_sale_to_list_pct": 99.0,
       "median_sold_price": 580000,
       "median_sold_price_per_sqft": 261.11,
       "median_year_built": 1978,
-      "sold_count": 63
+      "sold_count": 65
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 64.5,
+      "median_living_area": 2938,
+      "median_sale_to_list_pct": 98.1,
+      "median_sold_price": 730025,
+      "median_sold_price_per_sqft": 255.09,
+      "median_year_built": 1987,
+      "sold_count": 46
      }
     }
    },
@@ -42976,6 +45780,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 18
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 17
      }
     },
     "sold_by_month": {
@@ -43127,7 +45935,7 @@
       "sold_count": 4
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": 32.0,
       "median_living_area": 1156,
       "median_sale_to_list_pct": 98.0,
@@ -43135,6 +45943,16 @@
       "median_sold_price_per_sqft": 259.52,
       "median_year_built": 1979,
       "sold_count": 5
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 77.0,
+      "median_living_area": 1185,
+      "median_sale_to_list_pct": 100.0,
+      "median_sold_price": 349000,
+      "median_sold_price_per_sqft": 294.51,
+      "median_year_built": 2004,
+      "sold_count": 3
      }
     }
    },
@@ -43151,6 +45969,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 7
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 5
      }
     },
     "sold_by_month": {
@@ -43302,7 +46124,7 @@
       "sold_count": 1
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": 38.0,
       "median_living_area": 3888,
       "median_sale_to_list_pct": 88.5,
@@ -43310,6 +46132,16 @@
       "median_sold_price_per_sqft": 216.05,
       "median_year_built": 1970,
       "sold_count": 1
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": null,
+      "median_living_area": null,
+      "median_sale_to_list_pct": null,
+      "median_sold_price": null,
+      "median_sold_price_per_sqft": null,
+      "median_year_built": null,
+      "sold_count": 0
      }
     }
    },
@@ -43326,6 +46158,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 204
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 200
      }
     },
     "sold_by_month": {
@@ -43477,14 +46313,24 @@
       "sold_count": 74
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
-      "median_days_on_market": 41.0,
-      "median_living_area": 2636,
-      "median_sale_to_list_pct": 99.0,
-      "median_sold_price": 600000,
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 39.0,
+      "median_living_area": 2667,
+      "median_sale_to_list_pct": 99.1,
+      "median_sold_price": 626000,
       "median_sold_price_per_sqft": 261.16,
       "median_year_built": 1977,
-      "sold_count": 53
+      "sold_count": 55
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 63.0,
+      "median_living_area": 3088,
+      "median_sale_to_list_pct": 97.7,
+      "median_sold_price": 759000,
+      "median_sold_price_per_sqft": 255.58,
+      "median_year_built": 1984,
+      "sold_count": 39
      }
     }
    },
@@ -43501,6 +46347,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 38
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 35
      }
     },
     "sold_by_month": {
@@ -43652,7 +46502,7 @@
       "sold_count": 2
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": 61.5,
       "median_living_area": 1852,
       "median_sale_to_list_pct": 98.8,
@@ -43660,6 +46510,16 @@
       "median_sold_price_per_sqft": 262.95,
       "median_year_built": 2007,
       "sold_count": 4
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 65.0,
+      "median_living_area": 2305,
+      "median_sale_to_list_pct": 99.6,
+      "median_sold_price": 552900,
+      "median_sold_price_per_sqft": 252.65,
+      "median_year_built": 2026,
+      "sold_count": 3
      }
     }
    }
@@ -43678,6 +46538,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 15467
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 14494
      }
     },
     "sold_by_month": {
@@ -43829,14 +46693,24 @@
       "sold_count": 3249
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
-      "median_days_on_market": 51.0,
-      "median_living_area": 2310,
-      "median_sale_to_list_pct": 99.1,
-      "median_sold_price": 514945,
-      "median_sold_price_per_sqft": 226.53,
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 52.0,
+      "median_living_area": 2308,
+      "median_sale_to_list_pct": 99.2,
+      "median_sold_price": 511500,
+      "median_sold_price_per_sqft": 226.44,
       "median_year_built": 2004,
-      "sold_count": 2752
+      "sold_count": 2842
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 55.0,
+      "median_living_area": 2247,
+      "median_sale_to_list_pct": 99.1,
+      "median_sold_price": 508500,
+      "median_sold_price_per_sqft": 228.85,
+      "median_year_built": 2003,
+      "sold_count": 2278
      }
     }
    },
@@ -43853,6 +46727,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 1550
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 1446
      }
     },
     "sold_by_month": {
@@ -44004,14 +46882,24 @@
       "sold_count": 236
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
-      "median_days_on_market": 68.0,
-      "median_living_area": 1264,
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 67.5,
+      "median_living_area": 1258,
       "median_sale_to_list_pct": 97.9,
-      "median_sold_price": 339000,
-      "median_sold_price_per_sqft": 270.55,
+      "median_sold_price": 339500,
+      "median_sold_price_per_sqft": 270.27,
       "median_year_built": 1999,
-      "sold_count": 201
+      "sold_count": 204
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 56.0,
+      "median_living_area": 1265,
+      "median_sale_to_list_pct": 99.0,
+      "median_sold_price": 338500,
+      "median_sold_price_per_sqft": 285.17,
+      "median_year_built": 2004,
+      "sold_count": 183
      }
     }
    },
@@ -44028,6 +46916,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 417
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 409
      }
     },
     "sold_by_month": {
@@ -44179,7 +47071,7 @@
       "sold_count": 44
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": 46.0,
       "median_living_area": 2481,
       "median_sale_to_list_pct": 96.1,
@@ -44187,6 +47079,16 @@
       "median_sold_price_per_sqft": 235.09,
       "median_year_built": 1956,
       "sold_count": 42
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 46.5,
+      "median_living_area": 2420,
+      "median_sale_to_list_pct": 97.8,
+      "median_sold_price": 617500,
+      "median_sold_price_per_sqft": 246.53,
+      "median_year_built": 1968,
+      "sold_count": 30
      }
     }
    },
@@ -44203,6 +47105,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 10388
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 9675
      }
     },
     "sold_by_month": {
@@ -44354,14 +47260,24 @@
       "sold_count": 2332
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": 50.0,
-      "median_living_area": 2632,
+      "median_living_area": 2634,
       "median_sale_to_list_pct": 99.1,
       "median_sold_price": 570000,
-      "median_sold_price_per_sqft": 223.29,
+      "median_sold_price_per_sqft": 223.28,
       "median_year_built": 2000,
-      "sold_count": 1983
+      "sold_count": 2045
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 54.0,
+      "median_living_area": 2559,
+      "median_sale_to_list_pct": 99.1,
+      "median_sold_price": 558800,
+      "median_sold_price_per_sqft": 224.62,
+      "median_year_built": 1999,
+      "sold_count": 1660
      }
     }
    },
@@ -44378,6 +47294,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 2643
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 2534
      }
     },
     "sold_by_month": {
@@ -44529,14 +47449,24 @@
       "sold_count": 590
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": 54.0,
-      "median_living_area": 1857,
+      "median_living_area": 1845,
       "median_sale_to_list_pct": 100.0,
-      "median_sold_price": 420000,
-      "median_sold_price_per_sqft": 224.47,
-      "median_year_built": 2020,
-      "sold_count": 489
+      "median_sold_price": 419756,
+      "median_sold_price_per_sqft": 224.69,
+      "median_year_built": 2021,
+      "sold_count": 512
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 53.0,
+      "median_living_area": 1877,
+      "median_sale_to_list_pct": 99.8,
+      "median_sold_price": 422000,
+      "median_sold_price_per_sqft": 228.64,
+      "median_year_built": 2021,
+      "sold_count": 355
      }
     }
    }
@@ -44555,6 +47485,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 3162
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 2960
      }
     },
     "sold_by_month": {
@@ -44706,14 +47640,24 @@
       "sold_count": 771
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": 50.0,
-      "median_living_area": 2561,
+      "median_living_area": 2582,
       "median_sale_to_list_pct": 100.0,
-      "median_sold_price": 514245,
-      "median_sold_price_per_sqft": 204.51,
-      "median_year_built": 2017,
-      "sold_count": 612
+      "median_sold_price": 514995,
+      "median_sold_price_per_sqft": 204.22,
+      "median_year_built": 2018,
+      "sold_count": 624
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 56.0,
+      "median_living_area": 2463,
+      "median_sale_to_list_pct": 100.0,
+      "median_sold_price": 519000,
+      "median_sold_price_per_sqft": 209.13,
+      "median_year_built": 2019,
+      "sold_count": 517
      }
     }
    },
@@ -44730,6 +47674,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 239
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 231
      }
     },
     "sold_by_month": {
@@ -44881,7 +47829,7 @@
       "sold_count": 50
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": 69.5,
       "median_living_area": 1257,
       "median_sale_to_list_pct": 98.3,
@@ -44889,6 +47837,16 @@
       "median_sold_price_per_sqft": 243.63,
       "median_year_built": 2007,
       "sold_count": 44
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 73.5,
+      "median_living_area": 1272,
+      "median_sale_to_list_pct": 99.5,
+      "median_sold_price": 307450,
+      "median_sold_price_per_sqft": 239.79,
+      "median_year_built": 2014,
+      "sold_count": 36
      }
     }
    },
@@ -44905,6 +47863,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 59
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 58
      }
     },
     "sold_by_month": {
@@ -45056,7 +48018,7 @@
       "sold_count": 11
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": 12.5,
       "median_living_area": 1985,
       "median_sale_to_list_pct": 100.0,
@@ -45064,6 +48026,16 @@
       "median_sold_price_per_sqft": 267.69,
       "median_year_built": 1962,
       "sold_count": 2
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 34.0,
+      "median_living_area": 2420,
+      "median_sale_to_list_pct": 97.7,
+      "median_sold_price": 596600,
+      "median_sold_price_per_sqft": 246.53,
+      "median_year_built": 1977,
+      "sold_count": 9
      }
     }
    },
@@ -45080,6 +48052,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 2149
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 1986
      }
     },
     "sold_by_month": {
@@ -45231,14 +48207,24 @@
       "sold_count": 509
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
-      "median_days_on_market": 45.0,
-      "median_living_area": 3220,
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 47.0,
+      "median_living_area": 3234,
       "median_sale_to_list_pct": 99.9,
-      "median_sold_price": 605000,
+      "median_sold_price": 607000,
       "median_sold_price_per_sqft": 202.89,
       "median_year_built": 2016,
-      "sold_count": 413
+      "sold_count": 421
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 59.0,
+      "median_living_area": 3048,
+      "median_sale_to_list_pct": 100.0,
+      "median_sold_price": 580000,
+      "median_sold_price_per_sqft": 209.01,
+      "median_year_built": 2017,
+      "sold_count": 357
      }
     }
    },
@@ -45255,6 +48241,10 @@
      "2026-11": {
       "as_of": "2026-11-05",
       "count": 676
+     },
+     "2026-12": {
+      "as_of": "2026-12-05",
+      "count": 648
      }
     },
     "sold_by_month": {
@@ -45406,14 +48396,24 @@
       "sold_count": 196
      },
      "2026-10": {
-      "computed_at": "2026-11-05T07:00:00",
+      "computed_at": "2026-12-05T07:00:02",
       "median_days_on_market": 56.0,
       "median_living_area": 2227,
       "median_sale_to_list_pct": 100.0,
       "median_sold_price": 424990,
-      "median_sold_price_per_sqft": 197.74,
+      "median_sold_price_per_sqft": 197.13,
       "median_year_built": 2021,
-      "sold_count": 151
+      "sold_count": 155
+     },
+     "2026-11": {
+      "computed_at": "2026-12-05T07:00:02",
+      "median_days_on_market": 50.0,
+      "median_living_area": 2139,
+      "median_sale_to_list_pct": 100.0,
+      "median_sold_price": 409900,
+      "median_sold_price_per_sqft": 195.23,
+      "median_year_built": 2023,
+      "sold_count": 113
      }
     }
    }
