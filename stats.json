@@ -1,6 +1,6 @@
 {
  "data_month": "2026-11",
- "generated_at": "2026-12-05T07:01:23",
+ "generated_at": "2026-12-10T09:30:35",
  "geographies": {
   "davis-county": {
    "derived": {
@@ -1010,27 +1010,27 @@
    "listing_prices": {
     "history": {
      "2025-06": {
-      "median_days_on_market": 32,
+      "median_days_on_market": null,
       "median_listing_price": 459900,
       "total_listings": 410
      },
      "2025-07": {
-      "median_days_on_market": 33,
+      "median_days_on_market": null,
       "median_listing_price": 449900,
       "total_listings": 424
      },
      "2025-08": {
-      "median_days_on_market": 41,
+      "median_days_on_market": null,
       "median_listing_price": 450000,
       "total_listings": 407
      },
      "2025-09": {
-      "median_days_on_market": 48,
+      "median_days_on_market": null,
       "median_listing_price": 447993,
       "total_listings": 390
      },
      "2025-10": {
-      "median_days_on_market": 48,
+      "median_days_on_market": null,
       "median_listing_price": 444990,
       "total_listings": 403
      },
@@ -1167,13 +1167,13 @@
     },
     "history": {
      "2025-06": {
-      "median_days_on_market": 1,
+      "median_days_on_market": null,
       "median_rent": 1999,
       "median_rent_per_sqft": 1.25,
       "total_listings": 107
      },
      "2025-07": {
-      "median_days_on_market": 1,
+      "median_days_on_market": null,
       "median_rent": 2050,
       "median_rent_per_sqft": 1.25,
       "total_listings": 141
@@ -1191,7 +1191,7 @@
       "total_listings": 159
      },
      "2025-10": {
-      "median_days_on_market": 9,
+      "median_days_on_market": null,
       "median_rent": 1795,
       "median_rent_per_sqft": 1.31,
       "total_listings": 151
@@ -1203,7 +1203,7 @@
       "total_listings": 149
      },
      "2025-12": {
-      "median_days_on_market": 8,
+      "median_days_on_market": null,
       "median_rent": 1800,
       "median_rent_per_sqft": 1.26,
       "total_listings": 141
@@ -2296,27 +2296,27 @@
    "listing_prices": {
     "history": {
      "2025-06": {
-      "median_days_on_market": 47,
+      "median_days_on_market": null,
       "median_listing_price": 900000,
       "total_listings": 287
      },
      "2025-07": {
-      "median_days_on_market": 49,
+      "median_days_on_market": null,
       "median_listing_price": 960000,
       "total_listings": 310
      },
      "2025-08": {
-      "median_days_on_market": 52,
+      "median_days_on_market": null,
       "median_listing_price": 880000,
       "total_listings": 300
      },
      "2025-09": {
-      "median_days_on_market": 47,
+      "median_days_on_market": null,
       "median_listing_price": 859000,
       "total_listings": 301
      },
      "2025-10": {
-      "median_days_on_market": 62,
+      "median_days_on_market": null,
       "median_listing_price": 850000,
       "total_listings": 280
      },
@@ -2449,31 +2449,31 @@
     },
     "history": {
      "2025-06": {
-      "median_days_on_market": 1,
+      "median_days_on_market": null,
       "median_rent": 1550,
       "median_rent_per_sqft": 1.43,
       "total_listings": 73
      },
      "2025-07": {
-      "median_days_on_market": 6,
+      "median_days_on_market": null,
       "median_rent": 2495,
       "median_rent_per_sqft": 1.65,
       "total_listings": 84
      },
      "2025-08": {
-      "median_days_on_market": 8,
+      "median_days_on_market": null,
       "median_rent": 1850,
       "median_rent_per_sqft": 1.39,
       "total_listings": 82
      },
      "2025-09": {
-      "median_days_on_market": 7,
+      "median_days_on_market": null,
       "median_rent": 1600,
       "median_rent_per_sqft": 1.41,
       "total_listings": 81
      },
      "2025-10": {
-      "median_days_on_market": 17,
+      "median_days_on_market": null,
       "median_rent": 1675,
       "median_rent_per_sqft": 1.41,
       "total_listings": 100
@@ -2497,37 +2497,37 @@
       "total_listings": 70
      },
      "2026-02": {
-      "median_days_on_market": 13,
+      "median_days_on_market": null,
       "median_rent": 1500,
       "median_rent_per_sqft": 1.41,
       "total_listings": 70
      },
      "2026-03": {
-      "median_days_on_market": 9,
+      "median_days_on_market": null,
       "median_rent": 1800,
       "median_rent_per_sqft": 1.43,
       "total_listings": 89
      },
      "2026-04": {
-      "median_days_on_market": 10,
+      "median_days_on_market": null,
       "median_rent": 1800,
       "median_rent_per_sqft": 1.48,
       "total_listings": 103
      },
      "2026-05": {
-      "median_days_on_market": 10,
+      "median_days_on_market": null,
       "median_rent": 1800,
       "median_rent_per_sqft": 1.48,
       "total_listings": 102
      },
      "2026-06": {
-      "median_days_on_market": 7,
+      "median_days_on_market": null,
       "median_rent": 1880,
       "median_rent_per_sqft": 1.55,
       "total_listings": 130
      },
      "2026-07": {
-      "median_days_on_market": 15,
+      "median_days_on_market": null,
       "median_rent": 1650,
       "median_rent_per_sqft": 1.55,
       "total_listings": 159
@@ -3578,27 +3578,27 @@
    "listing_prices": {
     "history": {
      "2025-06": {
-      "median_days_on_market": 41,
+      "median_days_on_market": null,
       "median_listing_price": 450000,
       "total_listings": 1159
      },
      "2025-07": {
-      "median_days_on_market": 44,
+      "median_days_on_market": null,
       "median_listing_price": 457500,
       "total_listings": 1159
      },
      "2025-08": {
-      "median_days_on_market": 45,
+      "median_days_on_market": null,
       "median_listing_price": 460000,
       "total_listings": 1207
      },
      "2025-09": {
-      "median_days_on_market": 48,
+      "median_days_on_market": null,
       "median_listing_price": 450000,
       "total_listings": 1205
      },
      "2025-10": {
-      "median_days_on_market": 49,
+      "median_days_on_market": null,
       "median_listing_price": 450000,
       "total_listings": 1226
      },
@@ -3735,31 +3735,31 @@
     },
     "history": {
      "2025-06": {
-      "median_days_on_market": 1,
+      "median_days_on_market": null,
       "median_rent": 1525,
       "median_rent_per_sqft": 1.29,
       "total_listings": 340
      },
      "2025-07": {
-      "median_days_on_market": 2,
+      "median_days_on_market": null,
       "median_rent": 1467,
       "median_rent_per_sqft": 1.29,
       "total_listings": 457
      },
      "2025-08": {
-      "median_days_on_market": 4,
+      "median_days_on_market": null,
       "median_rent": 1395,
       "median_rent_per_sqft": 1.29,
       "total_listings": 493
      },
      "2025-09": {
-      "median_days_on_market": 13,
+      "median_days_on_market": null,
       "median_rent": 1315,
       "median_rent_per_sqft": 1.29,
       "total_listings": 486
      },
      "2025-10": {
-      "median_days_on_market": 13,
+      "median_days_on_market": null,
       "median_rent": 1295,
       "median_rent_per_sqft": 1.25,
       "total_listings": 472
@@ -4865,27 +4865,27 @@
    "listing_prices": {
     "history": {
      "2025-06": {
-      "median_days_on_market": 39,
+      "median_days_on_market": null,
       "median_listing_price": 514900,
       "total_listings": 317
      },
      "2025-07": {
-      "median_days_on_market": 37,
+      "median_days_on_market": null,
       "median_listing_price": 500000,
       "total_listings": 327
      },
      "2025-08": {
-      "median_days_on_market": 50,
+      "median_days_on_market": null,
       "median_listing_price": 499900,
       "total_listings": 346
      },
      "2025-09": {
-      "median_days_on_market": 48,
+      "median_days_on_market": null,
       "median_listing_price": 499000,
       "total_listings": 344
      },
      "2025-10": {
-      "median_days_on_market": 54,
+      "median_days_on_market": null,
       "median_listing_price": 499000,
       "total_listings": 335
      },
@@ -5026,13 +5026,13 @@
     },
     "history": {
      "2025-06": {
-      "median_days_on_market": 1,
+      "median_days_on_market": null,
       "median_rent": 1395,
       "median_rent_per_sqft": 1.32,
       "total_listings": 204
      },
      "2025-07": {
-      "median_days_on_market": 1,
+      "median_days_on_market": null,
       "median_rent": 1400,
       "median_rent_per_sqft": 1.35,
       "total_listings": 264
@@ -5044,19 +5044,19 @@
       "total_listings": 250
      },
      "2025-09": {
-      "median_days_on_market": 6,
+      "median_days_on_market": null,
       "median_rent": 1400,
       "median_rent_per_sqft": 1.38,
       "total_listings": 213
      },
      "2025-10": {
-      "median_days_on_market": 6,
+      "median_days_on_market": null,
       "median_rent": 1475,
       "median_rent_per_sqft": 1.35,
       "total_listings": 205
      },
      "2025-11": {
-      "median_days_on_market": 7,
+      "median_days_on_market": null,
       "median_rent": 1475,
       "median_rent_per_sqft": 1.35,
       "total_listings": 187
@@ -5068,7 +5068,7 @@
       "total_listings": 169
      },
      "2026-01": {
-      "median_days_on_market": 4,
+      "median_days_on_market": null,
       "median_rent": 1350,
       "median_rent_per_sqft": 1.35,
       "total_listings": 159
@@ -5137,7 +5137,7 @@
     "median_days_on_market": {
      "mom_pct": 36.84,
      "value": 26,
-     "yoy_pct": 271.43
+     "yoy_pct": null
     },
     "median_rent": {
      "mom_pct": 0.36,
@@ -6156,27 +6156,27 @@
    "listing_prices": {
     "history": {
      "2025-06": {
-      "median_days_on_market": 66,
+      "median_days_on_market": null,
       "median_listing_price": 1450000,
       "total_listings": 1250
      },
      "2025-07": {
-      "median_days_on_market": 71,
+      "median_days_on_market": null,
       "median_listing_price": 1400000,
       "total_listings": 1330
      },
      "2025-08": {
-      "median_days_on_market": 82,
+      "median_days_on_market": null,
       "median_listing_price": 1400000,
       "total_listings": 1356
      },
      "2025-09": {
-      "median_days_on_market": 96,
+      "median_days_on_market": null,
       "median_listing_price": 1400000,
       "total_listings": 1304
      },
      "2025-10": {
-      "median_days_on_market": 108,
+      "median_days_on_market": null,
       "median_listing_price": 1400000,
       "total_listings": 1232
      },
@@ -6309,31 +6309,31 @@
     },
     "history": {
      "2025-06": {
-      "median_days_on_market": 23,
+      "median_days_on_market": null,
       "median_rent": 3900,
       "median_rent_per_sqft": 2.36,
       "total_listings": 152
      },
      "2025-07": {
-      "median_days_on_market": 19,
+      "median_days_on_market": null,
       "median_rent": 3650,
       "median_rent_per_sqft": 2.24,
       "total_listings": 151
      },
      "2025-08": {
-      "median_days_on_market": 5,
+      "median_days_on_market": null,
       "median_rent": 3500,
       "median_rent_per_sqft": 2.22,
       "total_listings": 133
      },
      "2025-09": {
-      "median_days_on_market": 6,
+      "median_days_on_market": null,
       "median_rent": 3500,
       "median_rent_per_sqft": 2.22,
       "total_listings": 111
      },
      "2025-10": {
-      "median_days_on_market": 9,
+      "median_days_on_market": null,
       "median_rent": 3820,
       "median_rent_per_sqft": 2.22,
       "total_listings": 112
@@ -6351,7 +6351,7 @@
       "total_listings": 112
      },
      "2026-01": {
-      "median_days_on_market": 37,
+      "median_days_on_market": null,
       "median_rent": 3600,
       "median_rent_per_sqft": 2.45,
       "total_listings": 100
@@ -7438,27 +7438,27 @@
    "listing_prices": {
     "history": {
      "2025-06": {
-      "median_days_on_market": 41,
+      "median_days_on_market": null,
       "median_listing_price": 459990,
       "total_listings": 461
      },
      "2025-07": {
-      "median_days_on_market": 50,
+      "median_days_on_market": null,
       "median_listing_price": 469990,
       "total_listings": 459
      },
      "2025-08": {
-      "median_days_on_market": 54,
+      "median_days_on_market": null,
       "median_listing_price": 439990,
       "total_listings": 470
      },
      "2025-09": {
-      "median_days_on_market": 53,
+      "median_days_on_market": null,
       "median_listing_price": 439990,
       "total_listings": 450
      },
      "2025-10": {
-      "median_days_on_market": 58,
+      "median_days_on_market": null,
       "median_listing_price": 450000,
       "total_listings": 404
      },
@@ -7603,13 +7603,13 @@
     },
     "history": {
      "2025-06": {
-      "median_days_on_market": 1,
+      "median_days_on_market": null,
       "median_rent": 1295,
       "median_rent_per_sqft": 1.5,
       "total_listings": 363
      },
      "2025-07": {
-      "median_days_on_market": 1,
+      "median_days_on_market": null,
       "median_rent": 1249,
       "median_rent_per_sqft": 1.49,
       "total_listings": 392
@@ -7633,25 +7633,25 @@
       "total_listings": 308
      },
      "2025-11": {
-      "median_days_on_market": 7,
+      "median_days_on_market": null,
       "median_rent": 1345,
       "median_rent_per_sqft": 1.26,
       "total_listings": 271
      },
      "2025-12": {
-      "median_days_on_market": 7,
+      "median_days_on_market": null,
       "median_rent": 1390,
       "median_rent_per_sqft": 1.23,
       "total_listings": 236
      },
      "2026-01": {
-      "median_days_on_market": 5,
+      "median_days_on_market": null,
       "median_rent": 1300,
       "median_rent_per_sqft": 1.19,
       "total_listings": 240
      },
      "2026-02": {
-      "median_days_on_market": 6,
+      "median_days_on_market": null,
       "median_rent": 650,
       "median_rent_per_sqft": 1.04,
       "total_listings": 302
@@ -7663,25 +7663,25 @@
       "total_listings": 400
      },
      "2026-04": {
-      "median_days_on_market": 6,
+      "median_days_on_market": null,
       "median_rent": 1085,
       "median_rent_per_sqft": 1.46,
       "total_listings": 429
      },
      "2026-05": {
-      "median_days_on_market": 10,
+      "median_days_on_market": null,
       "median_rent": 1100,
       "median_rent_per_sqft": 1.39,
       "total_listings": 454
      },
      "2026-06": {
-      "median_days_on_market": 7,
+      "median_days_on_market": null,
       "median_rent": 1145,
       "median_rent_per_sqft": 1.33,
       "total_listings": 512
      },
      "2026-07": {
-      "median_days_on_market": 16,
+      "median_days_on_market": null,
       "median_rent": 1250,
       "median_rent_per_sqft": 1.33,
       "total_listings": 568
@@ -7714,7 +7714,7 @@
     "median_days_on_market": {
      "mom_pct": -12.5,
      "value": 21,
-     "yoy_pct": 200.0
+     "yoy_pct": null
     },
     "median_rent": {
      "mom_pct": 3.77,
@@ -8733,27 +8733,27 @@
    "listing_prices": {
     "history": {
      "2025-06": {
-      "median_days_on_market": 37,
+      "median_days_on_market": null,
       "median_listing_price": 624900,
       "total_listings": 1187
      },
      "2025-07": {
-      "median_days_on_market": 47,
+      "median_days_on_market": null,
       "median_listing_price": 570000,
       "total_listings": 1153
      },
      "2025-08": {
-      "median_days_on_market": 51,
+      "median_days_on_market": null,
       "median_listing_price": 599999,
       "total_listings": 1152
      },
      "2025-09": {
-      "median_days_on_market": 57,
+      "median_days_on_market": null,
       "median_listing_price": 615000,
       "total_listings": 1115
      },
      "2025-10": {
-      "median_days_on_market": 64,
+      "median_days_on_market": null,
       "median_listing_price": 608500,
       "total_listings": 1123
      },
@@ -8894,55 +8894,55 @@
     },
     "history": {
      "2025-06": {
-      "median_days_on_market": 1,
+      "median_days_on_market": null,
       "median_rent": 1325,
       "median_rent_per_sqft": 1.74,
       "total_listings": 854
      },
      "2025-07": {
-      "median_days_on_market": 1,
+      "median_days_on_market": null,
       "median_rent": 1350,
       "median_rent_per_sqft": 1.82,
       "total_listings": 1222
      },
      "2025-08": {
-      "median_days_on_market": 7,
+      "median_days_on_market": null,
       "median_rent": 1325,
       "median_rent_per_sqft": 1.82,
       "total_listings": 1240
      },
      "2025-09": {
-      "median_days_on_market": 10,
+      "median_days_on_market": null,
       "median_rent": 1300,
       "median_rent_per_sqft": 1.79,
       "total_listings": 1230
      },
      "2025-10": {
-      "median_days_on_market": 18,
+      "median_days_on_market": null,
       "median_rent": 1295,
       "median_rent_per_sqft": 1.71,
       "total_listings": 1208
      },
      "2025-11": {
-      "median_days_on_market": 5,
+      "median_days_on_market": null,
       "median_rent": 1299,
       "median_rent_per_sqft": 1.68,
       "total_listings": 1142
      },
      "2025-12": {
-      "median_days_on_market": 11,
+      "median_days_on_market": null,
       "median_rent": 1233,
       "median_rent_per_sqft": 1.7,
       "total_listings": 1055
      },
      "2026-01": {
-      "median_days_on_market": 19,
+      "median_days_on_market": null,
       "median_rent": 1271,
       "median_rent_per_sqft": 1.72,
       "total_listings": 1022
      },
      "2026-02": {
-      "median_days_on_market": 13,
+      "median_days_on_market": null,
       "median_rent": 1249,
       "median_rent_per_sqft": 1.73,
       "total_listings": 1018
@@ -8954,19 +8954,19 @@
       "total_listings": 1064
      },
      "2026-04": {
-      "median_days_on_market": 5,
+      "median_days_on_market": null,
       "median_rent": 1249,
       "median_rent_per_sqft": 1.73,
       "total_listings": 1135
      },
      "2026-05": {
-      "median_days_on_market": 9,
+      "median_days_on_market": null,
       "median_rent": 1295,
       "median_rent_per_sqft": 1.79,
       "total_listings": 1250
      },
      "2026-06": {
-      "median_days_on_market": 7,
+      "median_days_on_market": null,
       "median_rent": 1350,
       "median_rent_per_sqft": 1.79,
       "total_listings": 1450
@@ -9005,7 +9005,7 @@
     "median_days_on_market": {
      "mom_pct": 0.0,
      "value": 20,
-     "yoy_pct": 300.0
+     "yoy_pct": null
     },
     "median_rent": {
      "mom_pct": 0.38,
@@ -11027,27 +11027,27 @@
    "listing_prices": {
     "history": {
      "2025-06": {
-      "median_days_on_market": 34,
+      "median_days_on_market": null,
       "median_listing_price": 779000,
       "total_listings": 498
      },
      "2025-07": {
-      "median_days_on_market": 45,
+      "median_days_on_market": null,
       "median_listing_price": 765000,
       "total_listings": 514
      },
      "2025-08": {
-      "median_days_on_market": 49,
+      "median_days_on_market": null,
       "median_listing_price": 825000,
       "total_listings": 521
      },
      "2025-09": {
-      "median_days_on_market": 50,
+      "median_days_on_market": null,
       "median_listing_price": 830000,
       "total_listings": 519
      },
      "2025-10": {
-      "median_days_on_market": 50,
+      "median_days_on_market": null,
       "median_listing_price": 809000,
       "total_listings": 491
      },
@@ -11188,31 +11188,31 @@
     },
     "history": {
      "2025-06": {
-      "median_days_on_market": 1,
+      "median_days_on_market": null,
       "median_rent": 2400,
       "median_rent_per_sqft": 1.34,
       "total_listings": 144
      },
      "2025-07": {
-      "median_days_on_market": 1,
+      "median_days_on_market": null,
       "median_rent": 2400,
       "median_rent_per_sqft": 1.28,
       "total_listings": 192
      },
      "2025-08": {
-      "median_days_on_market": 10,
+      "median_days_on_market": null,
       "median_rent": 2299,
       "median_rent_per_sqft": 1.3,
       "total_listings": 203
      },
      "2025-09": {
-      "median_days_on_market": 8,
+      "median_days_on_market": null,
       "median_rent": 2300,
       "median_rent_per_sqft": 1.32,
       "total_listings": 208
      },
      "2025-10": {
-      "median_days_on_market": 15,
+      "median_days_on_market": null,
       "median_rent": 2249,
       "median_rent_per_sqft": 1.29,
       "total_listings": 199
@@ -11242,13 +11242,13 @@
       "total_listings": 146
      },
      "2026-03": {
-      "median_days_on_market": 12,
+      "median_days_on_market": null,
       "median_rent": 2350,
       "median_rent_per_sqft": 1.39,
       "total_listings": 147
      },
      "2026-04": {
-      "median_days_on_market": 12,
+      "median_days_on_market": null,
       "median_rent": 2395,
       "median_rent_per_sqft": 1.34,
       "total_listings": 156
@@ -12319,27 +12319,27 @@
    "listing_prices": {
     "history": {
      "2025-06": {
-      "median_days_on_market": 41,
+      "median_days_on_market": null,
       "median_listing_price": 609900,
       "total_listings": 5569
      },
      "2025-07": {
-      "median_days_on_market": 48,
+      "median_days_on_market": null,
       "median_listing_price": 591000,
       "total_listings": 5676
      },
      "2025-08": {
-      "median_days_on_market": 52,
+      "median_days_on_market": null,
       "median_listing_price": 599999,
       "total_listings": 5759
      },
      "2025-09": {
-      "median_days_on_market": 53,
+      "median_days_on_market": null,
       "median_listing_price": 615000,
       "total_listings": 5628
      },
      "2025-10": {
-      "median_days_on_market": 58,
+      "median_days_on_market": null,
       "median_listing_price": 599000,
       "total_listings": 5494
      },
@@ -12484,79 +12484,79 @@
     },
     "history": {
      "2025-06": {
-      "median_days_on_market": 1,
+      "median_days_on_market": null,
       "median_rent": 1495,
       "median_rent_per_sqft": 1.5,
       "total_listings": 2237
      },
      "2025-07": {
-      "median_days_on_market": 1,
+      "median_days_on_market": null,
       "median_rent": 1445,
       "median_rent_per_sqft": 1.52,
       "total_listings": 2903
      },
      "2025-08": {
-      "median_days_on_market": 5,
+      "median_days_on_market": null,
       "median_rent": 1395,
       "median_rent_per_sqft": 1.57,
       "total_listings": 2937
      },
      "2025-09": {
-      "median_days_on_market": 11,
+      "median_days_on_market": null,
       "median_rent": 1395,
       "median_rent_per_sqft": 1.44,
       "total_listings": 2836
      },
      "2025-10": {
-      "median_days_on_market": 13,
+      "median_days_on_market": null,
       "median_rent": 1345,
       "median_rent_per_sqft": 1.42,
       "total_listings": 2755
      },
      "2025-11": {
-      "median_days_on_market": 11,
+      "median_days_on_market": null,
       "median_rent": 1345,
       "median_rent_per_sqft": 1.4,
       "total_listings": 2573
      },
      "2025-12": {
-      "median_days_on_market": 11,
+      "median_days_on_market": null,
       "median_rent": 1390,
       "median_rent_per_sqft": 1.4,
       "total_listings": 2372
      },
      "2026-01": {
-      "median_days_on_market": 11,
+      "median_days_on_market": null,
       "median_rent": 1300,
       "median_rent_per_sqft": 1.42,
       "total_listings": 2285
      },
      "2026-02": {
-      "median_days_on_market": 13,
+      "median_days_on_market": null,
       "median_rent": 1355,
       "median_rent_per_sqft": 1.48,
       "total_listings": 2319
      },
      "2026-03": {
-      "median_days_on_market": 12,
+      "median_days_on_market": null,
       "median_rent": 1300,
       "median_rent_per_sqft": 1.49,
       "total_listings": 2537
      },
      "2026-04": {
-      "median_days_on_market": 10,
+      "median_days_on_market": null,
       "median_rent": 1309,
       "median_rent_per_sqft": 1.57,
       "total_listings": 2725
      },
      "2026-05": {
-      "median_days_on_market": 10,
+      "median_days_on_market": null,
       "median_rent": 1350,
       "median_rent_per_sqft": 1.53,
       "total_listings": 2947
      },
      "2026-06": {
-      "median_days_on_market": 7,
+      "median_days_on_market": null,
       "median_rent": 1395,
       "median_rent_per_sqft": 1.55,
       "total_listings": 3435
@@ -12595,7 +12595,7 @@
     "median_days_on_market": {
      "mom_pct": 15.79,
      "value": 22,
-     "yoy_pct": 100.0
+     "yoy_pct": null
     },
     "median_rent": {
      "mom_pct": -3.57,
